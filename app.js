@@ -89,7 +89,7 @@
     lab: "Tous", labTab: "act", nowH: 30, fLevel: "National", fTerr: "National", pcT: "National", pcZ: "", fTarget: "confirmes", fH: 30, tables: {},
     ovStack: "aucun", netIcons: true, gen: "0", idxPeriod: "0", ssSet: "", ssPlace: "Tous", ssMin: "2", ssCases: true, dynG: "National", growBase: "dds", growWin: "12s", dyStack: "sexe", dyBase: "o", dyDays: "60", rtDays: "120",
     siCmp: false, rlWin: "28j", projH: "30", distK: "dds_notification", recZone: "", recSup: "0.3", recColor: "issue", recX: "onset", recIcons: true, recDoc: false, epiMin: "3", resZone: "", perfG: "National",
-    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", trNiv: "National", trU: "", trF: "12", sgEtat: "tous"
+    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", trNiv: "National", trU: "", trF: "12", sgEtat: "tous", tsNiv: "Zone de santé", tsF: "12", tsZone: "", tcNiv: "Zone de santé", tcF: "12", tcZone: ""
   };
   const TABS = [
     { id: "briefing", t: "Briefing du jour", g: "Situation", i: "M4 4h16v2H4zm0 5h10v2H4zm0 5h16v2H4zm0 5h10v2H4zm12-5 2 2 4-4-1.4-1.4L18 14.2l-.6-.6z" },
@@ -102,6 +102,9 @@
     { id: "indicateurs", t: "Indicateurs du pilier surveillance", g: "Situation", i: "M3 3h18v18H3zm2 2v4h4V5zm6 0v4h8V5zm-6 6v4h4v-4zm6 0v4h8v-4zm-6 6v2h4v-2zm6 0v2h8v-2z", role: "lecteur", pub: true },
     { id: "dynamics", t: "Dynamique de transmission", g: "Transmission", i: "M3 19h18v2H3zM4 15l4-6 4 3 5-8 3 2-6.6 10.3-4-3L6.2 16.4z" },
     { id: "chains", t: "Chaînes de transmission", g: "Transmission", i: "M7 7a3 3 0 1 1-2 5.2L10 15a3 3 0 1 1-.8 1.8L4.3 14A3 3 0 0 1 7 7zm10-4a3 3 0 1 1 0 6 3 3 0 0 1 0-6z" },
+    { id: "tend-synthese", t: "Top 10 et classement", g: "Croissance ou décroissance", i: "M3 20h18v2H3zm2-3 4-5 4 3 6-8 1.6 1.2-7.2 9.6-4-3L6.6 18z" },
+    { id: "tend-carte", t: "Carte des tendances", g: "Croissance ou décroissance", i: "M15 4 9 2 3 4v18l6-2 6 2 6-2V2zM9 4.4l6 2v13.2l-6-2z" },
+    { id: "tendances", t: "Détail par unité et méthodes", g: "Croissance ou décroissance", i: "M3 20h18v2H3zm1-4 4-6 3 3 4-7 3 4 3-5 1.5 1.3-4.5 7-3-4-4 7-3-3-3.5 5.2z" },
     { id: "followup", t: "Suivi des contacts", g: "Contacts et vaccination", i: "M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm-8 19c0-4.4 3.6-8 8-8s8 3.6 8 8H4zm12.5-7.5 2 2 4-4-1.4-1.4-2.6 2.6-.6-.6z" },
     { id: "index", t: "Cas index", g: "Contacts et vaccination", i: "M4 6h16v2H4zm0 5h16v2H4zm0 5h10v2H4z", priv: true },
     { id: "journey", t: "Parcours du cas", g: "Contacts et vaccination", i: "M12 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-7 18c0-3.9 3.1-7 7-7s7 3.1 7 7H5zM19 3l3 3-3 3", priv: true },
@@ -119,7 +122,6 @@
     { id: "rtm", t: "Rt par zone de santé", g: "Laboratoire d’analyses", i: "M3 19h18v2H3zM3 12h4l3-7 4 14 3-7h4v2h-3l-4 9-4-14-2 5H3z" },
     { id: "recon", t: "Qui a contaminé qui (reconstruction)", g: "Laboratoire d’analyses", i: "M4 5h4v4H4zm12 0h4v4h-4zM10 15h4v4h-4zM6 9v2h4v4h2v-4h4V9h-2v2H8V9z", priv: true },
     { id: "children", t: "Enfants (0–18 ans)", g: "Laboratoire d’analyses", i: "M12 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm-4 8h8l-1 6h-1v6h-4v-6H9z" },
-    { id: "tendances", t: "Croissance ou décroissance ? (tendances)", g: "Laboratoire d’analyses", i: "M3 20h18v2H3zm1-4 4-6 3 3 4-7 3 4 3-5 1.5 1.3-4.5 7-3-4-4 7-3-3-3.5 5.2z" },
     { id: "nowcast", t: "Cas non encore notifiés (nowcasting)", g: "Laboratoire d’analyses", i: "M3 17l6-6 4 4 8-8v4h2V3h-8v2h4l-6 6-4-4-8 8z" },
     { id: "forecast", t: "Combien de cas demain (prévisions)", g: "Laboratoire d’analyses", i: "M3 20h18v2H3zm2-3l4-5 4 3 6-8 1.6 1.2-7.2 9.6-4-3L6.6 18z" },
     { id: "spatialrisk", t: "Où l’épidémie peut arriver (risque spatial)", g: "Laboratoire d’analyses", i: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2a8 8 0 0 1 7.7 6h-3.2l-2-3-3 6-2-3H4.3A8 8 0 0 1 12 4zm0 16a8 8 0 0 1-7.7-6h3.2l2 3 3-6 2 3h5.2A8 8 0 0 1 12 20z" },
@@ -2642,7 +2644,7 @@
     if (!AIRES_ETAT[slugP(pv)]) {
       AIRES_ETAT[slugP(pv)] = "chargement";
       const sc = document.createElement("script"); sc.src = `aires/${slugP(pv)}.js`;
-      sc.onload = () => { AIRES_ETAT[slugP(pv)] = "ok"; if (S.tab === "riskzones" || S.tab === "incident") render(); };
+      sc.onload = () => { AIRES_ETAT[slugP(pv)] = "ok"; if (S.tab === "riskzones" || S.tab === "incident" || S.tab === "tend-carte") render(); };
       sc.onerror = () => { AIRES_ETAT[slugP(pv)] = "absent"; if (S.tab === "riskzones") render(); };
       document.head.appendChild(sc);
     }
@@ -3950,9 +3952,9 @@
     if (!r.applicable) {
       html += `<div class="empty">${T("Trop peu de cas sur cette fenêtre pour ajuster les modèles")} (${nf(r.cas)} ${T("cas")}, ${nf(r.n)} ${T("semaines")}).</div>`;
     } else {
-      const g = TRV[cs.global] || TRV.na, rc = TRR[cs.recent] || TRR.aucun;
+      const g = TRV[cs.ensemble || cs.global] || TRV.na, rc = TRR[cs.recent] || TRR.aucun;
       html += `<div class="grid g4">
-        ${kpi("Verdict (consensus)", `${g.s} ${T(g.t)}`, `${T("Méthodes")} : ${cs.croissance} ↑ · ${cs.decroissance} ↓ · ${cs.stable} → ${T("sur")} ${cs.n}`, { cls: cs.global === "croissance" ? "alert" : "", color: cs.global === "croissance" ? "--critical" : cs.global === "decroissance" ? "--good" : "--accent" })}
+        ${kpi(cs.ensemble ? "Verdict d’ensemble (boosting)" : "Verdict (consensus)", `${g.s} ${T(g.t)}`, `${T("Méthodes")} : ${cs.croissance} ↑ · ${cs.decroissance} ↓ · ${cs.stable} → ${T("sur")} ${cs.n}${cs.points !== undefined && cs.points !== null ? ` · ${T("points")} ${nf(cs.points)} / 100` : ""}`, { cls: (cs.ensemble || cs.global) === "croissance" ? "alert" : "", color: (cs.ensemble || cs.global) === "croissance" ? "--critical" : (cs.ensemble || cs.global) === "decroissance" ? "--good" : "--accent" })}
         ${kpi("Signal récent", T(rc.t), T("GAM, Joinpoint, Pettitt, rupture bayésienne"), { cls: cs.divergence ? "alert" : "", color: cs.recent === "reprise" ? "--critical" : cs.recent === "ralentissement" ? "--good" : "--muted" })}
         ${kpi("Variation observée", r.variation_obs === null || r.variation_obs === undefined ? "—" : pctS(r.variation_obs), `${nf(r.obs_prec)} → ${nf(r.obs_recent)} ${T("cas")} (${r.demi} ${T("sem. précédentes vs")} ${r.demi} ${T("dernières")})`)}
         ${kpi("Cas sur la fenêtre", nf(r.cas), `${nf(r.n)} ${T("semaines complètes")} · ${T("dernière")} : ${dshort(r.semaines[r.semaines.length - 1])}`)}
@@ -4315,7 +4317,101 @@
   /* ---- mode réunion ---- */
   function applyReunion(on) { document.documentElement.classList.toggle("reunion", !!on); localSet("hub-reunion", on ? "1" : "0"); const b = $("#reunion-toggle"); if (b) { b.classList.toggle("on", !!on); b.textContent = `${on ? "▣" : "▢"} ${T("Réunion")}`; } }
 
-  const VIEWS = { signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
+  /* ================= CROISSANCE OU DÉCROISSANCE : top 10 par catégorie, classement par points, carte (2026-11-29) ================= */
+  const TCOL = { croissance: "#c6303e", decroissance: "#1f9d6a", stable: "#e8b43a", na: "#d9d6cf" };
+  const TCAT = [["croissance", "Croissance significative"], ["decroissance", "Décroissance significative"], ["stable", "Stable / non significatif"], ["na", "Non applicable"]];
+  const tcOf = cs => (cs && (cs.ensemble || cs.global)) || "na";
+  const tcPts = cs => cs && cs.points !== undefined && cs.points !== null ? cs.points : (cs && cs.n ? Math.round(50 + 50 * ((cs.croissance - cs.decroissance) / cs.n)) : null);
+  function tendRows(niv, f) {
+    const TD = D.tendances; if (!TD) return [];
+    const pv = S.province === "Toutes" ? null : S.province;
+    return TD.unites.filter(u => u.niveau === niv && (niv === "National" || !pv || norm(u.province) === norm(pv)) && (niv !== "Aire de santé" || !S.tsZone || norm(u.zone) === norm(S.tsZone))).map(u => {
+      const r = u.fenetres[f] || {}, cs = r.consensus || {}, nb = (r.resultats || []).find(x => x.id === "nb"), ts = (r.resultats || []).find(x => x.id === "theilsen");
+      return { k: trKey(u), niveau: niv, nom: u.nom, province: u.province, zone: u.zone, aire: u.aire, label: trLabel(u), cas: r.cas || 0, n: r.n || 0, cat: r.applicable ? tcOf(cs) : "na", pts: r.applicable ? tcPts(cs) : null, score: cs.score, up: cs.croissance, down: cs.decroissance, tot: cs.n, recent: cs.recent || "aucun", pct: nb && nb.est !== null && nb.est !== undefined ? nb.est : null, pente: ts && ts.est !== null && ts.est !== undefined ? ts.est : null, var: r.variation_obs };
+    });
+  }
+  const tcBadge = c => `<span class="badge" style="background:${TCOL[c]}22;color:${c === "stable" ? "#7a5a00" : c === "na" ? "var(--muted)" : TCOL[c]}"><i style="background:${TCOL[c]}"></i>${esc(T((TCAT.find(x => x.x === c) || TCAT.find(x => x[0] === c) || ["", ""])[1]))}</span>`;
+  const ptsBar = p => p === null || p === undefined ? "—" : `<span class="pts"><i style="width:${p}%;background:${p >= 67 ? TCOL.croissance : p <= 33 ? TCOL.decroissance : TCOL.stable}"></i><b>${nf(p)}</b></span>`;
+  function tendSyntheseView() {
+    const TD = D.tendances; if (!TD || !TD.unites) return `<div class="empty">${T("Tendances non calculées : relancez l’actualisation complète.")}</div>`;
+    const f = TD.fenetres.includes(S.tsF) ? S.tsF : "12", niv = S.tsNiv;
+    const zCount = {}; TD.unites.filter(u => u.niveau === "Aire de santé" && (S.province === "Toutes" || norm(u.province) === norm(S.province))).forEach(u => { zCount[u.zone] = (zCount[u.zone] || 0) + 1; });
+    const zonesOf = Object.keys(zCount).sort((a, b) => zCount[b] - zCount[a] || a.localeCompare(b));
+    const rows = tendRows(niv, f);
+    const sel = `<div class="flex" style="margin-bottom:12px">
+      <label class="field">${T("Niveau")}<select data-state="tsNiv">${["Province", "Zone de santé", "Aire de santé"].map(x => `<option value="${x}" ${niv === x ? "selected" : ""}>${T(x)}</option>`).join("")}</select></label>
+      ${niv === "Aire de santé" ? `<label class="field">${T("Zone de santé")}<select data-state="tsZone"><option value="">${T("Toutes")}</option>${zonesOf.map(z => `<option ${S.tsZone === z ? "selected" : ""}>${esc(z)}</option>`).join("")}</select></label>` : ""}
+      <label class="field">${T("Fenêtre")}<select data-state="tsF">${TD.fenetres.map(x => `<option value="${x}" ${f === x ? "selected" : ""}>${T(TRF[x] || x)}</option>`).join("")}</select></label>
+      ${TD.fichiers?.excel && !isPublic ? `<a class="btn sm" href="${esc(TD.fichiers.excel)}${VQ()}" download>⤓ ${T("Classeur Excel")}</a>` : ""}
+      <span class="muted small">${nf(rows.length)} ${T("unités")} · ${T("verdict d’ensemble pondéré (boosting) ; points : 100 = croissance unanime, 50 = stable, 0 = décroissance unanime")}</span>
+    </div>`;
+    const cnt = Object.fromEntries(TCAT.map(([c]) => [c, rows.filter(r => r.cat === c).length]));
+    const kp = `<div class="grid g4">${TCAT.map(([c, l]) => kpi(l, nf(cnt[c]), `${T("sur")} ${nf(rows.length)} ${T(niv === "Province" ? "provinces" : niv === "Zone de santé" ? "zones de santé" : "aires de santé")}`, { color: c === "croissance" ? "--critical" : c === "decroissance" ? "--good" : c === "stable" ? "--warn" : "--muted", cls: c === "croissance" && cnt[c] ? "alert" : "" })).join("")}</div>`;
+    const sorter = { croissance: (a, b) => (b.pts - a.pts) || (b.cas - a.cas), decroissance: (a, b) => (a.pts - b.pts) || (b.cas - a.cas), stable: (a, b) => (b.cas - a.cas), na: (a, b) => (b.cas - a.cas) };
+    const topCols = c => [{ k: "rang", t: "#", num: true }, { k: "label", t: "Unité", v: r => `<a href="#" data-tdet="${esc(r.k)}">${esc(r.label)}</a>` }, { k: "cas", t: "Cas", num: true },
+      ...(c === "na" ? [{ k: "n", t: "Semaines", num: true }] : [{ k: "pts", t: "Points", v: r => ptsBar(r.pts), sortv: r => r.pts }, { k: "up", t: "↑ / ↓ / total", v: r => r.tot ? `${r.up} / ${r.down} / ${r.tot}` : "—" }, { k: "pct", t: "%/sem (binomiale nég.)", num: true, v: r => r.pct === null ? "—" : pctS(r.pct) }, { k: "recent", t: "Signal récent", v: r => r.recent === "aucun" ? "—" : badge((TRR[r.recent] || {}).t || r.recent, (TRR[r.recent] || {}).c || "") }])];
+    const tops = TCAT.map(([c, l]) => { const rs = rows.filter(r => r.cat === c).sort(sorter[c]).slice(0, 10).map((r, i) => ({ ...r, rang: i + 1 }));
+      return panel(`Top 10 · ${l}`, `${nf(cnt[c])} ${T("unités dans cette catégorie")}`, rs.length ? table("tt-" + c, rs, topCols(c), { search: false, limit: 10, sort: null }) : `<div class="empty">${T("Aucune unité.")}</div>`, { csv: "tt-" + c, fold: false, cls: "top-" + c }); }).join("");
+    const ranking = rows.filter(r => r.pts !== null).sort((a, b) => (b.pts - a.pts) || (b.cas - a.cas)).map((r, i) => ({ ...r, rang: i + 1 }));
+    const rk = panel("Classement par points de tendance", T("Toutes les unités applicables, du plus fort signal de croissance (100) au plus fort signal de décroissance (0) ; 50 = stable ; cliquer une unité pour le détail des méthodes"),
+      table("tt-rank", ranking, [{ k: "rang", t: "Rang", num: true }, { k: "label", t: "Unité", v: r => `<a href="#" data-tdet="${esc(r.k)}">${esc(r.label)}</a>` }, { k: "cat", t: "Catégorie", v: r => tcBadge(r.cat), sortv: r => ({ croissance: 3, stable: 2, decroissance: 1 }[r.cat] || 0) },
+        { k: "pts", t: "Points", v: r => ptsBar(r.pts), sortv: r => r.pts }, { k: "cas", t: "Cas (fenêtre)", num: true }, { k: "up", t: "↑ / ↓ / total", v: r => r.tot ? `${r.up} / ${r.down} / ${r.tot}` : "—", sortv: r => (r.up || 0) - (r.down || 0) },
+        { k: "pct", t: "%/sem (binomiale nég.)", num: true, v: r => r.pct === null ? "—" : pctS(r.pct), sortv: r => r.pct }, { k: "pente", t: "Pente (cas/sem, Theil-Sen)", num: true, d: 1, v: r => r.pente === null ? "—" : nf(r.pente, 1) }, { k: "var", t: "Variation observée", num: true, v: r => r.var === null || r.var === undefined ? "—" : pctS(r.var), sortv: r => r.var },
+        { k: "recent", t: "Signal récent", v: r => r.recent === "aucun" ? "—" : badge((TRR[r.recent] || {}).t || r.recent, (TRR[r.recent] || {}).c || "") }], { sort: null, limit: 100 }), { csv: "tt-rank", fold: false });
+    const W = TD.poids || [], noms = Object.fromEntries((TD.methodes || []).map(m => [m.id, m.nom]));
+    const wp = W.length ? panel("Poids de l’ensemble (boosting)", esc(T(TD.methode_ensemble || "")), table("tt-poids", W.map(w => ({ ...w, nom: noms[w.id] || w.id })), [{ k: "nom", t: "Méthode" }, { k: "erreur", t: "Erreur (banc d’essai)", num: true, v: w => w.erreur === null || w.erreur === undefined ? "—" : pc(100 * w.erreur, 0) }, { k: "poids", t: "Poids", num: true, d: 2 }, { k: "poids_norm", t: "Poids normalisé", v: w => w.poids_norm === undefined ? "—" : pc(100 * w.poids_norm, 0), sortv: w => w.poids_norm }], { search: false, sort: "poids", limit: 20 }), { csv: "tt-poids" }) : "";
+    return sel + kp + `<div class="grid g2 tops">${tops}</div>` + rk + wp;
+  }
+  function tendCarteView() {
+    const TD = D.tendances; if (!TD || !TD.unites) return `<div class="empty">${T("Tendances non calculées : relancez l’actualisation complète.")}</div>`;
+    const f = TD.fenetres.includes(S.tcF) ? S.tcF : "12", niv = S.tcNiv;
+    const zCount = {}; TD.unites.filter(u => u.niveau === "Aire de santé" && (S.province === "Toutes" || norm(u.province) === norm(S.province))).forEach(u => { zCount[u.zone] = (zCount[u.zone] || 0) + 1; });
+    const zonesOf = Object.keys(zCount).sort((a, b) => zCount[b] - zCount[a] || a.localeCompare(b));
+    if (niv === "Aire de santé" && !zonesOf.includes(S.tcZone)) S.tcZone = zonesOf[0] || "";
+    const rows = tendRows(niv === "Aire de santé" ? "Aire de santé" : niv, f);
+    if (niv === "Aire de santé") rows.forEach(() => 0);
+    const cnt = Object.fromEntries(TCAT.map(([c]) => [c, 0]));
+    const feats = niv === "Aire de santé" ? (zrAireFeats(S.province === "Toutes" ? (TD.unites.find(u => u.niveau === "Zone de santé" && u.nom === S.tcZone) || {}).province : S.province, S.tcZone) || null) : (D.map_zones || []).filter(x => S.province === "Toutes" || norm(x.province) === norm(S.province));
+    (feats || []).forEach(x => { const c = tcFeat(x, niv, rows); cnt[c]++; });
+    const sel = `<div class="flex" style="margin-bottom:12px">
+      <label class="field">${T("Niveau")}<select data-state="tcNiv">${["Province", "Zone de santé", "Aire de santé"].map(x => `<option value="${x}" ${niv === x ? "selected" : ""}>${T(x)}</option>`).join("")}</select></label>
+      ${niv === "Aire de santé" ? `<label class="field">${T("Zone de santé")}<select data-state="tcZone">${zonesOf.map(z => `<option ${S.tcZone === z ? "selected" : ""}>${esc(z)}</option>`).join("")}</select></label>` : ""}
+      <label class="field">${T("Fenêtre")}<select data-state="tcF">${TD.fenetres.map(x => `<option value="${x}" ${f === x ? "selected" : ""}>${T(TRF[x] || x)}</option>`).join("")}</select></label>
+      <span class="muted small">${T("Mêmes contours que les menus Territoires et Zones à risque (zones GRID3, aires de santé) ; cliquer une unité pour le détail des méthodes")}</span>
+    </div>`;
+    const leg = `<div class="legend">${TCAT.map(([c, l]) => `<span><i style="background:${TCOL[c]}"></i>${esc(T(l))} <b>${nf(cnt[c])}</b></span>`).join("")}</div>`;
+    const body = niv === "Aire de santé" && !feats ? `<div class="empty">${T("Chargement des contours des aires de santé…")}</div>` : `<div id="c-tend-map"></div>`;
+    return sel + panel(`${T("Carte des tendances")} · ${T(niv)} · ${T(TRF[f] || f)}`, T("Couleur = verdict d’ensemble pondéré des 15 méthodes sur la fenêtre choisie"), leg + body, { png: "carte_tendances", fold: false });
+  }
+  function tcFeat(x, niv, rows) {
+    if (niv === "Province") { const r = rows.find(u => norm(u.nom) === norm(x.province)); return r ? r.cat : "na"; }
+    if (niv === "Zone de santé") { const r = rows.find(u => norm(u.nom) === norm(x.data_zone)); return r ? r.cat : "na"; }
+    const r = rows.find(u => norm(u.nom) === norm(x.data_zone) && norm(u.zone) === norm(S.tcZone)); return r ? r.cat : "na";
+  }
+  function tendCarteCharts() {
+    const el = $("#c-tend-map"); if (!el) return;
+    const TD = D.tendances, f = TD.fenetres.includes(S.tcF) ? S.tcF : "12", niv = S.tcNiv;
+    const rows = tendRows(niv, f);
+    const rowOf = x => niv === "Province" ? rows.find(u => norm(u.nom) === norm(x.province)) : niv === "Zone de santé" ? rows.find(u => norm(u.nom) === norm(x.data_zone)) : rows.find(u => norm(u.nom) === norm(x.data_zone) && norm(u.zone) === norm(S.tcZone));
+    const code = { croissance: 3, stable: 2, decroissance: 1, na: null };
+    const tipOf = x => { const r = rowOf(x); return `<b>${esc(niv === "Province" ? x.province : x.data_zone)}</b>${r ? `<div class="row"><span>${T("Catégorie")}</span><b>${esc(T((TCAT.find(c => c[0] === r.cat) || ["", ""])[1]))}</b></div><div class="row"><span>${T("Points")}</span><b>${nf(r.pts)}</b></div><div class="row"><span>${T("Cas (fenêtre)")}</span><b>${nf(r.cas)}</b></div><div class="row"><span>↑ / ↓ / total</span><b>${r.up} / ${r.down} / ${r.tot}</b></div>` : `<div class="muted">${T("Non applicable")}</div>`}`; };
+    if (niv === "Aire de santé") {
+      const pv = S.province === "Toutes" ? (TD.unites.find(u => u.niveau === "Zone de santé" && u.nom === S.tcZone) || {}).province : S.province;
+      const feats = zrAireFeats(pv, S.tcZone) || [];
+      Ch.choropleth(el, { features: feats, allFeatures: feats, focus: false, inset: false, countLabel: T("aires"), value: x => { const r = rowOf(x); return r ? code[r.cat] : null; }, colorFn: (v, x) => TCOL[(rowOf(x) || {}).cat || "na"],
+        onClick: x => { const r = rowOf(x); if (r) { S.trNiv = "Aire de santé"; S.trU = r.k; S.trF = f; go("tendances"); } }, legendTitle: T("Catégorie de tendance"), legend: TCAT.map(([c, l]) => ({ color: TCOL[c], label: T(l), count: feats.filter(x => (rowOf(x) || {}).cat === c || (!rowOf(x) && c === "na")).length })),
+        labelMode: "all", labelIf: x => !!rowOf(x), labelRank: x => (rowOf(x) || {}).cas || 0, labelText: x => `${x.data_zone} · ${nf((rowOf(x) || {}).pts)}`, tip: tipOf, unit: T("catégorie") });
+      return;
+    }
+    const feats = (D.map_zones || []).filter(x => S.province === "Toutes" || norm(x.province) === norm(S.province));
+    Ch.choropleth(el, { features: feats, allFeatures: D.map_zones || feats, focus: true, focusIf: x => !!rowOf(x), inset: true, countLabel: T("zones"),
+      insetProvinces: [...new Set(feats.filter(x => !!rowOf(x)).map(x => x.province))], insetLabel: T("Province(s) concernée(s)"),
+      value: x => { const r = rowOf(x); return r ? code[r.cat] : null; }, colorFn: (v, x) => TCOL[(rowOf(x) || {}).cat || "na"],
+      onClick: x => { const r = rowOf(x); if (r) { S.trNiv = niv; S.trU = r.k; S.trF = f; go("tendances"); } },
+      legendTitle: T("Catégorie de tendance"), legend: TCAT.map(([c, l]) => ({ color: TCOL[c], label: T(l), count: feats.filter(x => ((rowOf(x) || {}).cat || "na") === c).length })), tip: tipOf, unit: T("catégorie") });
+  }
+
+  const VIEWS = { "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
   /* Menu latéral en blocs dépliables : un bloc par thème, le bloc de la page ouverte est toujours déplié ;
      les blocs ouverts par l'utilisateur sont mémorisés (navigateur). */
   const NAV_G = {
@@ -4381,6 +4477,7 @@
     const nav = t.closest("#navigation button[data-tab]"); if (nav) { go(nav.dataset.tab, nav.dataset.tab === "journey" ? S.caseKey : undefined); return; }
     const kg = t.closest(".kpi[data-go], .btn[data-go]"); if (kg) { go(kg.dataset.go); return; }
     const hb = t.closest("[data-help]"); if (hb) { showHelp(hb, hb.dataset.help); return; }
+    const td = t.closest("[data-tdet]"); if (td) { e.preventDefault(); const u = (D.tendances?.unites || []).find(x => trKey(x) === td.dataset.tdet); if (u) { S.trNiv = u.niveau; S.trU = td.dataset.tdet; S.trF = S.tab === "tend-synthese" ? S.tsF : S.tcF; go("tendances"); } return; }
     const sgb = t.closest("[data-sig]"); if (sgb) { sigSet(sgb.dataset.sig, sgb.dataset.etat); render(); return; }
     const fb = t.closest("[data-fold]"); if (fb) { const sec = fb.closest(".panel"); sec.classList.toggle("folded"); const f = sec.classList.contains("folded"); fb.textContent = f ? `${T("Afficher")} ▾` : `${T("Masquer")} ▴`; if (!f) Ch.rerenderAll(); return; }
     const tc = t.closest("[data-toc]"); if (tc) { e.preventDefault(); const sec = document.getElementById(tc.dataset.toc); if (sec) { sec.classList.remove("folded"); const fb2 = sec.querySelector("[data-fold]"); if (fb2) fb2.textContent = `${T("Masquer")} ▴`; Ch.rerenderAll(); sec.scrollIntoView({ behavior: "smooth", block: "start" }); } return; }
@@ -4439,7 +4536,7 @@
     const t = e.target;
     if (t.dataset.state === "caseKey") { if (t.value) go("journey", t.value); return; }
     if (t.dataset.state === "zrZone") S.zrAire = "";
-    if (t.dataset.state) { const v = t.value; S[t.dataset.state] = /^\d+$/.test(v) && ["netDepth", "nowH", "fH"].includes(t.dataset.state) ? Number(v) : v; if (t.dataset.state === "fLevel") { S.fTerr = ""; } if (t.dataset.state === "trNiv") { S.trU = ""; } if (t.dataset.state === "opProv") { S.opZone = "Toutes"; } if (t.dataset.state === "pilT") { S.pilZ = ""; S.pilA = ""; const gp = v === "National" ? "Toutes" : v; if ((D.provinces || []).some(x => x.province === gp) || gp === "Toutes") { S.province = gp; S._pilGP = gp; S.zoneSel = ""; S.follZone = "Toutes"; S.idxZone = "Toutes"; provSel.value = gp; } } if (t.dataset.state === "pilZ") { S.pilA = ""; } if (t.dataset.state === "gsProv" || t.dataset.state === "gsDate") { S.gsSel = ""; } if (t.dataset.state === "rtzProv") { S.rtzG = v === "Toutes" ? "National" : `P:${v}`; } render(); }
+    if (t.dataset.state) { const v = t.value; S[t.dataset.state] = /^\d+$/.test(v) && ["netDepth", "nowH", "fH"].includes(t.dataset.state) ? Number(v) : v; if (t.dataset.state === "fLevel") { S.fTerr = ""; } if (t.dataset.state === "trNiv") { S.trU = ""; } if (t.dataset.state === "tsNiv") { S.tsZone = ""; } if (t.dataset.state === "tcNiv") { S.tcZone = ""; } if (t.dataset.state === "opProv") { S.opZone = "Toutes"; } if (t.dataset.state === "pilT") { S.pilZ = ""; S.pilA = ""; const gp = v === "National" ? "Toutes" : v; if ((D.provinces || []).some(x => x.province === gp) || gp === "Toutes") { S.province = gp; S._pilGP = gp; S.zoneSel = ""; S.follZone = "Toutes"; S.idxZone = "Toutes"; provSel.value = gp; } } if (t.dataset.state === "pilZ") { S.pilA = ""; } if (t.dataset.state === "gsProv" || t.dataset.state === "gsDate") { S.gsSel = ""; } if (t.dataset.state === "rtzProv") { S.rtzG = v === "Toutes" ? "National" : `P:${v}`; } render(); }
     if (t.dataset.check) { S[t.dataset.check] = t.checked; render(); }
     if (t.dataset.zrprov !== undefined) { S.province = t.value; S.zrZone = ""; S.zrAire = ""; S.zoneSel = ""; if (provSel) provSel.value = t.value; render(); }
   });
