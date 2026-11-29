@@ -1048,3 +1048,15 @@ Object.assign(window.HUB_EN, {
   "Incidence 21 j / 100 000": "21-day incidence / 100,000", "Incidence pour 100 000 habitants": "Incidence per 100,000 inhabitants", "médiane, cas admis sur 28 jours": "median, cases admitted over 28 days", "8 dernières semaines": "last 8 weeks"
 });
 Object.assign(window.HUB_EN, { "précédents": "previous" });
+/* ---- Croissance ou décroissance (2026-11-29) ---- */
+Object.assign(window.HUB_EN, {
+  "Croissance ou décroissance": "Increasing or decreasing", "Top 10 et classement": "Top 10 and ranking", "Carte des tendances": "Trend map", "Détail par unité et méthodes": "Detail by unit and methods",
+  "unités": "units", "verdict d’ensemble pondéré (boosting) ; points : 100 = croissance unanime, 50 = stable, 0 = décroissance unanime": "weighted ensemble verdict (boosting); points: 100 = unanimous increase, 50 = stable, 0 = unanimous decrease",
+  "provinces": "provinces", "zones de santé": "health zones", "aires de santé": "health areas", "unités dans cette catégorie": "units in this category", "Aucune unité.": "No unit.", "Unité": "Unit", "Cas": "Cases", "Points": "Points",
+  "%/sem (binomiale nég.)": "%/wk (neg. binomial)", "Pente (cas/sem, Theil-Sen)": "Slope (cases/wk, Theil-Sen)", "Classement par points de tendance": "Ranking by trend points",
+  "Toutes les unités applicables, du plus fort signal de croissance (100) au plus fort signal de décroissance (0) ; 50 = stable ; cliquer une unité pour le détail des méthodes": "All applicable units, from the strongest increase signal (100) to the strongest decrease signal (0); 50 = stable; click a unit for the method detail",
+  "Rang": "Rank", "Poids de l’ensemble (boosting)": "Ensemble weights (boosting)", "Erreur (banc d’essai)": "Error (benchmark)", "Poids": "Weight", "Poids normalisé": "Normalised weight",
+  "Mêmes contours que les menus Territoires et Zones à risque (zones GRID3, aires de santé) ; cliquer une unité pour le détail des méthodes": "Same boundaries as the Territories and Risk zones menus (GRID3 zones, health areas); click a unit for the method detail",
+  "Couleur = verdict d’ensemble pondéré des 15 méthodes sur la fenêtre choisie": "Colour = weighted ensemble verdict of the 15 methods over the chosen window", "Chargement des contours des aires de santé…": "Loading health-area boundaries…", "Catégorie de tendance": "Trend category",
+  "Verdict d’ensemble (boosting)": "Ensemble verdict (boosting)", "points": "points", "Province(s) concernée(s)": "Province(s) concerned"
+});
