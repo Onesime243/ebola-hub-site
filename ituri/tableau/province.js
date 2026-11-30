@@ -814,6 +814,7 @@
     const tgtOpts = isProv() ? [["province", "Fichiers provinciaux (liste labo, base chiffrée)"], ...ZONES.map(z => [z.code, "Zone de santé de " + z.nom])] : me ? [[me.code, "Zone de santé de " + me.nom]] : [];
     const tgtName = S.upZone === "province" ? "la province" : `la zone de santé de ${ZN[S.upZone] || ""}`;
     if (SERVED && can) after(() => loadFiles());
+    if (SERVED && isProv() && !PUBLIC) after(() => loadSynchro());
     return `${SERVED && can ? panel("Charger les données", `Les fichiers sont copiés dans le dossier de ${esc(tgtName)} ; les originaux ne sont jamais modifiés. Seules les analyses des fichiers déposés sont refaites ; les autres analyses sont conservées.`,
         `<div class="target"><label class="field">Destination<select data-state="upZone" ${tgtOpts.length < 2 ? "disabled" : ""}>${tgtOpts.map(([v, l]) => `<option value="${v}" ${S.upZone === v ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>
           <span class="note">${S.upZone === "province" ? "Liste labo des confirmés (toutes les zones), base chiffrée du suivi des contacts et des alertes." : "Base de suivi des contacts (J1–J21) ou listage des contacts, liste des cas, liste linéaire des suspects et confirmés, export DHIS2, base des alertes, SBC, recherche active, contours des aires de santé."}</span></div>
@@ -821,6 +822,7 @@
         <div id="up-files" style="margin-top:12px"></div>
         <p class="flex" style="gap:8px;margin-top:12px"><button class="btn primary" data-run="${S.upZone}">Analyser ${S.upZone === "province" ? "la province" : esc(ZN[S.upZone] || "")}</button>${isProv() ? `<button class="btn" data-run="tout">Tout analyser (toutes les zones)</button>` : ""}</p>
         <div class="log" id="log" hidden></div>`) : PUBLIC ? notice("Version en ligne en lecture seule : les fichiers se chargent dans l'outil local de la coordination provinciale.") : !SERVED ? notice("Ouvrez l'outil avec « 00_OUVRIR_OUTIL » pour charger des fichiers ; sinon copiez-les dans donnees/zs/&lt;Zone&gt;/ ou donnees/province/ puis lancez « 02_ANALYSER ».") : ""}
+      ${SERVED && isProv() && !PUBLIC ? panel("Synchronisation DHIS2", "Téléchargement automatique des exports nationaux (liste linéaire, suivi des contacts, prise en charge, laboratoire) avec un jeton d'accès personnel DHIS2, puis analyse complète : le filtre Ituri est appliqué par l'outil. Le jeton reste sur cet ordinateur (config/dhis2.json), il n'est jamais publié.", `<div id="sy-box"><p class="muted small">Chargement…</p></div>`) : ""}
       ${panel("État des données par zone de santé", `Données provinciales : liste labo au ${dfr((P.meta.jusqu_au || {}).labo)} · suivi des contacts au ${dfr((P.meta.jusqu_au || {}).suivi)} · alertes au ${dfr((P.meta.jusqu_au || {}).alertes)}`,
         table("t-data", rows.filter(r => r.cas || r.suivi || r.det || r.alertes), [{ k: "nom", t: "Zone de santé", v: r => `${catSq(r.cat)}${esc(r.nom)}` }, { k: "cas", t: "Cas (liste labo)", num: 1 },
           { k: "suivi", t: "Suivi des contacts (base provinciale)", v: r => r.suivi ? dfr(r.suivi, false) + (t - day(r.suivi) > 2 ? ` <span class="pill warn">${t - day(r.suivi)} j</span>` : "") : "—" },
@@ -869,11 +871,43 @@
     if (S.page !== "donnees") { S.page = "donnees"; render(); }
     pollJob();
   }
-  async function pollJob(reloadOnEnd = true) {
+  /* ---- synchronisation DHIS2 (compte provincial, outil local) ---- */
+  async function loadSynchro() {
+    const box = $("#sy-box"); if (!box) return;
+    let s; try { s = await (await fetch("/api/synchro", { credentials: "same-origin" })).json(); } catch (e) { box.innerHTML = `<p class="note warn">Réglages indisponibles.</p>`; return; }
+    if (s.erreur) { box.innerHTML = `<p class="note warn">${esc(s.erreur)}</p>`; return; }
+    const et = s.etat || {}, der = et.dernier || {}, listes = (s.decouverte || {}).listes || [];
+    const opt = sel => `<option value="">— choisir —</option>${listes.map(l => `<option value="${esc(l.uid)}" ${l.uid === sel ? "selected" : ""}>${esc(l.nom)} · ${esc(l.sortie || l.type || "")}${l.programme ? " · " + esc(l.programme) : ""} (${esc(l.uid)})</option>`).join("")}`;
+    const etatTxt = der.debut ? `Dernière synchronisation : ${esc(der.debut.replace("T", " "))} — ${der.ok ? `<span class="pill ok">réussie</span>` : `<span class="pill warn">incomplète</span>`} ${(der.fichiers || []).map(f => esc(f.fichier)).join(", ")}${(der.erreurs || []).length ? `<br><span class="muted small">${der.erreurs.map(esc).join("<br>")}</span>` : ""}` : "Aucune synchronisation encore effectuée.";
+    box.innerHTML = `<form id="sy-form" class="form" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <label>Adresse du DHIS2<input name="url" type="url" placeholder="https://…/dhis" value="${esc(s.url || "")}" required></label>
+        <label>Jeton d'accès personnel ${s.jeton_present ? `<span class="muted small">(enregistré, se termine par …${esc(s.jeton_fin)} ; laisser vide pour le garder)</span>` : `<span class="muted small">(DHIS2 : Profil → Paramètres → Jetons d'accès personnels)</span>`}<input name="jeton" type="password" autocomplete="off" placeholder="${s.jeton_present ? "••••••••" : "d2pat_…"}"></label>
+        <label>Synchronisation automatique<select name="periodicite_heures">${[[0, "à la demande seulement"], [1, "toutes les heures"], [3, "toutes les 3 heures"], [6, "toutes les 6 heures"], [12, "toutes les 12 heures"], [24, "une fois par jour"]].map(([v, l]) => `<option value="${v}" ${Number(s.periodicite_heures) === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+        <label>Données depuis le<input name="depuis" type="date" value="${esc(s.depuis || "2026-05-01")}"></label>
+        <label class="check"><input name="lancer_analyse" type="checkbox" ${s.lancer_analyse !== false ? "checked" : ""}> Lancer l'analyse complète après chaque téléchargement (tableau de bord mis à jour)</label>
+        <div style="grid-column:1/-1"><b>Exports à télécharger</b> <span class="muted small">— une « liste de lignes » enregistrée dans DHIS2 (application Line Listing) pour chaque fichier ; cliquez « Découvrir » pour remplir les listes${s.decouverte ? ` (découverte du ${esc((s.decouverte.date || "").slice(0, 16).replace("T", " "))}, ${listes.length} listes)` : ""}.</span>
+          <div class="table-wrap" style="margin-top:6px"><table><thead><tr><th>Fichier</th><th>Liste de lignes DHIS2</th><th>Reconnu comme</th></tr></thead><tbody>${(s.exports || []).map(e => `<tr><td>${esc(e.nom)} <span class="muted small">${esc(e.fichier)}</span></td><td>${listes.length ? `<select data-syex="${esc(e.nom)}">${opt(e.visualisation)}</select>` : `<input data-syex="${esc(e.nom)}" placeholder="UID de la liste de lignes" value="${esc(e.visualisation || "")}" maxlength="11">`}</td><td class="muted small">${esc(e.type_attendu)}</td></tr>`).join("")}</tbody></table></div></div>
+        <div style="grid-column:1/-1" class="flex"><button class="btn primary" type="submit">Enregistrer</button><button class="btn" type="button" data-sy="tester">Tester la connexion</button><button class="btn" type="button" data-sy="decouvrir">Découvrir les listes de lignes</button><button class="btn" type="button" data-sy="synchroniser" ${s.jeton_present && s.url ? "" : "disabled"}>Synchroniser maintenant</button></div>
+      </form><p class="muted small" style="margin-top:8px">${etatTxt}</p>`;
+    $("#sy-form").addEventListener("submit", async e => {
+      e.preventDefault(); const f = e.target;
+      const body = { url: f.url.value, periodicite_heures: f.periodicite_heures.value, depuis: f.depuis.value, lancer_analyse: f.lancer_analyse.checked, exports: [...box.querySelectorAll("[data-syex]")].map(x => ({ nom: x.dataset.syex, visualisation: x.value })) };
+      if (f.jeton.value) body.jeton = f.jeton.value;
+      const r = await fetch("/api/synchro", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), credentials: "same-origin" });
+      const j = await r.json().catch(() => ({})); if (!r.ok) { alert(j.erreur || "Enregistrement impossible"); return; }
+      loadSynchro();
+    });
+    box.querySelectorAll("[data-sy]").forEach(b => b.addEventListener("click", async () => {
+      const act = b.dataset.sy, r = await fetch(act === "synchroniser" ? "/api/synchroniser" : "/api/synchro/" + act, { method: "POST", credentials: "same-origin" });
+      const j = await r.json().catch(() => ({})); if (!r.ok) { alert(j.erreur || "Action impossible"); return; }
+      pollJob(act === "synchroniser", act !== "synchroniser" ? () => loadSynchro() : null);
+    }));
+  }
+  async function pollJob(reloadOnEnd = true, apres = null) {
     const s = await (await fetch("/api/etat", { credentials: "same-origin" })).json();
     const log = $("#log") || $("#pub-log");
-    if (log) { log.hidden = false; log.textContent = (s.par ? `${s.type === "publication" ? "Publication" : "Analyse"} : ${s.par} (début ${s.debut})\n` : "") + s.log; log.scrollTop = log.scrollHeight; }
-    if (s.running) setTimeout(() => pollJob(reloadOnEnd), 1200); else if (s.ok && reloadOnEnd && s.type === "analyse") setTimeout(() => location.reload(), 900);
+    if (log) { log.hidden = false; log.textContent = (s.par ? `${s.type === "publication" ? "Publication" : s.type === "synchronisation" ? "Synchronisation DHIS2" : "Analyse"} : ${s.par} (début ${s.debut})\n` : "") + s.log; log.scrollTop = log.scrollHeight; }
+    if (s.running) setTimeout(() => pollJob(reloadOnEnd, apres), 1200); else { if (apres) apres(); if (s.ok && reloadOnEnd && s.type !== "publication") setTimeout(() => location.reload(), 900); }
   }
 
   /* ================================================================== COMPTES */
