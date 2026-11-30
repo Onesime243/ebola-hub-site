@@ -67,6 +67,9 @@
     return buf;
   }
   const parseData = buf => { const t = dec.decode(buf); return JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1)); };
+  /* parties découpées (data/<nom>.js) : « window.DASHBOARD_PARTS = window.DASHBOARD_PARTS || {}; window.DASHBOARD_PARTS["nom"] = {…}; »
+     — l'objet utile commence après l'affectation nommée (le premier « { » du fichier est celui de « || {} ») */
+  const parsePart = (buf, nm) => { const t = dec.decode(buf); const i = t.indexOf('DASHBOARD_PARTS["' + nm + '"]'); const j = t.indexOf("{", i < 0 ? 0 : i); return JSON.parse(t.slice(j, t.lastIndexOf("}") + 1)); };
   const loadScripts = list => list.forEach(src => { const s = document.createElement("script"); s.src = src; s.async = false; document.body.appendChild(s); });
 
   /* fichiers téléchargeables et images (rapports, cartes, présentations) : déchiffrés à la demande */
@@ -100,7 +103,7 @@
       /* parties chargées à la demande (parcours, prévisions, indicateurs) : même mécanisme que l'outil installé */
       if (!per) { let f = []; try { f = JSON.parse(sessionStorage.getItem("hub-parts") || "[]"); } catch (e) { f = []; }
         const parts = (window.DASHBOARD_DATA.meta || {}).parts || {};
-        for (const nm of f) { if (!parts[nm]) continue; try { Object.assign(window.DASHBOARD_DATA, parseData(await fetchPlain("data/" + nm + ".js"))); } catch (e) { console.warn("partie", nm, e); } } }
+        for (const nm of f) { if (!parts[nm]) continue; try { Object.assign(window.DASHBOARD_DATA, parsePart(await fetchPlain("data/" + nm + ".js"), nm)); } catch (e) { console.warn("partie", nm, e); window.HUB_PARTS_ECHEC = (window.HUB_PARTS_ECHEC || []).concat(nm); } } }
       loadScripts(["i18n.js", "i18n_en.js", "charts.js", "xlsx.js", "outil.js", "app.js"]);
     } catch (e) {
       if (e && e.cle) { toLogin("La version en ligne a été mise à jour : reconnectez-vous."); return; }

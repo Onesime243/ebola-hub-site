@@ -4317,7 +4317,16 @@
   /* ---- parties du jeu de données chargées à la demande ---- */
   const PARTS_FOR = { index: "parcours", journey: "parcours", recon: "parcours", chains: "parcours", vaccycles: "parcours", followup: "parcours", superspreading: "parcours", rings: "parcours", forecast: "previsions", indicateurs: "indicateurs" };
   function partMissing(tab) { const need = PARTS_FOR[tab]; if (!need) return null; const keys = ((D.meta && D.meta.parts) || {})[need]; if (!keys) return null; return keys.some(k => !(k in D)) ? need : null; }
-  function loadPart(name) { let f = []; try { f = JSON.parse(sessionStorage.getItem("hub-parts") || "[]"); } catch (e) { f = []; } if (!f.includes(name)) f.push(name); try { sessionStorage.setItem("hub-parts", JSON.stringify(f)); } catch (e) { /* stockage indisponible */ } location.reload(); }
+  function loadPart(name) {
+    let f = []; try { f = JSON.parse(sessionStorage.getItem("hub-parts") || "[]"); } catch (e) { f = []; }
+    // garde-fou : si la partie a déjà été demandée (rechargement précédent) et manque encore, on ne recharge pas en boucle
+    if (f.includes(name) || (window.HUB_PARTS_ECHEC || []).includes(name)) {
+      $("#content").innerHTML = `<div class="empty">${T("Données détaillées indisponibles pour cette page (chargement de la partie « {0} » impossible). Rechargez la page ou lancez l’actualisation complète.").replace("{0}", name)}</div>`;
+      return;
+    }
+    f.push(name); try { sessionStorage.setItem("hub-parts", JSON.stringify(f)); } catch (e) { /* stockage indisponible */ }
+    location.reload();
+  }
   /* ---- mode réunion ---- */
   function applyReunion(on) { document.documentElement.classList.toggle("reunion", !!on); localSet("hub-reunion", on ? "1" : "0"); const b = $("#reunion-toggle"); if (b) { b.classList.toggle("on", !!on); b.textContent = `${on ? "▣" : "▢"} ${T("Réunion")}`; } }
 
