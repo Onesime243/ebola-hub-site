@@ -1060,3 +1060,5 @@ Object.assign(window.HUB_EN, {
   "Couleur = verdict d’ensemble pondéré des 15 méthodes sur la fenêtre choisie": "Colour = weighted ensemble verdict of the 15 methods over the chosen window", "Chargement des contours des aires de santé…": "Loading health-area boundaries…", "Catégorie de tendance": "Trend category",
   "Verdict d’ensemble (boosting)": "Ensemble verdict (boosting)", "points": "points", "Province(s) concernée(s)": "Province(s) concerned"
 });
+/* ---- Menus en un mot (2026-11-30) ---- */
+Object.assign(window.HUB_EN, { "Tendances": "Trends", "PEC": "Management", "Admin": "Admin" });
