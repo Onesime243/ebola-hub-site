@@ -89,7 +89,7 @@
     lab: "Tous", labTab: "act", nowH: 30, fLevel: "National", fTerr: "National", pcT: "National", pcZ: "", fTarget: "confirmes", fH: 30, tables: {},
     ovStack: "aucun", netIcons: true, gen: "0", idxPeriod: "0", ssSet: "", ssPlace: "Tous", ssMin: "2", ssCases: true, dynG: "National", growBase: "dds", growWin: "12s", dyStack: "sexe", dyBase: "o", dyDays: "60", rtDays: "120",
     siCmp: false, rlWin: "28j", projH: "30", distK: "dds_notification", recZone: "", recSup: "0.3", recColor: "issue", recX: "onset", recIcons: true, recDoc: false, epiMin: "3", resZone: "", perfG: "National",
-    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", trNiv: "National", trU: "", trF: "12", sgEtat: "tous", tsNiv: "Zone de santé", tsF: "12", tsZone: "", tcNiv: "Zone de santé", tcF: "12", tcZone: ""
+    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", trNiv: "National", trU: "", trF: "12", seU: "National", seH: "120", sgEtat: "tous", tsNiv: "Zone de santé", tsF: "12", tsZone: "", tcNiv: "Zone de santé", tcF: "12", tcZone: ""
   };
   const TABS = [
     { id: "briefing", t: "Briefing du jour", g: "Situation", i: "M4 4h16v2H4zm0 5h10v2H4zm0 5h16v2H4zm0 5h10v2H4zm12-5 2 2 4-4-1.4-1.4L18 14.2l-.6-.6z" },
@@ -105,6 +105,10 @@
     { id: "tend-synthese", t: "Top 10 et classement", g: "Tendances", i: "M3 20h18v2H3zm2-3 4-5 4 3 6-8 1.6 1.2-7.2 9.6-4-3L6.6 18z" },
     { id: "tend-carte", t: "Carte des tendances", g: "Tendances", i: "M15 4 9 2 3 4v18l6-2 6 2 6-2V2zM9 4.4l6 2v13.2l-6-2z" },
     { id: "tendances", t: "Détail par unité et méthodes", g: "Tendances", i: "M3 20h18v2H3zm1-4 4-6 3 3 4-7 3 4 3-5 1.5 1.3-4.5 7-3-4-4 7-3-3-3.5 5.2z" },
+    { id: "sei-param", t: "Paramètres et calibration", g: "Modèle", i: "M3 17h3l3-8 4 12 3-8h5v2h-3.6l-4.4 12-4-12-1.6 4H3z" },
+    { id: "sei-proj", t: "Projection et scénarios", g: "Modèle", i: "M3 3h2v16h16v2H3zm4 11 4-5 4 3 6-8 1.6 1.2-7.2 9.6-4-3L8.6 16z" },
+    { id: "sei-ctrl", t: "Contrôle optimal et ressources", g: "Modèle", i: "M12 2 3 7v6c0 5 4 9 9 10 5-1 9-5 9-10V7zm-1 13-3-3 1.4-1.4L11 12.2l4.6-4.6L17 9z" },
+    { id: "sei-metho", t: "Méthodologie du modèle", g: "Modèle", i: "M4 3h12l4 4v14H4zm2 2v14h12V8h-3V5zm2 6h8v2H8zm0 4h8v2H8z" },
     { id: "followup", t: "Suivi des contacts", g: "Contacts", i: "M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm-8 19c0-4.4 3.6-8 8-8s8 3.6 8 8H4zm12.5-7.5 2 2 4-4-1.4-1.4-2.6 2.6-.6-.6z" },
     { id: "index", t: "Cas index", g: "Contacts", i: "M4 6h16v2H4zm0 5h16v2H4zm0 5h10v2H4z", priv: true },
     { id: "journey", t: "Parcours du cas", g: "Contacts", i: "M12 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-7 18c0-3.9 3.1-7 7-7s7 3.1 7 7H5zM19 3l3 3-3 3", priv: true },
@@ -4411,7 +4415,357 @@
       legendTitle: T("Catégorie de tendance"), legend: TCAT.map(([c, l]) => ({ color: TCOL[c], label: T(l), count: feats.filter(x => ((rowOf(x) || {}).cat || "na") === c).length })), tip: tipOf, unit: T("catégorie") });
   }
 
-  const VIEWS = { "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
+  /* ================= MODÈLE SEIHDR : paramètres, projection interactive, contrôle optimal (2026-11-30) ================= */
+  const SEI = () => D.seihdr || null;
+  const seiUnits = () => (SEI()?.unites || []);
+  const seiUnit = () => { const us = seiUnits(); return us.find(u => u.nom === S.seU) || us[0] || null; };
+  const SEI_ORIG = { donnees: ["Données du National", "--good"], donnees_repli: ["Données (repli province / national)", "--accent"], litterature: ["Littérature", "--s2"], hypothese: ["Hypothèse", "--warn"], saisi: ["Saisi par l’utilisateur", "--critical"] };
+  const SEI_COL = { prevention: "--good", isolement: "--s2", traitement: "--warn", inhumation: "--critical" };
+  const seiOver = () => { try { return JSON.parse(localGet("hub-seihdr-params") || "{}") || {}; } catch (e) { return {}; } };
+  const seiVals = u => { const o = seiOver(); const v = {}; for (const k in u.parametres) v[k] = (o[k] !== undefined && o[k] !== null && o[k] !== "") ? Number(o[k]) : u.parametres[k].valeur; return v; };
+  const seiLev = () => S.seLev || (S.seLev = { prevention: 0, isolement: 0, traitement: 0, inhumation: 0 });
+  /* --- même formulation que scripts/seihdr.py --- */
+  function seiTaux(v, N, ctl) {
+    const p = { N };
+    p.sigma = 1 / Math.max(v.incubation_j, 1);
+    const pH = Math.min(Math.max(v.part_hospitalisee, .02), .98), cfrc = Math.min(Math.max(v.letalite_communautaire, .01), .99), cfrh = Math.min(Math.max(v.letalite_cte, .01), .99);
+    const rc = 1 / (cfrc * v.duree_symptomes_deces_j + (1 - cfrc) * v.duree_symptomes_guerison_j);
+    p.delta_I = cfrc * rc; p.gamma_I = (1 - cfrc) * rc;
+    p.tau0 = pH * (p.gamma_I + p.delta_I) / (1 - pH);
+    p.r_H = 1 / (cfrh * v.duree_cte_deces_j + (1 - cfrh) * v.duree_cte_sortie_j);
+    p.delta_H = cfrh * p.r_H; p.gamma_H = (1 - cfrh) * p.r_H;
+    p.kappa0 = 1 / Math.max(v.delai_inhumation_j, .25);
+    p.rho_H = v.transmission_relative_cte; p.rho_D = v.transmission_relative_funeraire; p.e_tr = v.reduction_letalite_traitement;
+    const pHmax = ctl.part_hospitalisee_max || .95;
+    p.tau_max = Math.max(p.tau0, pHmax * (p.gamma_I + p.delta_I) / (1 - pHmax), 1 / (ctl.delai_isolement_max_j || 1));
+    p.kappa_max = Math.max(p.kappa0, 1 / (ctl.delai_inhumation_min_j || .5));
+    p.pH = pH; p.cfr_c = cfrc; p.cfr_h = cfrh;
+    return p;
+  }
+  function seiR0(beta, p, sfrac = 1, u = [0, 0, 0, 0]) {
+    const tau = p.tau0 + u[1] * (p.tau_max - p.tau0), dH = p.delta_H * (1 - p.e_tr * u[2]), kap = p.kappa0 + u[3] * (p.kappa_max - p.kappa0);
+    const a = p.gamma_I + p.delta_I + tau, b = p.r_H, pH = tau / a;
+    return sfrac * beta * ((1 - u[0]) / a + pH * p.rho_H * (1 - u[0]) / b + (p.rho_D * (1 - u[3]) / kap) * (p.delta_I / a + pH * dH / b));
+  }
+  function seiRhs(y, beta, p, u) {
+    const [Sx, E, I, H, Dd] = y;
+    const tau = p.tau0 + u[1] * (p.tau_max - p.tau0), dH = p.delta_H * (1 - p.e_tr * u[2]), gH = p.r_H - dH, kap = p.kappa0 + u[3] * (p.kappa_max - p.kappa0);
+    const lam = beta * ((1 - u[0]) * I + p.rho_H * (1 - u[0]) * H + p.rho_D * (1 - u[3]) * Dd) / p.N, inc = p.sigma * E, dec = p.delta_I * I + dH * H;
+    return [-lam * Sx, lam * Sx - inc, inc - (p.gamma_I + p.delta_I + tau) * I, tau * I - (gH + dH) * H, dec - kap * Dd, p.gamma_I * I + gH * H, kap * Dd, dec, inc];
+  }
+  function seiSim(y0, beta, p, T, dt, u) {
+    const n = Math.round(T / dt), Y = [y0.slice()]; let y = y0.slice();
+    const add = (a, b, h) => a.map((v, i) => v + h * b[i]);
+    for (let i = 0; i < n; i++) {
+      const k1 = seiRhs(y, beta, p, u), k2 = seiRhs(add(y, k1, dt / 2), beta, p, u), k3 = seiRhs(add(y, k2, dt / 2), beta, p, u), k4 = seiRhs(add(y, k3, dt), beta, p, u);
+      y = y.map((v, j) => Math.max(0, v + dt / 6 * (k1[j] + 2 * k2[j] + 2 * k3[j] + k4[j])));
+      Y.push(y);
+    }
+    return Y;
+  }
+  function seiResume(Y, dt, p, u) {
+    const kap = p.kappa0 + u[3] * (p.kappa_max - p.kappa0), k = Math.round(7 / dt);
+    const hebdo = []; for (let i = k; i < Y.length; i += k) hebdo.push(Y[i][8] - Y[i - k][8]);
+    const inc = Y.map((r, i) => i ? (r[8] - Y[i - 1][8]) / dt : 0);
+    let ip = 0; inc.forEach((v, i) => { if (v > inc[ip]) ip = i; });
+    let ih = 0; Y.forEach((r, i) => { if (r[3] > Y[ih][3]) ih = i; });
+    return { hebdo, cas: Y[Y.length - 1][8] - Y[0][8], deces: Y[Y.length - 1][7] - Y[0][7], picJour: ip * dt, picCasJour: inc[ip], picCasSem: hebdo.length ? Math.max(...hebdo) : null,
+             picLits: Y[ih][3], picLitsJour: ih * dt, picInh: Math.max(...Y.map(r => kap * r[4])), finSem: hebdo.length ? hebdo[hebdo.length - 1] : null, H: Y.map(r => r[3]), M: Y.map(r => r[7]), picPasse: ip * dt <= 7, regime: ip * dt <= 7 ? "decroissance" : ip >= inc.length - 1 ? "croissance_lente" : "pic" };
+  }
+  const seiDate = (u, j) => { const d = new Date(u.fin_fenetre + "T00:00:00"); d.setDate(d.getDate() + Math.round(j)); return d.toISOString().slice(0, 10); };
+  const seiBadgeOrig = o => { const x = SEI_ORIG[o] || SEI_ORIG.litterature; return `<span class="badge" style="background:${col(x[1])}22;color:${col(x[1])}">${T(x[0])}</span>`; };
+  const seiUnitSel = () => `<select data-state="seU">${["National", "Province", "Zone de santé"].map(n => { const us = seiUnits().filter(u => u.niveau === n); return us.length ? `<optgroup label="${T(n)}">${us.map(u => `<option value="${esc(u.nom)}" ${u.nom === (seiUnit() || {}).nom ? "selected" : ""}>${esc(u.nom)}${u.province ? ` (${esc(u.province)})` : ""}</option>`).join("")}</optgroup>` : ""; }).join("")}</select>`;
+  function seiHeader(u, page) {
+    const cb = u.calibration, r = u.projection.resume, st = cb.R0 > 1.05 ? "crit" : cb.R0 < .95 ? "good" : "warn";
+    const nav = [["sei-param", "Paramètres et calibration"], ["sei-proj", "Projection et scénarios"], ["sei-ctrl", "Contrôle optimal et ressources"], ["sei-metho", "Méthodologie du modèle"]];
+    return `<div class="sei-top"><div class="sei-nav">${nav.map(([id, t]) => `<button class="btn sm ${id === page ? "on" : ""}" data-go="${id}">${T(t)}</button>`).join("")}</div>
+      <div class="flex"><label class="field">${T("Unité")} ${seiUnitSel()}</label><span class="muted small">${T("population GRID3")} ${nf(u.population)} · ${T("fenêtre de calibration")} ${dshort(u.fenetre.debut)} → ${dshort(u.fin_fenetre)} (${u.fenetre.n} ${T("semaines")}, ${nf(u.fenetre.cas)} ${T("cas")})</span></div></div>
+      <div class="grid g4">
+        ${kpi2("R0 calibré", nf(cb.R0, 2), { status: st, note: `IC 95 % ${nf(cb.R0_ic95[0], 2)}–${nf(cb.R0_ic95[1], 2)} · ${T("R effectif")} ${nf(cb.R_eff, 2)}` })}
+        ${kpi2("Qualité de l’ajustement", cb.erreur_pct === null || cb.erreur_pct === undefined ? "—" : `± ${nf(cb.erreur_pct, 0)} %`, { status: cb.erreur_pct <= 15 ? "good" : cb.erreur_pct <= 30 ? "warn" : "crit", note: `${T("erreur moyenne")} · ${T("écart type")} ${nf(cb.rmse, 1)} ${T("cas/sem")}` })}
+        ${kpi2("Pic (sans effort supplémentaire)", r.regime === "pic" ? dfmt(r.pic_date) : r.regime === "decroissance" ? T("déjà dépassé") : T("Plateau (R ≈ 1)"), { status: r.regime === "pic" ? "crit" : r.regime === "decroissance" ? "good" : "warn", note: r.regime === "pic" ? `${nf(r.pic_cas_semaine, 0)} ${T("cas/sem")} · ${nf(r.pic_lits, 0)} ${T("lits CTE au pic")}` : `${nf(r.fin_cas_semaine, 0)} ${T("cas/sem à l’horizon")} (${nf(u.projection.horizon_jours, 0)} j)` })}
+        ${kpi2("Où se fait la transmission", `${pc(cb.contributions.pct.communaute, 0)}`, { status: "", note: `${T("communauté")} · ${T("CTE")} ${pc(cb.contributions.pct.cte, 0)} · ${T("funérailles")} ${pc(cb.contributions.pct.funerailles, 0)}`, spark: null })}
+      </div>`;
+  }
+  const seiIntro = () => `<div class="notice small">${T("Modèle compartimental SEIHDR (susceptibles, exposés, infectieux, admis en CTE, décédés non inhumés, retirés) calibré sur les cas confirmés par semaine, corrigés de la complétude de saisie. Les projections sont des scénarios conditionnels (mélange homogène dans l’unité), pas des prédictions : les utiliser pour dimensionner la riposte et comparer des stratégies, en complément du nowcasting et des prévisions courtes.")}</div>`;
+
+  /* ---------- page 1 : paramètres et calibration ---------- */
+  function seiParamView() {
+    const Z = SEI(); if (!Z || !seiUnits().length) return `<div class="empty">${T("Modèle SEIHDR non calculé : lancez l’actualisation complète.")}</div>`;
+    const u = seiUnit(), lib = Z.bibliotheque, over = seiOver(), vals = seiVals(u);
+    const cards = Object.keys(lib).map(k => {
+      const sp = lib[k], pv = u.parametres[k] || {}, o = over[k] !== undefined && over[k] !== "" ? "saisi" : pv.origine;
+      const refs = (sp.references || []).map(r => `<li>${esc(r.auteur || "")} (${r.annee || ""})${r.titre ? `, <i>${esc(r.titre)}</i>` : ""}${r.revue ? `, ${esc(r.revue)}` : ""}${r.doi ? ` · <a href="https://doi.org/${esc(r.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}${r.valeur ? ` — <b>${esc(r.valeur)}</b>` : ""}</li>`).join("");
+      const pub = sp.pubmed ? `<a class="btn sm" href="https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(sp.pubmed)}&sort=date" target="_blank" rel="noopener" title="${T("Publications récentes sur PubMed")}">PubMed ↗</a>` : "";
+      const unit = sp.unite === "proportion" ? "%" : sp.unite === "jours" ? T("j") : sp.unite === "rapport" ? "×" : "";
+      const shown = sp.unite === "proportion" ? nf(100 * vals[k], 1) : nf(vals[k], 2);
+      const step = sp.unite === "proportion" ? 0.5 : 0.1, lo = sp.plage ? (sp.unite === "proportion" ? 100 * sp.plage[0] : sp.plage[0]) : "", hi = sp.plage ? (sp.unite === "proportion" ? 100 * sp.plage[1] : sp.plage[1]) : "";
+      return `<div class="panel sei-card ${o === "saisi" ? "edited" : ""}"><div class="sei-card-head"><b>${esc(T(sp.libelle))}</b>${seiBadgeOrig(o)}${pv.n ? `<span class="muted small">n = ${nf(pv.n)}</span>` : ""}</div>
+        <div class="sei-val"><input type="number" data-seip="${k}" data-prop="${sp.unite === "proportion" ? 1 : 0}" value="${shown}" step="${step}" min="${lo}" max="${hi}"><span class="unit">${unit}</span>
+          ${sp.plage ? `<span class="muted small">${T("plage plausible")} ${sp.unite === "proportion" ? `${nf(100 * sp.plage[0])}–${nf(100 * sp.plage[1])} %` : `${nf(sp.plage[0], 1)}–${nf(sp.plage[1], 1)}`}</span>` : ""}</div>
+        ${sp.note ? `<p class="small muted">${esc(T(sp.note))}</p>` : ""}${refs ? `<details><summary>${T("Références")} (${(sp.references || []).length})</summary><ul class="sei-refs">${refs}</ul></details>` : ""}<div class="flex">${pub}</div></div>`;
+    }).join("");
+    const rows = seiUnits().map(x => ({ ...x, r0: x.calibration.R0, r0lo: x.calibration.R0_ic95[0], r0hi: x.calibration.R0_ic95[1], r2: x.calibration.erreur_pct, regime: x.projection.resume.regime, pic: x.projection.resume.pic_date, pics: x.projection.resume.pic_cas_semaine, lits: x.projection.resume.pic_lits, d180: x.projection.resume.deces_nouveaux, cas: x.fenetre.cas }));
+    const tx = u.taux;
+    return `${seiHeader(u, "sei-param")}${seiIntro()}
+    ${panel("Ajustement du modèle à la courbe observée", `${T("Cas confirmés par semaine de notification ; barres = observés, tirets = corrigés de la complétude, ligne = modèle ajusté sur la fenêtre, pointillés = projection sans effort supplémentaire avec l’incertitude sur β")}`, `<div id="c-sei-fit"></div>`, { png: "c-sei-fit", fold: false })}
+    <div class="grid g21">
+      ${panel("Taux du modèle (dérivés des paramètres)", T("Valeurs journalières utilisées par les équations ; β est calibré, les autres taux découlent des durées et proportions ci-dessous"), `<div class="statgrid">
+        ${[["β (transmission)", nf(u.calibration.beta, 3), `IC 95 % ${nf(u.calibration.beta_ic95[0], 3)}–${nf(u.calibration.beta_ic95[1], 3)}`], ["σ (1/incubation)", nf(tx.sigma, 3), `${nf(1 / tx.sigma, 1)} j`], ["τ (admission)", nf(tx.tau0, 3), `${T("délai implicite")} ${nf(tx.delai_admission_implicite, 1)} j · ${pc(100 * tx.tau0 / (tx.tau0 + tx.gamma_I + tx.delta_I), 0)} ${T("admis")}`],
+           ["γ_I / δ_I (communauté)", `${nf(tx.gamma_I, 3)} / ${nf(tx.delta_I, 3)}`, `${T("létalité")} ${pc(100 * tx.delta_I / (tx.gamma_I + tx.delta_I), 0)}`], ["γ_H / δ_H (CTE)", `${nf(tx.gamma_H, 3)} / ${nf(tx.delta_H, 3)}`, `${T("létalité")} ${pc(100 * tx.delta_H / tx.r_H, 0)} · ${T("séjour")} ${nf(1 / tx.r_H, 1)} j`], ["κ (inhumation)", nf(tx.kappa0, 2), `${nf(1 / tx.kappa0, 1)} j`],
+           ["ρ_H, ρ_D", `${nf(tx.rho_H, 2)} · ${nf(tx.rho_D, 2)}`, T("transmissibilité relative CTE, funérailles")], ["Semence initiale", nf(u.calibration.seed, 2), T("facteur ajusté sur l’état initial")]].map(([l, v, n]) => `<div class="stat"><span>${T(l)}</span><b>${v}</b><small>${n}</small></div>`).join("")}</div>`, { fold: false })}
+      ${panel("Lecture", null, `<ul class="sei-read">${seiLectureCal(u).map(s => `<li>${s}</li>`).join("")}</ul>`, { fold: false })}
+    </div>
+    ${panel("Paramètres du modèle : origine, valeur et sources", `${T("Les valeurs « Données » sont recalculées à chaque actualisation ; les autres viennent de la littérature (références ci-dessous) ou sont des hypothèses. Modifier une valeur l’applique au simulateur (page Projection) pour toutes les unités ; β calibré est conservé.")}`,
+      `<div class="flex between"><span class="muted small">${Object.keys(over).filter(k => over[k] !== "").length ? `${Object.keys(over).filter(k => over[k] !== "").length} ${T("paramètre(s) modifié(s) par vous")}` : T("aucune valeur modifiée")}</span><button class="btn sm" data-seireset="1">${T("Rétablir les valeurs calculées")}</button></div><div class="sei-cards">${cards}</div>`, { fold: false })}
+    ${panel("Calibration par unité", T("R0 ajusté sur les 12 dernières semaines complètes ; cliquer une ligne pour choisir l’unité"), table("sei-units", rows, [
+      { k: "niveau", t: "Niveau" }, { k: "nom", t: "Unité", v: x => `${esc(x.nom)}${x.province ? ` <span class="muted small">${esc(x.province)}</span>` : ""}` }, { k: "cas", t: "Cas (fenêtre)", num: true },
+      { k: "r0", t: "R0", num: true, d: 2, v: x => `<b style="color:${col(x.r0 > 1.05 ? "--critical" : x.r0 < .95 ? "--good" : "--warn")}">${nf(x.r0, 2)}</b> <span class="muted small">${nf(x.r0lo, 2)}–${nf(x.r0hi, 2)}</span>` },
+      { k: "r2", t: "Erreur (%)", num: true, d: 0 }, { k: "pic", t: "Pic (sans effort)", v: x => x.regime === "pic" ? dshort(x.pic) : `<span class="muted">${T(x.regime === "decroissance" ? "dépassé" : "plateau")}</span>`, sortv: x => x.regime === "pic" ? x.pic : x.regime }, { k: "pics", t: "Cas/sem au pic", num: true, d: 0 }, { k: "lits", t: "Lits au pic", num: true, d: 0 }, { k: "d180", t: "Décès à l’horizon", num: true, d: 0 }
+    ], { rowClick: true, rowKey: x => x.nom, search: true, sort: "r0", selected: x => x.nom === u.nom }), { csv: "sei-units", fold: false })}`;
+  }
+  function seiLectureCal(u) {
+    const cb = u.calibration, r = u.projection.resume, c = cb.contributions.pct, out = [];
+    out.push(cb.R0 > 1.05 ? T("Sur {0}, chaque cas en génère en moyenne {1} (IC 95 % {2}–{3}) : l’épidémie progresse tant que l’effort ne change pas.").replace("{0}", esc(u.nom)).replace("{1}", nf(cb.R0, 2)).replace("{2}", nf(cb.R0_ic95[0], 2)).replace("{3}", nf(cb.R0_ic95[1], 2))
+      : cb.R0 < .95 ? T("Sur {0}, R0 = {1} (IC 95 % {2}–{3}) : la transmission recule au niveau d’effort actuel ; le risque est le relâchement.").replace("{0}", esc(u.nom)).replace("{1}", nf(cb.R0, 2)).replace("{2}", nf(cb.R0_ic95[0], 2)).replace("{3}", nf(cb.R0_ic95[1], 2))
+      : T("Sur {0}, R0 = {1} (IC 95 % {2}–{3}) : transmission au seuil ; un effort supplémentaire modeste fait basculer la courbe.").replace("{0}", esc(u.nom)).replace("{1}", nf(cb.R0, 2)).replace("{2}", nf(cb.R0_ic95[0], 2)).replace("{3}", nf(cb.R0_ic95[1], 2)));
+    const top = [["communauté", c.communaute], ["CTE", c.cte], ["funérailles", c.funerailles]].sort((a, b) => b[1] - a[1])[0];
+    out.push(T("La transmission se fait surtout dans la {0} ({1}) ; c’est le levier qui a le plus d’effet.").replace("{0}", T(top[0])).replace("{1}", pc(top[1], 0)));
+    out.push(r.regime === "decroissance" ? T("Sans effort supplémentaire, le pic est dépassé : {0} cas/sem attendus à l’horizon ({1} décès supplémentaires sur la période).").replace("{0}", nf(r.fin_cas_semaine, 0)).replace("{1}", nf(r.deces_nouveaux, 0))
+      : r.regime === "pic" ? T("Sans effort supplémentaire, le pic arriverait vers le {0} avec {1} cas/sem et {2} lits CTE occupés ; {3} décès supplémentaires sur l’horizon.").replace("{0}", dfmt(r.pic_date)).replace("{1}", nf(r.pic_cas_semaine, 0)).replace("{2}", nf(r.pic_lits, 0)).replace("{3}", nf(r.deces_nouveaux, 0))
+      : T("Sans effort supplémentaire, la courbe reste en plateau ou en croissance lente : {0} cas/sem à l’horizon et {1} décès supplémentaires.").replace("{0}", nf(r.fin_cas_semaine, 0)).replace("{1}", nf(r.deces_nouveaux, 0)));
+    if (cb.erreur_pct !== null && cb.erreur_pct > 30) out.push(T("Ajustement médiocre (erreur moyenne élevée) : courbe irrégulière ou effectifs faibles, lire les projections avec prudence."));
+    return out;
+  }
+  function seiParamCharts() {
+    const u = seiUnit(); if (!u) return;
+    const el = $("#c-sei-fit"); if (!el) return;
+    const rows = u.semaines.map((s, i) => ({ x: s, obs: u.observes[i], corr: u.observes_corriges[i], fit: null, proj: null, lo: null, hi: null }));
+    const fi = rows.findIndex(r => r.x === u.fenetre.debut);
+    u.fenetre.ajuste.forEach((v, i) => { if (rows[fi + i]) rows[fi + i].fit = v; });
+    const H = u.projection.resume.hebdo.slice(0, 16), b = u.projection.bandes;
+    H.forEach((v, i) => rows.push({ x: seiDate(u, 7 * i), obs: null, corr: null, fit: null, proj: v, lo: b.bas.hebdo[i], hi: b.haut.hebdo[i] }));
+    Ch.xy(el, { data: rows, x: "x", xLabel: (d, r, full) => full ? dfmt(d) : dshort(d), height: 300, shade: { from: u.semaines.length, label: T("projection") },
+      series: [{ key: "obs", label: T("Observés"), color: "--s1", type: "bar" }, { key: "corr", label: T("Corrigés de la complétude"), color: "--ink-2", type: "line", dash: "4 3", width: 1.4, markers: false },
+               { key: "fit", label: T("Modèle ajusté"), color: "--brand-2", type: "line", width: 2.4, markers: false }, { key: "proj", label: T("Projection sans effort supplémentaire"), color: "--brand-2", type: "line", dash: "6 4", markers: false }],
+      band: { lo: "lo", hi: "hi", color: "--brand-2", label: T("IC 95 % (β)") } });
+  }
+
+  /* ---------- page 2 : projection interactive ---------- */
+  const SEI_LEV_UI = {
+    prevention: { t: "Prévention et vaccination", d: "Vaccination en anneau, engagement communautaire, PCI : réduit la transmission dans la communauté et en CTE", f: (v, p, x) => `${T("transmission réduite de")} ${pc(100 * x, 0)}` },
+    isolement: { t: "Isolement précoce", d: "Recherche active et admission rapide des malades : raccourcit le délai symptômes → isolement", f: (v, p, x) => { const tau = p.tau0 + x * (p.tau_max - p.tau0); return `${T("délai d’admission")} ${nf(1 / (tau + p.gamma_I + p.delta_I), 1)} j · ${pc(100 * tau / (tau + p.gamma_I + p.delta_I), 0)} ${T("admis")}`; } },
+    traitement: { t: "Traitement en CTE", d: "Anticorps monoclonaux précoces, soins de support : réduit la létalité des patients admis", f: (v, p, x) => `${T("létalité en CTE")} ${pc(100 * p.cfr_h * (1 - p.e_tr * x), 0)}` },
+    inhumation: { t: "Inhumation sécurisée", d: "Équipes EDS, alerte des décès communautaires : accélère l’inhumation et supprime la transmission funéraire", f: (v, p, x) => `${T("inhumation en")} ${nf(1 / (p.kappa0 + x * (p.kappa_max - p.kappa0)), 1)} j · ${T("transmission funéraire")} −${pc(100 * x, 0)}` }
+  };
+  function seiScenario(u, lev, H) {
+    const Z = SEI(), vals = seiVals(u), p = seiTaux(vals, u.population, Z.controle_config), beta = u.calibration.beta;
+    const y0 = ["S", "E", "I", "H", "D", "R", "B", "M", "C"].map(k => u.etat_fin[k]);
+    const uu = [lev.prevention, lev.isolement, lev.traitement, lev.inhumation].map(v => Math.min(1, Math.max(0, Number(v) || 0)));
+    const dt = .5;
+    const base = seiResume(seiSim(y0, beta, p, H, dt, [0, 0, 0, 0]), dt, p, [0, 0, 0, 0]), sc = seiResume(seiSim(y0, beta, p, H, dt, uu), dt, p, uu);
+    return { p, beta, uu, dt, base, sc, R0base: seiR0(beta, p, y0[0] / p.N), R0sc: seiR0(beta, p, y0[0] / p.N, uu) };
+  }
+  function seiProjView() {
+    const Z = SEI(); if (!Z || !seiUnits().length) return `<div class="empty">${T("Modèle SEIHDR non calculé : lancez l’actualisation complète.")}</div>`;
+    const u = seiUnit(), lev = seiLev(), H = Number(S.seH || 120);
+    const opt = u.strategies ? u.strategies.find(s => s.id === "combinee") : null;
+    const sliders = LEV_KEYS().map(k => { const ui = SEI_LEV_UI[k]; return `<div class="sei-lev" style="--c:${col(SEI_COL[k])}"><div class="flex between"><b>${T(ui.t)}</b><span class="sei-levv" data-seilv="${k}">${pc(100 * lev[k], 0)}</span></div>
+      <input type="range" min="0" max="100" step="5" value="${Math.round(100 * lev[k])}" data-sei="${k}"><div class="muted small" data-seild="${k}"></div><div class="muted small">${T(ui.d)}</div></div>`; }).join("");
+    const presets = `<div class="flex"><span class="muted small">${T("Préréglages")} :</span><button class="btn sm" data-seipre="0">${T("Aucun effort")}</button>${opt ? `<button class="btn sm" data-seipre="opt">${T("Effort optimal (moyenne du contrôle)")}</button>` : ""}<button class="btn sm" data-seipre="max">${T("Effort maximal")}</button>
+      <label class="field">${T("Horizon")} <select data-state="seH">${[60, 90, 120, 180].map(h => `<option ${h === H ? "selected" : ""}>${h}</option>`).join("")}</select> ${T("jours")}</label></div>`;
+    return `${seiHeader(u, "sei-proj")}${seiIntro()}
+    <div class="grid g12">
+      ${panel("Leviers de la riposte (effort supplémentaire)", T("0 % = situation actuelle calibrée, 100 % = effort maximal plausible ; les courbes se recalculent instantanément"), `${presets}<div class="sei-levs">${sliders}</div>`, { fold: false, cls: "sei-levpanel" })}
+      <div>
+        <div class="grid g4" id="sei-kpis"></div>
+        ${panel("Cas confirmés par semaine : observé, sans effort, avec le scénario", T("Dernières semaines observées, puis projection ; la bande grise est l’incertitude sur β de la projection sans effort"), `<div id="c-sei-sc"></div>`, { png: "c-sei-sc", fold: false })}
+      </div>
+    </div>
+    <div class="grid g2">
+      ${panel("Lits CTE occupés", T("Patients admis simultanément (compartiment H) ; dimensionne la capacité d’isolement"), `<div id="c-sei-h"></div>`, { png: "c-sei-h", fold: false })}
+      ${panel("Décès cumulés", T("Décès depuis la fin de la fenêtre de calibration, communauté et CTE"), `<div id="c-sei-m"></div>`, { png: "c-sei-m", fold: false })}
+    </div>
+    ${panel("Lecture du scénario", null, `<ul class="sei-read" id="sei-lect"></ul>`, { fold: false })}`;
+  }
+  const LEV_KEYS = () => (SEI()?.leviers || ["prevention", "isolement", "traitement", "inhumation"]);
+  function seiProjCharts() { seiSimUpdate(); }
+  function seiSimUpdate() {
+    const u = seiUnit(); if (!u || !$("#sei-kpis")) return;
+    const lev = seiLev(), H = Number(S.seH || 120), r = seiScenario(u, lev, H), ext = SEI().extra || {};
+    LEV_KEYS().forEach(k => { const e = $(`[data-seild="${k}"]`); if (e) e.textContent = SEI_LEV_UI[k].f(null, r.p, lev[k]); const v = $(`[data-seilv="${k}"]`); if (v) v.textContent = pc(100 * lev[k], 0); });
+    const any = r.uu.some(x => x > 0), b = r.base, s = r.sc;
+    const st = x => x > 1.05 ? "crit" : x < .95 ? "good" : "warn";
+    $("#sei-kpis").innerHTML = `
+      ${kpi2("R effectif", nf(r.R0sc, 2), { status: st(r.R0sc), note: any ? `${T("sans effort")} ${nf(r.R0base, 2)}` : T("situation actuelle") })}
+      ${kpi2("Pic de cas", s.regime === "pic" ? dfmt(seiDate(u, s.picJour)) : s.regime === "decroissance" ? T("dépassé") : T("Croissance lente"), { status: s.regime === "pic" ? "crit" : s.regime === "decroissance" ? "good" : "warn", note: `${nf(s.regime === "pic" ? s.picCasSem : s.finSem, 0)} ${T("cas/sem")}${any ? ` · ${T("sans effort")} ${b.regime === "pic" ? dshort(seiDate(u, b.picJour)) : T(b.regime === "decroissance" ? "dépassé" : "plateau")}` : ""}` })}
+      ${kpi2("Lits CTE au pic", nf(s.picLits, 0), { status: "", note: `${T("vers le")} ${dshort(seiDate(u, s.picLitsJour))}${any ? ` · ${T("sans effort")} ${nf(b.picLits, 0)}` : ""}` })}
+      ${kpi2(`${T("Décès en")} ${H} j`, nf(s.deces, 0), { status: any && s.deces < b.deces ? "good" : "", note: any ? `${nf(b.deces - s.deces, 0)} ${T("évités")} (${pc(100 * (b.deces - s.deces) / Math.max(b.deces, 1), 0)}) · ${nf(b.cas - s.cas, 0)} ${T("cas évités")}` : `${nf(s.cas, 0)} ${T("cas")}` })}`;
+    const obsN = 12, rows = u.semaines.slice(-obsN).map((x, i) => ({ x, obs: u.observes[u.observes.length - obsN + i], base: null, sc: null, lo: null, hi: null }));
+    const band = u.projection.bandes;
+    b.hebdo.forEach((v, i) => rows.push({ x: seiDate(u, 7 * i), obs: null, base: v, sc: any ? s.hebdo[i] : null, lo: band.bas.hebdo[i] ?? null, hi: band.haut.hebdo[i] ?? null }));
+    Ch.xy($("#c-sei-sc"), { data: rows, x: "x", xLabel: (d, rr, full) => full ? dfmt(d) : dshort(d), height: 280, shade: { from: obsN, label: T("projection") },
+      series: [{ key: "obs", label: T("Observés"), color: "--s1", type: "bar" }, { key: "base", label: T("Sans effort supplémentaire"), color: "--ink-2", type: "line", dash: "6 4", markers: false }, ...(any ? [{ key: "sc", label: T("Scénario"), color: "--good", type: "line", width: 2.6, markers: false }] : [])],
+      band: { lo: "lo", hi: "hi", color: "--ink-2", label: T("IC 95 % (β)") } });
+    const step = Math.round(1 / r.dt), days = [];
+    for (let i = 0; i < b.H.length; i += step) days.push({ x: seiDate(u, i * r.dt), base: b.H[i], sc: any ? s.H[i] : null, mb: b.M[i] - b.M[0], ms: any ? s.M[i] - s.M[0] : null });
+    Ch.xy($("#c-sei-h"), { data: days, x: "x", xLabel: (d, rr, full) => full ? dfmt(d) : dshort(d), height: 220, xLabelWidth: 70, series: [{ key: "base", label: T("Sans effort supplémentaire"), color: "--ink-2", type: "area", dash: "6 4", markers: false }, ...(any ? [{ key: "sc", label: T("Scénario"), color: "--good", type: "line", width: 2.4, markers: false }] : [])] });
+    Ch.xy($("#c-sei-m"), { data: days, x: "x", xLabel: (d, rr, full) => full ? dfmt(d) : dshort(d), height: 220, xLabelWidth: 70, series: [{ key: "mb", label: T("Sans effort supplémentaire"), color: "--critical", type: "line", dash: "6 4", markers: false }, ...(any ? [{ key: "ms", label: T("Scénario"), color: "--good", type: "line", width: 2.4, markers: false }] : [])] });
+    const cpc = Number(ext.contacts_par_cas) || 15, L = [];
+    if (!any) L.push(T("Déplacez un levier pour comparer un scénario à la situation actuelle."));
+    else {
+      const used = LEV_KEYS().filter(k => lev[k] > 0).map(k => `${T(SEI_LEV_UI[k].t).toLowerCase()} ${pc(100 * lev[k], 0)}`).join(", ");
+      L.push(T("Scénario : {0}. R effectif passe de {1} à {2}.").replace("{0}", used).replace("{1}", nf(r.R0base, 2)).replace("{2}", nf(r.R0sc, 2)));
+      L.push(T("En {0} jours : {1} cas et {2} décès évités ({3} de décès en moins) ; {4} lits CTE au pic au lieu de {5}.").replace("{0}", H).replace("{1}", nf(b.cas - s.cas, 0)).replace("{2}", nf(b.deces - s.deces, 0)).replace("{3}", pc(100 * (b.deces - s.deces) / Math.max(b.deces, 1), 0)).replace("{4}", nf(s.picLits, 0)).replace("{5}", nf(b.picLits, 0)));
+    }
+    L.push(T("Au pic du scénario : {0} nouveaux cas par jour, soit environ {1} contacts à lister par jour ({2} contacts par cas) et {3} inhumations sécurisées par jour.").replace("{0}", nf(s.picCasJour, 1)).replace("{1}", nf(s.picCasJour * cpc, 0)).replace("{2}", nf(cpc, 0)).replace("{3}", nf(s.picInh, 1)));
+    if (r.R0sc > 1) L.push(T("R effectif reste supérieur à 1 : l’épidémie continue de croître ; augmentez les leviers jusqu’à passer sous 1."));
+    $("#sei-lect").innerHTML = L.map(x => `<li>${x}</li>`).join("");
+  }
+
+  /* ---------- page 3 : contrôle optimal et ressources ---------- */
+  function seiCtrlView() {
+    const Z = SEI(); if (!Z || !seiUnits().length) return `<div class="empty">${T("Modèle SEIHDR non calculé : lancez l’actualisation complète.")}</div>`;
+    const u = seiUnit();
+    if (!u.controle) return `${seiHeader(u, "sei-ctrl")}<div class="notice">${T("Le contrôle optimal et les stratégies sont calculés au niveau national et provincial ; choisissez une de ces unités.")}</div>`;
+    const c = u.controle, strat = u.strategies || [], res = u.ressources || {}, ext = SEI().extra || {}, cfg = Z.controle_config;
+    const srows = strat.map(s => ({ ...s }));
+    const rrows = [];
+    for (const [sc, hz] of Object.entries(res.horizons || {})) for (const [h, v] of Object.entries(hz)) rrows.push({ sc: sc === "optimal" ? T("Stratégie combinée optimale") : T("Sans effort supplémentaire"), h: Number(h), ...v });
+    const sens = u.sensibilite || [], base = sens.length ? sens[0].deces_base : 0, amax = Math.max(1, ...sens.map(r => Math.max(Math.abs(r.deces_plus - base), Math.abs(r.deces_moins - base))));
+    const torn = sens.map(r => `<div class="torn"><span title="${esc(T(r.libelle))}">${esc(T(r.libelle))}</span><div class="torn-track"><i class="m" style="width:${50 * Math.abs(r.deces_moins - base) / amax}%;${r.deces_moins - base < 0 ? "right:50%" : "left:50%"}"></i><i class="p" style="width:${50 * Math.abs(r.deces_plus - base) / amax}%;${r.deces_plus - base < 0 ? "right:50%" : "left:50%"}"></i></div><b>${r.elasticite_deces === null ? "—" : nf(r.elasticite_deces, 2)}</b></div>`).join("");
+    const eff = s => `<div class="sei-eff">${(s.effort || []).map((e, i) => `<i title="${T(LEVIERS_FR_JS()[LEV_KEYS()[i]])} ${pc(100 * e, 0)}" style="width:${Math.max(2, 100 * e)}%;background:${col(SEI_COL[LEV_KEYS()[i]])}"></i>`).join("")}</div>`;
+    return `${seiHeader(u, "sei-ctrl")}${seiIntro()}
+    <div class="grid g21">
+      ${panel("Contrôle optimal : effort recommandé jour par jour", `${T("Principe du maximum de Pontryagin (balayage avant-arrière) : trajectoire des quatre leviers qui minimise décès, malades, lits et coût de l’effort sur")} ${nf(c.t[c.t.length - 1], 0)} ${T("jours")} · ${c.converge ? T("convergé en") + " " + c.iterations + " " + T("itérations") : T("non convergé")}`, `<div id="c-sei-u"></div>`, { png: "c-sei-u", fold: false })}
+      ${panel("Ce que dit le contrôle optimal", null, `<ul class="sei-read">${seiLectureCtrl(u).map(s => `<li>${s}</li>`).join("")}</ul>
+        <div class="muted small">${T("Poids du coût")} : A_I ${cfg.A_I}, A_H ${cfg.A_H}, A_D ${cfg.A_D} · B ${cfg.B_prevention} / ${cfg.B_isolement} / ${cfg.B_traitement} / ${cfg.B_inhumation} (${T("config/seihdr_parametres.json")})</div>`, { fold: false })}
+    </div>
+    ${panel("Comparaison des stratégies (120 jours)", T("Chaque stratégie est optimisée avec ses seuls leviers actifs ; les autres sont fixés à zéro. Effort = intensité moyenne de chaque levier sur la période"), table("sei-strat", srows, [
+      { k: "libelle", t: "Stratégie" }, { k: "cas", t: "Cas", num: true, d: 0 }, { k: "deces", t: "Décès", num: true, d: 0 }, { k: "deces_evites", t: "Décès évités", num: true, d: 0, v: s => `<b style="color:${col("--good")}">${nf(s.deces_evites, 0)}</b>` },
+      { k: "reduction_deces_pct", t: "Réduction", num: true, v: s => s.reduction_deces_pct === null ? "—" : pc(s.reduction_deces_pct, 0) }, { k: "pic_lits", t: "Lits au pic", num: true, d: 0 }, { k: "cout", t: "Coût (relatif)", num: true, d: 0 }, { k: "effort", t: "Effort par levier", v: eff, sortv: s => (s.effort || []).reduce((a, b) => a + b, 0) }
+    ], { search: false, sort: "deces", dir: 1 }), { csv: "sei-strat", fold: false })}
+    <div class="grid g21">
+      ${panel("Ressources nécessaires", `${T("Besoins au pic de chaque horizon : lits CTE, contacts à lister par jour ({0} contacts par cas), contacts actifs sous suivi (21 j), personnes à vacciner en anneau par jour (contacts et contacts de contacts, facteur {1})").replace("{0}", nf(res.contacts_par_cas || 15, 0)).replace("{1}", nf(res.facteur_anneau || 3, 0))}`, table("sei-res", rrows, [
+        { k: "sc", t: "Scénario" }, { k: "h", t: "Horizon (j)", num: true }, { k: "lits_pic", t: "Lits CTE", num: true, d: 0 }, { k: "cas_jour_pic", t: "Cas / jour (pic)", num: true, d: 1 }, { k: "contacts_jour_pic", t: "Contacts / jour", num: true, d: 0 }, { k: "contacts_actifs_pic", t: "Contacts actifs", num: true, d: 0 }, { k: "doses_anneau_jour", t: "Vaccinations / jour", num: true, d: 0 }, { k: "cas_cumules", t: "Cas cumulés", num: true, d: 0 }, { k: "deces_cumules", t: "Décès cumulés", num: true, d: 0 }
+      ], { search: false, sort: null }), { csv: "sei-res", fold: false })}
+      ${panel("Sensibilité : quels paramètres pèsent le plus", T("Décès à 90 jours quand chaque paramètre varie de ±20 % (rouge : +20 %, bleu : −20 %) ; élasticité = variation relative des décès / variation relative du paramètre"), `<div class="tornado">${torn || `<div class="empty">${T("Aucune donnée")}</div>`}</div>`, { fold: false })}
+    </div>
+    ${!isPublic && SEI().fichiers ? panel("Fichiers produits", null, `<div class="flex"><a class="btn sm" href="../${esc(SEI().fichiers.classeur)}" download>⤓ ${T("Classeur Excel (calibration, stratégies, ressources, références)")}</a>${Object.entries(SEI().fichiers.figures || {}).map(([k, f]) => `<a class="btn sm" href="../${esc(f)}" target="_blank">${esc(k)} PNG</a>`).join("")}</div>`, { fold: false }) : ""}`;
+  }
+  const LEVIERS_FR_JS = () => (SEI()?.leviers_fr || {});
+  function seiLectureCtrl(u) {
+    const c = u.controle, s = u.strategies || [], out = [];
+    const comb = s.find(x => x.id === "combinee"), base = s.find(x => x.id === "sans_effort");
+    if (comb && base) out.push(T("La stratégie combinée optimale évite {0} décès et {1} cas en 120 jours ({2} de décès en moins) pour un coût total {3} fois plus faible que l’inaction.").replace("{0}", nf(comb.deces_evites, 0)).replace("{1}", nf(comb.cas_evites, 0)).replace("{2}", pc(comb.reduction_deces_pct, 0)).replace("{3}", nf(base.cout / Math.max(comb.cout, 1), 1)));
+    const singles = s.filter(x => !["combinee", "sans_effort"].includes(x.id)).sort((a, b) => b.deces_evites - a.deces_evites);
+    if (singles.length) out.push(T("Levier seul le plus efficace : {0} ({1} décès évités), puis {2}.").replace("{0}", singles[0].libelle.toLowerCase()).replace("{1}", nf(singles[0].deces_evites, 0)).replace("{2}", singles.slice(1).map(x => `${x.libelle.toLowerCase()} (${nf(x.deces_evites, 0)})`).join(", ")));
+    const peak = LEV_KEYS().map(k => { const a = c.u[k]; let im = 0; a.forEach((v, i) => { if (v > a[im]) im = i; }); return [k, a[im], c.t[im]]; }).filter(x => x[1] > .05).sort((a, b) => b[1] - a[1]);
+    if (peak.length) out.push(T("Le contrôle optimal recommande un effort maximal immédiat puis décroissant : {0}.").replace("{0}", peak.map(([k, v, t]) => `${T(LEVIERS_FR_JS()[k]).toLowerCase()} ${T("jusqu’à")} ${pc(100 * v, 0)} (${T("maximum au jour")} ${nf(t, 0)})`).join(" ; ")));
+    if (c.resume) out.push(T("Sous contrôle optimal : {0} lits CTE au pic, {1} décès sur la période.").replace("{0}", nf(c.resume.pic_lits, 0)).replace("{1}", nf(c.resume.deces_nouveaux, 0)));
+    return out;
+  }
+  function seiCtrlCharts() {
+    const u = seiUnit(); if (!u || !u.controle || !$("#c-sei-u")) return;
+    const c = u.controle, rows = c.t.map((t, i) => ({ x: seiDate(u, t), ...Object.fromEntries(LEV_KEYS().map(k => [k, 100 * c.u[k][i]])) }));
+    Ch.xy($("#c-sei-u"), { data: rows, x: "x", xLabel: (d, r, full) => full ? dfmt(d) : dshort(d), height: 260, percent: true, xLabelWidth: 70, series: LEV_KEYS().map(k => ({ key: k, label: T(LEVIERS_FR_JS()[k]), color: SEI_COL[k], type: "line", width: 2.2, markers: false })) });
+  }
+  /* ---------- page 4 : méthodologie (schéma, dérivations, paramètres) ---------- */
+  const seiL = (fr, en) => lang === "en" ? en : fr;
+  const SEI_SYMB = { incubation_j: "1/σ", intervalle_seriel_j: "SI", delai_admission_j: "d_adm", part_hospitalisee: "p_H", duree_symptomes_deces_j: "d_I,†", duree_symptomes_guerison_j: "1/γ_I", duree_cte_deces_j: "d_H,†", duree_cte_sortie_j: "d_H,R", letalite_communautaire: "CFR_c", letalite_cte: "CFR_H", delai_inhumation_j: "1/κ₀", transmission_relative_cte: "ρ_H", transmission_relative_funeraire: "ρ_D", efficacite_vaccin: "VE", reduction_letalite_traitement: "e", contacts_par_cas: "c", R0_reference: "R0 réf." };
+  const SEI_EXPL = {
+    incubation_j: ["Temps moyen entre l’infection et l’apparition des symptômes. Fixe le taux σ = 1/incubation de passage E → I. Une incubation longue retarde la réponse de l’épidémie aux interventions et élargit la fenêtre de vaccination des contacts.", "Mean time from infection to symptom onset. Sets the rate σ = 1/incubation of the E → I transition. A long incubation delays the epidemic’s response to interventions and widens the contacts’ vaccination window."],
+    intervalle_seriel_j: ["Délai entre le début des symptômes d’un cas index et celui de ses cas secondaires. N’entre pas dans les équations : sert de contrôle de cohérence entre le R0 du modèle et le Rt du tableau de bord (mêmes générations).", "Delay between symptom onset of an index case and of its secondary cases. Not used in the equations: serves as a consistency check between the model’s R0 and the dashboard’s Rt (same generations)."],
+    delai_admission_j: ["Délai moyen entre le début des symptômes et l’admission en CTE, mesuré sur la liste linéaire. Avec la part admise p_H, il renseigne la vitesse d’isolement ; le modèle retient p_H et affiche le délai implicite 1/(τ₀ + γ_I + δ_I).", "Mean delay from symptom onset to ETC admission, measured on the line list. Together with the admitted share p_H it informs the isolation speed; the model keeps p_H and shows the implied delay 1/(τ₀ + γ_I + δ_I)."],
+    part_hospitalisee: ["Proportion des cas confirmés qui sont admis en CTE (isolés). Détermine τ₀ par τ₀ = p_H (γ_I + δ_I)/(1 − p_H) : un cas non admis reste infectieux dans la communauté jusqu’à sa guérison ou son décès.", "Share of confirmed cases admitted to an ETC (isolated). Sets τ₀ through τ₀ = p_H (γ_I + δ_I)/(1 − p_H): a non-admitted case stays infectious in the community until recovery or death."],
+    duree_symptomes_deces_j: ["Durée moyenne entre le début des symptômes et le décès pour un malade non admis ; avec la létalité communautaire, elle fixe δ_I (vitesse de sortie de I par décès).", "Mean time from symptom onset to death for a non-admitted patient; with the community CFR it sets δ_I (exit rate from I by death)."],
+    duree_symptomes_guerison_j: ["Durée infectieuse moyenne d’un survivant non admis (jusqu’à la fin de l’excrétion virale) ; fixe γ_I.", "Mean infectious period of a non-admitted survivor (until the end of viral shedding); sets γ_I."],
+    duree_cte_deces_j: ["Durée moyenne entre l’admission et le décès en CTE (base de prise en charge). Avec la létalité en CTE, elle fixe δ_H.", "Mean time from admission to death in the ETC (case-management database). With the ETC CFR it sets δ_H."],
+    duree_cte_sortie_j: ["Durée moyenne de séjour d’un patient guéri en CTE (admission → sortie). Fixe γ_H et donc le nombre de lits occupés par cas admis.", "Mean length of stay of a recovered ETC patient (admission → discharge). Sets γ_H and hence the beds occupied per admitted case."],
+    letalite_communautaire: ["Proportion de décès parmi les cas non admis en CTE. Partage la sortie du compartiment I entre guérison (γ_I) et décès (δ_I) : δ_I/(γ_I + δ_I) = CFR_c.", "Share of deaths among cases not admitted to an ETC. Splits the exit from compartment I between recovery (γ_I) and death (δ_I): δ_I/(γ_I + δ_I) = CFR_c."],
+    letalite_cte: ["Proportion de décès parmi les patients admis (issues connues). Partage la sortie de H : δ_H/(γ_H + δ_H) = CFR_H. Réduite par le levier traitement.", "Share of deaths among admitted patients (known outcomes). Splits the exit from H: δ_H/(γ_H + δ_H) = CFR_H. Reduced by the treatment lever."],
+    delai_inhumation_j: ["Temps moyen pendant lequel un corps reste infectieux avant une inhumation sécurisée ; fixe κ₀ = 1/délai. Plus il est long, plus la transmission funéraire pèse (terme ρ_D/κ₀ du R0).", "Mean time an infectious body remains unburied before a safe burial; sets κ₀ = 1/delay. The longer it is, the heavier funeral transmission weighs (ρ_D/κ₀ term of R0)."],
+    transmission_relative_cte: ["Infectiosité d’un patient admis par rapport à un malade dans la communauté (β_H = ρ_H β). Faible avec les mesures PCI du CTE ; traduit le risque nosocomial et pour le personnel.", "Infectiousness of an admitted patient relative to a community case (β_H = ρ_H β). Low with ETC IPC measures; captures nosocomial and staff risk."],
+    transmission_relative_funeraire: ["Infectiosité d’un corps non inhumé par rapport à un malade vivant (β_D = ρ_D β) : contacts funéraires brefs mais très infectieux. Hypothèse à confronter à la tornade de sensibilité.", "Infectiousness of an unburied body relative to a living case (β_D = ρ_D β): brief but highly infectious funeral contacts. Assumption to check against the sensitivity tornado."],
+    efficacite_vaccin: ["Protection conférée par le vaccin rVSV-ZEBOV ; sert à traduire le levier prévention en couverture vaccinale nécessaire (réduction de transmission ≈ couverture × efficacité).", "Protection conferred by the rVSV-ZEBOV vaccine; used to translate the prevention lever into the vaccination coverage needed (transmission reduction ≈ coverage × efficacy)."],
+    reduction_letalite_traitement: ["Réduction maximale de la létalité en CTE quand le levier traitement est à 100 % : δ_H′ = δ_H (1 − e·u₃), la durée de séjour restant inchangée.", "Maximum ETC CFR reduction when the treatment lever is at 100%: δ_H′ = δ_H (1 − e·u₃), length of stay unchanged."],
+    contacts_par_cas: ["Nombre médian de contacts listés par cas index ; multiplie les nouveaux cas pour estimer les contacts à lister, les contacts actifs (× 21 jours) et les personnes à vacciner en anneau.", "Median number of contacts listed per index case; multiplies new cases to estimate contacts to list, active contacts (× 21 days) and people to ring-vaccinate."],
+    R0_reference: ["Valeurs publiées pour d’autres épidémies, à titre de comparaison avec le R0 calibré ici.", "Published values for other epidemics, for comparison with the R0 calibrated here."]
+  };
+  function seiDiagram() {
+    const c = { S: col("--good"), E: "#e8b43a", I: col("--critical"), H: col("--s2"), D: "#7a1f2b", R: col("--brand-2"), B: "#8a8f98" };
+    const box = (x, y, k, lab) => `<rect x="${x}" y="${y}" width="96" height="58" rx="10" fill="${c[k]}" opacity=".92"/><text x="${x + 48}" y="${y + 26}" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">${k}</text><text x="${x + 48}" y="${y + 46}" text-anchor="middle" font-size="11" fill="#fff">${lab}</text>`;
+    const arrow = (d, lab, lx, ly, lever) => `<path d="${d}" fill="none" stroke="#4b5563" stroke-width="2.2" marker-end="url(#seiArr)"/><text x="${lx}" y="${ly}" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">${lab}</text>${lever ? `<text x="${lx}" y="${ly + 15}" text-anchor="middle" font-size="11" fill="${col("--critical")}" font-weight="700">${lever}</text>` : ""}`;
+    return `<svg viewBox="0 0 980 330" style="width:100%;height:auto;display:block" role="img" aria-label="Schéma compartimental SEIHDR">
+      <defs><marker id="seiArr" viewBox="0 -5 10 10" refX="9" refY="0" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,-4L10,0L0,4" fill="#4b5563"/></marker></defs>
+      ${box(20, 136, "S", seiL("susceptibles", "susceptible"))}${box(210, 136, "E", seiL("exposés", "exposed"))}${box(400, 136, "I", seiL("infectieux", "infectious"))}
+      ${box(610, 40, "H", seiL("admis en CTE", "in ETC"))}${box(610, 232, "D", seiL("non inhumés", "unburied"))}${box(850, 40, "R", seiL("guéris", "recovered"))}${box(850, 232, "B", seiL("inhumés", "buried"))}
+      ${arrow("M116 165 L208 165", "λ(t)", 162, 155, "u₁, u₄")}${arrow("M306 165 L398 165", "σ", 352, 155)}
+      ${arrow("M496 150 L608 80", "τ", 548, 100, "u₂")}${arrow("M496 180 L608 250", "δ_I", 540, 230)}
+      ${arrow("M448 136 C448 10 850 10 898 38", "γ_I", 640, 14)}
+      ${arrow("M706 69 L848 69", "γ_H′", 777, 59, "u₃")}${arrow("M658 98 L658 230", "δ_H′", 680, 170, "u₃")}${arrow("M706 261 L848 261", "κ", 777, 251, "u₄")}
+      <text x="20" y="318" font-size="12" fill="#4b5563">λ(t) = β [ (1−u₁)·I + ρ_H (1−u₁)·H + ρ_D (1−u₄)·D ] / N &nbsp;·&nbsp; τ = τ₀ + u₂(τmax − τ₀) &nbsp;·&nbsp; δ_H′ = δ_H(1 − e·u₃), γ_H′ = r_H − δ_H′ &nbsp;·&nbsp; κ = κ₀ + u₄(κmax − κ₀)</text>
+    </svg>`;
+  }
+  const seiEq = lines => `<div class="sei-eq">${lines.map(l => `<div>${l}</div>`).join("")}</div>`;
+  function seiMethoView() {
+    const Z = SEI(); if (!Z || !seiUnits().length) return `<div class="empty">${T("Modèle SEIHDR non calculé : lancez l’actualisation complète.")}</div>`;
+    const u = seiUnit(), lib = Z.bibliotheque, vals = seiVals(u), tx = u.taux, cfg = Z.controle_config, cal = Z.calibration_config;
+    const sub = (fr, en) => `<p class="sei-p">${seiL(fr, en)}</p>`;
+    const h3 = (fr, en) => `<h3 class="h-sec">${seiL(fr, en)}</h3>`;
+    const prow = k => { const sp = lib[k], pv = u.parametres[k] || {}, ex = SEI_EXPL[k] || ["", ""]; const unit = sp.unite === "proportion" ? "%" : sp.unite === "jours" ? seiL("jours", "days") : sp.unite === "rapport" ? "×" : sp.unite === "contacts" ? "contacts" : "";
+      return `<tr><td><b>${SEI_SYMB[k] || ""}</b></td><td>${esc(T(sp.libelle))}</td><td class="wrap">${seiL(ex[0], ex[1])}</td><td class="num"><b>${sp.unite === "proportion" ? nf(100 * vals[k], 1) : nf(vals[k], 2)}</b> ${unit}</td><td>${seiBadgeOrig(pv.origine)}${pv.n ? ` <span class="muted small">n = ${nf(pv.n)}</span>` : ""}</td></tr>`; };
+    const levRows = [
+      ["u₁", seiL("Prévention et vaccination", "Prevention and vaccination"), "λ(t) : β(1−u₁)", seiL("Réduit la transmission des malades et des patients admis : vaccination en anneau (couverture ≈ u₁ / VE), engagement communautaire, PCI dans les structures de soins.", "Reduces transmission from cases and admitted patients: ring vaccination (coverage ≈ u₁ / VE), community engagement, IPC in health facilities.")],
+      ["u₂", seiL("Isolement précoce", "Early isolation"), "τ = τ₀ + u₂(τmax − τ₀)", seiL("Accélère l’admission : recherche active, alertes, transport ; à u₂ = 1 le délai d’admission tombe à ~1 jour et presque tous les cas sont isolés.", "Speeds up admission: active case finding, alerts, transport; at u₂ = 1 the admission delay drops to ~1 day and almost all cases are isolated.")],
+      ["u₃", seiL("Traitement en CTE", "Treatment in ETC"), "δ_H′ = δ_H(1 − e·u₃)", seiL("Réduit la létalité des patients admis (anticorps monoclonaux précoces, soins de support) sans changer la durée de séjour.", "Reduces case fatality of admitted patients (early monoclonal antibodies, supportive care) without changing the length of stay.")],
+      ["u₄", seiL("Inhumation sécurisée", "Safe burial"), "κ = κ₀ + u₄(κmax − κ₀) ; β_D(1−u₄)", seiL("Accélère l’inhumation (équipes EDS, alerte des décès communautaires) et supprime la transmission pendant les funérailles.", "Speeds up burial (safe burial teams, community death alerts) and removes transmission during funerals.")]
+    ];
+    const a = tx.gamma_I + tx.delta_I + tx.tau0, b = tx.gamma_H + tx.delta_H, pH = tx.tau0 / a;
+    return `${seiHeader(u, "sei-metho")}
+    ${panel("Schéma compartimental", seiL("Sept compartiments d’état ; les compteurs M (décès cumulés) et C (cas cumulés) servent à la calibration et aux résultats. Les leviers u₁ à u₄ sont indiqués en rouge sur les flux qu’ils modifient.", "Seven state compartments; the counters M (cumulative deaths) and C (cumulative cases) serve calibration and outputs. Levers u₁ to u₄ are shown in red on the flows they modify."), `${seiDiagram()}
+      <div class="statgrid" style="margin-top:12px">${[["S", seiL("Susceptibles : population de l’unité non encore infectée (N − autres compartiments).", "Susceptible: the unit’s population not yet infected (N − other compartments).")], ["E", seiL("Exposés : infectés en incubation, pas encore symptomatiques ni infectieux.", "Exposed: infected, incubating, not yet symptomatic nor infectious.")], ["I", seiL("Infectieux dans la communauté : malades symptomatiques non isolés.", "Infectious in the community: symptomatic, not isolated.")], ["H", seiL("Admis en CTE : isolés, transmission résiduelle ρ_H.", "Admitted to ETC: isolated, residual transmission ρ_H.")], ["D", seiL("Décédés non inhumés : corps infectieux (transmission ρ_D) jusqu’à l’inhumation.", "Dead not yet buried: infectious bodies (transmission ρ_D) until burial.")], ["R", seiL("Guéris : immunisés, ne transmettent plus.", "Recovered: immune, no longer transmit.")], ["B", seiL("Inhumés : retirés après inhumation sécurisée.", "Buried: removed after safe burial.")]].map(([k, t]) => `<div class="stat"><b>${k}</b><small>${t}</small></div>`).join("")}</div>`, { fold: false })}
+    <div class="grid g2">
+      ${panel("Équations d’état", seiL("Système d’équations différentielles ordinaires résolu par Runge-Kutta d’ordre 4 (pas de 0,5 jour). La somme S + E + I + H + D + R + B reste égale à N.", "System of ordinary differential equations solved by 4th-order Runge-Kutta (0.5-day step). The sum S + E + I + H + D + R + B stays equal to N."),
+        seiEq(["λ(t) = β [ (1−u₁)·I + ρ_H(1−u₁)·H + ρ_D(1−u₄)·D ] / N", "S′ = −λS", "E′ = λS − σE", "I′ = σE − (γ_I + δ_I + τ)·I", "H′ = τ·I − (γ_H′ + δ_H′)·H", "D′ = δ_I·I + δ_H′·H − κ·D", "R′ = γ_I·I + γ_H′·H", "B′ = κ·D", "M′ = δ_I·I + δ_H′·H &nbsp;(décès cumulés)", "C′ = σE &nbsp;(cas symptomatiques cumulés)"]) +
+        sub("Le terme λ(t) est la force d’infection : chaque susceptible est infecté au rythme β fois la proportion de personnes infectieuses, pondérée par leur infectiosité relative (1 dans la communauté, ρ_H en CTE, ρ_D pour les corps).", "λ(t) is the force of infection: each susceptible is infected at rate β times the proportion of infectious people, weighted by their relative infectiousness (1 in the community, ρ_H in ETC, ρ_D for bodies)."), { fold: false })}
+      ${panel("Des durées observées aux taux", seiL("Les taux journaliers sont dérivés des durées et proportions mesurables, par risques concurrents exponentiels.", "Daily rates are derived from measurable durations and proportions, with competing exponential risks."),
+        seiEq(["σ = 1 / incubation", "r_c = 1 / [ CFR_c·d_I,† + (1−CFR_c)·1/γ_I ] &nbsp;→&nbsp; δ_I = CFR_c·r_c , γ_I = (1−CFR_c)·r_c", "τ₀ = p_H (γ_I + δ_I) / (1 − p_H) &nbsp;⇔&nbsp; p_H = τ₀ / (τ₀ + γ_I + δ_I)", "r_H = 1 / [ CFR_H·d_H,† + (1−CFR_H)·d_H,R ] &nbsp;→&nbsp; δ_H = CFR_H·r_H , γ_H = (1−CFR_H)·r_H", "κ₀ = 1 / délai d’inhumation ; β_H = ρ_H β ; β_D = ρ_D β", "τmax : délai d’admission de " + nf(cfg.delai_isolement_max_j, 1) + " j (p_H ≤ " + pc(100 * cfg.part_hospitalisee_max, 0) + ") ; κmax : inhumation en " + nf(cfg.delai_inhumation_min_j, 1) + " j"]) +
+        `<div class="statgrid">${[["σ", nf(tx.sigma, 4), nf(1 / tx.sigma, 1) + " j"], ["γ_I", nf(tx.gamma_I, 4), seiL("guérison hors CTE", "recovery outside ETC")], ["δ_I", nf(tx.delta_I, 4), seiL("décès hors CTE", "death outside ETC")], ["τ₀", nf(tx.tau0, 4), seiL("admission ; délai implicite", "admission; implied delay") + " " + nf(tx.delai_admission_implicite, 1) + " j"], ["γ_H", nf(tx.gamma_H, 4), seiL("sortie guéri du CTE", "discharge recovered")], ["δ_H", nf(tx.delta_H, 4), seiL("décès en CTE", "death in ETC")], ["κ₀", nf(tx.kappa0, 3), nf(1 / tx.kappa0, 1) + " j"], ["β", nf(u.calibration.beta, 4), seiL("calibré", "calibrated")]].map(([s, v, n]) => `<div class="stat"><span>${s} (${esc(u.nom)})</span><b>${v}</b><small>${n}</small></div>`).join("")}</div>`, { fold: false })}
+    </div>
+    ${panel("Nombre de reproduction : matrice de nouvelle génération", seiL("R0 est le rayon spectral de F·V⁻¹, F = nouvelles infections, V = transitions entre compartiments infectés (E, I, H, D), évalué sans effort supplémentaire (u = 0) et avec S = N.", "R0 is the spectral radius of F·V⁻¹, F = new infections, V = transitions between infected compartments (E, I, H, D), evaluated without additional effort (u = 0) and with S = N."),
+      seiEq(["F = [ 0 &nbsp;β &nbsp;βρ_H &nbsp;βρ_D ; 0 … ] (première ligne seulement) &nbsp;&nbsp; V = [ σ 0 0 0 ; −σ a 0 0 ; 0 −τ₀ b 0 ; 0 −δ_I −δ_H κ₀ ] , &nbsp; a = γ_I + δ_I + τ₀ , b = γ_H + δ_H",
+              "V⁻¹ (première colonne) = [ 1/σ ; 1/a ; τ₀/(a·b) ; (δ_I/a + τ₀δ_H/(a·b))/κ₀ ]",
+              "<b>R0 = β [ 1/a &nbsp;+&nbsp; p_H·ρ_H/b &nbsp;+&nbsp; (ρ_D/κ₀)·( δ_I/a + p_H·δ_H/b ) ]</b> , &nbsp; p_H = τ₀/a",
+              "R_eff(t) = R0 · S(t)/N &nbsp;;&nbsp; avec leviers : β(1−u₁), τ(u₂), δ_H′(u₃), κ(u₄), ρ_D(1−u₄)"]) +
+      sub("Les trois termes sont les contributions de la communauté (durée infectieuse 1/a), des CTE (part admise × infectiosité relative × durée de séjour) et des funérailles (corps produits par cas × infectiosité relative × durée avant inhumation). Pour " + esc(u.nom) + " : 1/a = " + nf(1 / a, 2) + " j, b = " + nf(b, 3) + ", p_H = " + pc(100 * pH, 0) + " → R0 = " + nf(u.calibration.R0, 2) + " (" + pc(u.calibration.contributions.pct.communaute, 0) + " communauté, " + pc(u.calibration.contributions.pct.cte, 0) + " CTE, " + pc(u.calibration.contributions.pct.funerailles, 0) + " funérailles).",
+          "The three terms are the contributions of the community (infectious period 1/a), ETCs (admitted share × relative infectiousness × length of stay) and funerals (bodies per case × relative infectiousness × time before burial). For " + esc(u.nom) + ": 1/a = " + nf(1 / a, 2) + " d, b = " + nf(b, 3) + ", p_H = " + pc(100 * pH, 0) + " → R0 = " + nf(u.calibration.R0, 2) + " (" + pc(u.calibration.contributions.pct.communaute, 0) + " community, " + pc(u.calibration.contributions.pct.cte, 0) + " ETC, " + pc(u.calibration.contributions.pct.funerailles, 0) + " funerals)."), { fold: false })}
+    <div class="grid g2">
+      ${panel("Calibration sur les données", seiL("β et un facteur s sur l’état initial sont estimés sur les " + cal.semaines_ajustement + " dernières semaines complètes de cas confirmés (date de notification), corrigées de la complétude de saisie.", "β and a factor s on the initial state are estimated on the last " + cal.semaines_ajustement + " complete weeks of confirmed cases (notification date), corrected for reporting completeness."),
+        seiEq(["y_k = cas corrigés de la semaine k ; μ_k(β, s) = C(7k) − C(7(k−1)) (incidence du modèle)", "État initial : a = cas/jour de la semaine précédant la fenêtre ; E₀ = s·a/σ, I₀ = s·a/a, H₀ = s·a·p_H/r_H, D₀ = s·a·CFR/κ₀, S₀ = N − …", "Vraisemblance de Poisson : ℓ(β, s) = Σ_k [ y_k ln μ_k − μ_k ] ; (β̂, ŝ) = argmax ℓ (Nelder-Mead, 9 points de départ)", "IC 95 % : SE(ln β) = √[H⁻¹]₁₁ (hessienne numérique de −ℓ) ; β̂·exp(±1,96·SE) → R0 IC 95 %", "Qualité : erreur moyenne = moyenne |y_k − μ_k| / moyenne(y) ; RMSE"]) +
+        sub("Les autres paramètres sont fixés (données ou littérature) : seule la transmission β est libre, ce qui évite les compensations entre paramètres sur une fenêtre courte. L’état final de la fenêtre sert de point de départ aux projections.", "Other parameters are fixed (data or literature): only transmission β is free, avoiding trade-offs between parameters on a short window. The window’s final state is the starting point of the projections."), { fold: false })}
+      ${panel("Contrôle optimal (principe du maximum de Pontryagin)", seiL("Trajectoires d’effort u(t) ∈ [0,1]⁴ qui minimisent une fonction de coût sur " + nf(cal.horizon_controle_jours, 0) + " jours.", "Effort trajectories u(t) ∈ [0,1]⁴ minimising a cost functional over " + nf(cal.horizon_controle_jours, 0) + " days."),
+        seiEq(["J(u) = ∫₀ᵀ [ A_I·I + A_H·H + A_D·(δ_I I + δ_H′ H) + ½ Σ_j B_j u_j² ] dt", "Hamiltonien : ℋ = (coût instantané) + λ_S S′ + λ_E E′ + λ_I I′ + λ_H H′ + λ_D D′ ; &nbsp; λ_j′ = −∂ℋ/∂x_j , λ(T) = 0",
+                "λ_S′ = (λ_S − λ_E)·λ(t) &nbsp;;&nbsp; λ_E′ = σ(λ_E − λ_I)", "λ_I′ = −(A_I + A_D δ_I) + (λ_S − λ_E)β(1−u₁)S/N + λ_I(γ_I + δ_I + τ) − λ_H τ − λ_D δ_I", "λ_H′ = −(A_H + A_D δ_H′) + (λ_S − λ_E)βρ_H(1−u₁)S/N + λ_H(γ_H′ + δ_H′) − λ_D δ_H′", "λ_D′ = (λ_S − λ_E)βρ_D(1−u₄)S/N + λ_D κ",
+                "∂ℋ/∂u_j = 0 puis projection sur [0,1] :", "u₁* = (λ_E − λ_S)·β(I + ρ_H H)·S / (B₁N) &nbsp;;&nbsp; u₂* = (λ_I − λ_H)·(τmax − τ₀)·I / B₂", "u₃* = (A_D + λ_D)·δ_H·e·H / B₃ &nbsp;;&nbsp; u₄* = [ (λ_E − λ_S)·βρ_D D S/N + λ_D(κmax − κ₀)D ] / B₄"]) +
+        sub("Algorithme de balayage avant-arrière : (1) état intégré vers l’avant avec u courant ; (2) adjoints intégrés vers l’arrière depuis λ(T) = 0 ; (3) u mis à jour par les conditions d’optimalité avec relaxation α = " + cfg.relaxation + " ; arrêt quand max|Δu| < " + cfg.tolerance + ". Les stratégies « levier seul » fixent les autres u_j à zéro. Poids : A_I = " + cfg.A_I + ", A_H = " + cfg.A_H + ", A_D = " + cfg.A_D + ", B = " + cfg.B_prevention + " / " + cfg.B_isolement + " / " + cfg.B_traitement + " / " + cfg.B_inhumation + " (unités relatives : 1 = un jour-malade infectieux).",
+            "Forward-backward sweep: (1) state integrated forward with the current u; (2) adjoints integrated backward from λ(T) = 0; (3) u updated from the optimality conditions with relaxation α = " + cfg.relaxation + "; stop when max|Δu| < " + cfg.tolerance + ". “Single lever” strategies set the other u_j to zero. Weights: A_I = " + cfg.A_I + ", A_H = " + cfg.A_H + ", A_D = " + cfg.A_D + ", B = " + cfg.B_prevention + " / " + cfg.B_isolement + " / " + cfg.B_traitement + " / " + cfg.B_inhumation + " (relative units: 1 = one infectious patient-day)."), { fold: false })}
+    </div>
+    ${panel("Paramètres : signification et rôle dans le modèle", seiL("Valeurs courantes pour " + esc(u.nom) + " ; l’origine indique si la valeur est mesurée sur les données du National, reprise de la littérature ou posée comme hypothèse.", "Current values for " + esc(u.nom) + "; the origin says whether the value is measured on the National tool’s data, taken from the literature or set as an assumption."),
+      `<div class="table-wrap"><table><thead><tr><th>${seiL("Symbole", "Symbol")}</th><th>${seiL("Paramètre", "Parameter")}</th><th class="wrap">${seiL("Signification et rôle", "Meaning and role")}</th><th class="num">${seiL("Valeur", "Value")}</th><th>${seiL("Origine", "Origin")}</th></tr></thead><tbody>${Object.keys(lib).map(prow).join("")}</tbody></table></div>`, { fold: false })}
+    <div class="grid g2">
+      ${panel("Leviers de la riposte", seiL("Chaque levier est un effort supplémentaire par rapport à la situation calibrée (u = 0) ; 1 = effort maximal plausible.", "Each lever is an additional effort relative to the calibrated situation (u = 0); 1 = maximum plausible effort."),
+        `<div class="table-wrap"><table><thead><tr><th>u</th><th>${seiL("Levier", "Lever")}</th><th>${seiL("Terme modifié", "Modified term")}</th><th class="wrap">${seiL("Traduction opérationnelle", "Operational meaning")}</th></tr></thead><tbody>${levRows.map(r => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td><code>${r[2]}</code></td><td class="wrap">${r[3]}</td></tr>`).join("")}</tbody></table></div>`, { fold: false })}
+      ${panel("Sensibilité, ressources et limites", null,
+        seiEq(["Élasticité (décès à 90 j) : e_p = [ M(p·1,2) − M(p·0,8) ] / (2 × 0,2) / M(p)", "Lits CTE = max H(t) ; inhumations/j = κ·D(t) ; contacts/j = cas/j × c ; contacts actifs = contacts/j × 21 ; vaccinations/j = contacts/j × " + nf((Z.unites[0].ressources || {}).facteur_anneau || 3, 0)]) +
+        `<ul class="sei-read"><li>${seiL("Modèle déterministe à mélange homogène dans l’unité : pas de structure spatiale ni d’âge ; à utiliser par province et par zone, pas seulement au niveau national.", "Deterministic model with homogeneous mixing within the unit: no spatial or age structure; use it by province and zone, not only nationally.")}</li>
+          <li>${seiL("Les cas confirmés sont pris comme exhaustifs après correction de complétude : la sous-notification réelle n’est pas modélisée.", "Confirmed cases are taken as exhaustive after completeness correction: true under-ascertainment is not modelled.")}</li>
+          <li>${seiL("Les projections sont des scénarios conditionnels à β constant ; fiables à 4 à 6 semaines, à lire ensuite en comparaison de scénarios.", "Projections are conditional scenarios with constant β; reliable for 4 to 6 weeks, then to be read as scenario comparisons.")}</li>
+          <li>${seiL("Le contrôle optimal suppose un effort immédiatement mobilisable : c’est une borne supérieure du bénéfice atteignable.", "Optimal control assumes effort can be mobilised immediately: it is an upper bound of the achievable benefit.")}</li>
+          <li>${seiL("ρ_H, ρ_D et le délai d’inhumation sont des hypothèses de la littérature : vérifier leur poids dans la tornade de sensibilité.", "ρ_H, ρ_D and the burial delay are literature assumptions: check their weight in the sensitivity tornado.")}</li></ul>`, { fold: false })}
+    </div>`;
+  }
+  const VIEWS = { "sei-metho": [seiMethoView], "sei-param": [seiParamView, seiParamCharts], "sei-proj": [seiProjView, seiProjCharts], "sei-ctrl": [seiCtrlView, seiCtrlCharts], "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
   /* Menu latéral en blocs dépliables : un bloc par thème, le bloc de la page ouverte est toujours déplié ;
      les blocs ouverts par l'utilisateur sont mémorisés (navigateur). */
   const NAV_G = {
@@ -4442,6 +4796,99 @@
   }
   function closeMenus() { $$(".menu.open").forEach(m => { m.classList.remove("open"); m.querySelector(".menu-btn")?.setAttribute("aria-expanded", "false"); }); }
   window.__hubRender = () => render();
+  /* Compactage des grilles de panneaux (2026-11-30) : une grille de panneaux à plusieurs rangées, ou plusieurs grilles
+     voisines de même gabarit, sont réparties en colonnes indépendantes (gauche / droite) ; un panneau court ne laisse
+     ainsi plus de vide sous lui. Les grilles de tuiles KPI (sans .panel) ne sont pas touchées. */
+  const MAS_RE = /\bg(2|3|4|21|12)\b/;
+  const panelEmpty = p => {
+    const body = [...p.children].filter(x => !x.classList.contains("panel-head"));
+    if (body.length !== 1) return false;
+    const b = body[0];
+    if (b.matches(".empty")) return true;
+    if (b.children.length === 1 && b.firstElementChild.matches(".empty")) return true;
+    const tb = b.matches(".table-wrap") && b.querySelector("tbody");
+    return !!(tb && tb.children.length === 1 && tb.querySelector("td.muted"));
+  };
+  function compactGrids() {
+    const root = $("#content"); if (!root) return;
+    // panneaux sans contenu (« Aucune ligne », « Aucune donnée ») : sortis de leur rangée en bandeau compact
+    [...root.querySelectorAll(".grid > .panel")].filter(panelEmpty).forEach(p => {
+      const g = p.parentElement; p.classList.add("panel-empty"); g.after(p);
+      if (g.children.length === 1) g.style.gridTemplateColumns = "minmax(0,1fr)"; else if (!g.children.length) g.remove();
+    });
+    const isMas = g => g.classList.contains("grid") && !g.classList.contains("mas") && MAS_RE.test(g.className) && g.children.length > 0 && [...g.children].every(c => c.classList.contains("panel"));
+    const done = new Set();
+    [...root.querySelectorAll(".grid")].filter(isMas).forEach(g => {
+      if (done.has(g)) return;
+      const run = [g]; let n = g.nextElementSibling;
+      while (n && isMas(n) && n.className === g.className) { run.push(n); n = n.nextElementSibling; }
+      run.forEach(x => done.add(x));
+      const cls = (g.className.match(MAS_RE) || [])[0], ncol = cls === "g3" ? 3 : cls === "g4" ? 4 : 2;
+      const items = run.flatMap(x => [...x.children]);
+      if (items.length <= ncol) return;   // une seule rangée : rien à compacter
+      const wrap = document.createElement("div"); wrap.className = `${g.className} mas`;
+      const cols = Array.from({ length: ncol }, () => { const c = document.createElement("div"); c.className = "mas-col"; wrap.appendChild(c); return c; });
+      items.forEach((it, i) => cols[i % ncol].appendChild(it));
+      g.replaceWith(wrap); run.slice(1).forEach(x => x.remove());
+    });
+  }
+  /* Équilibrage des rangées (2026-11-30) : pour chaque grille à deux colonnes affichées (rangée de deux panneaux, ou
+     colonnes issues du compactage), la largeur des colonnes est choisie parmi quelques gabarits pour rapprocher les
+     hauteurs (un texte long devient plus court en s'élargissant, un graphique devient plus haut) ; le dernier graphique
+     de la colonne la plus courte est ensuite agrandi pour combler l'écart restant ; enfin les panneaux sont étirés à la
+     même hauteur. Les rangées de trois panneaux ou plus sont seulement étirées si leurs hauteurs sont proches. */
+  const BAL_TPL = [["1fr 1fr", .5], ["3fr 2fr", .4], ["2fr 3fr", .6], ["2fr 1fr", 1 / 3], ["1fr 2fr", 2 / 3]];   // gabarit, part de la colonne de droite
+  const BAL_MIN_LOURD = .5;   // un panneau « lourd » (graphique, carte, tableau, réseau) garde au moins la moitié de la largeur
+  const balLourd = c => !!c.querySelector("[data-xy], [data-map], .net-wrap, .chart-stack") || [...c.querySelectorAll("tbody")].some(b => b.children.length >= 3);
+  let BAL_LOCK = false;   // second passage de rendu (lignes de tableau ajoutées) : ne plus toucher aux tableaux
+  function balanceRows() {
+    const root = $("#content"); if (!root) return false;
+    let again = false;
+    root.querySelectorAll(".grid").forEach(g => {
+      const k = [...g.children];
+      if (!k.length || !k.every(c => c.classList.contains("panel") || c.classList.contains("mas-col"))) return;
+      g.classList.remove("eq"); g.style.gridTemplateColumns = "";
+      g.querySelectorAll("[data-hplus]").forEach(c => { delete c.dataset.hplus; Ch.redraw(c); });
+      const ncol = getComputedStyle(g).gridTemplateColumns.split(" ").length;
+      const hs = () => k.map(c => c.getBoundingClientRect().height);
+      if (ncol < 2 || k.length < 2) return;
+      if (k.length > 2 || ncol > 2) { const h = hs(); if (Math.max(...h) - Math.min(...h) <= 80) g.classList.add("eq"); return; }
+      if (k.some(c => c.classList.contains("folded"))) { g.classList.add("eq"); return; }   // panneau replié par l'utilisateur : rangée laissée telle quelle
+      const base = g.classList.contains("g21") ? "2fr 1fr" : g.classList.contains("g12") ? "1fr 2fr" : "1fr 1fr";
+      let h = hs(), best = { tpl: "", d: Math.abs(h[0] - h[1]) };
+      if (best.d > 60) {
+        const lourd = k.map(balLourd);
+        for (const [tpl, fr] of BAL_TPL) {
+          if (tpl === base) continue;
+          if ((lourd[0] && 1 - fr < BAL_MIN_LOURD) || (lourd[1] && fr < BAL_MIN_LOURD)) continue;
+          g.style.gridTemplateColumns = tpl; h = hs(); const d = Math.abs(h[0] - h[1]);
+          if (d < best.d - 20) best = { tpl, d };
+        }
+        g.style.gridTemplateColumns = best.tpl;
+      }
+      h = hs();
+      const si = h[0] < h[1] ? 0 : 1, diff = Math.abs(h[0] - h[1]);
+      if (diff > 24) {
+        // 1) tableau tronqué (« Afficher plus ») dans la colonne courte : montrer autant de lignes que l'écart le permet
+        const more = [...k[si].querySelectorAll("[data-more]")].pop(), tr = more && more.closest(".panel")?.querySelector("tbody tr");
+        const st = more && S.tables[more.dataset.more];
+        const n = tr ? Math.floor(diff / (tr.getBoundingClientRect().height || 40)) : 0;
+        const moreT = [...k[1 - si].querySelectorAll("[data-more]")].pop(), trT = moreT && moreT.closest(".panel")?.querySelector("tbody tr");
+        const stT = moreT && S.tables[moreT.dataset.more], nT = trT && stT ? Math.min(Math.max(0, stT.limit - 5), Math.floor(diff / (trT.getBoundingClientRect().height || 40))) : 0;
+        if (st && n >= 2 && !BAL_LOCK) { st.limit += n; again = true; }
+        else if (nT >= 2 && !BAL_LOCK) { stT.limit -= nT; again = true; }   // tableau tronqué dans la colonne haute : moins de lignes (5 au minimum)
+        else {
+          // 2) sinon, agrandir le dernier graphique ou la dernière carte de la colonne courte
+          const charts = [...k[si].querySelectorAll("[data-xy], [data-map]")].filter(c => c.clientWidth > 0 && !c.closest(".folded"));
+          const c = charts[charts.length - 1];
+          if (c) { c.dataset.hplus = Math.round(Math.min(diff, 420)); Ch.redraw(c); }
+        }
+      }
+      g.classList.add("eq");
+    });
+    return again;
+  }
+  { let bt; addEventListener("resize", () => { clearTimeout(bt); bt = setTimeout(() => { if (balanceRows()) render(); }, 320); }); }
   function render() {
     if (!VIEWS[S.tab]) S.tab = "briefing";
     window.HubLang = lang;
@@ -4462,6 +4909,8 @@
     enhancePanels();
     buildToc();
     placeLectures();
+    compactGrids();
+    if (balanceRows() && !BAL_LOCK) { BAL_LOCK = true; try { render(); } finally { BAL_LOCK = false; } return; }   // lignes de tableau ajoutées : second rendu
     closeMenus(); $("#menubar")?.classList.remove("open");
   }
   function rerenderTable(id) { render(); const el = document.querySelector(`[data-tsearch="${id}"]`); if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } }
@@ -4477,6 +4926,8 @@
     const nav = t.closest("#navigation button[data-tab]"); if (nav) { go(nav.dataset.tab, nav.dataset.tab === "journey" ? S.caseKey : undefined); return; }
     const kg = t.closest(".kpi[data-go], .btn[data-go]"); if (kg) { go(kg.dataset.go); return; }
     const hb = t.closest("[data-help]"); if (hb) { showHelp(hb, hb.dataset.help); return; }
+    const sp = t.closest("[data-seipre]"); if (sp) { const v = sp.dataset.seipre, u = seiUnit(), lev = seiLev(); const opt = u && u.strategies ? u.strategies.find(s => s.id === "combinee") : null; LEV_KEYS().forEach((k, i) => { lev[k] = v === "max" ? 1 : v === "opt" && opt ? Number(opt.effort[i]) || 0 : 0; }); render(); return; }
+    if (t.closest("[data-seireset]")) { localSet("hub-seihdr-params", "{}"); render(); return; }
     const td = t.closest("[data-tdet]"); if (td) { e.preventDefault(); const u = (D.tendances?.unites || []).find(x => trKey(x) === td.dataset.tdet); if (u) { S.trNiv = u.niveau; S.trU = td.dataset.tdet; S.trF = S.tab === "tend-synthese" ? S.tsF : S.tcF; go("tendances"); } return; }
     const sgb = t.closest("[data-sig]"); if (sgb) { sigSet(sgb.dataset.sig, sgb.dataset.etat); render(); return; }
     const fb = t.closest("[data-fold]"); if (fb) { const sec = fb.closest(".panel"); sec.classList.toggle("folded"); const f = sec.classList.contains("folded"); fb.textContent = f ? `${T("Afficher")} ▾` : `${T("Masquer")} ▴`; if (!f) Ch.rerenderAll(); return; }
@@ -4519,6 +4970,7 @@
       else if (id === "res") { S.resZone = key; render(); }
       else if (id === "brief-zones") { S.zoneSel = key; go("territories"); }
       else if (id === "tru") { S.trU = key; render(); scrollTo({ top: 0, behavior: "smooth" }); }
+      else if (id === "sei-units") { S.seU = key; render(); scrollTo({ top: 0, behavior: "smooth" }); }
       else if (id === "rtm-geo") { S.rtmG = key; render(); }
       else if (id === "zr-rank" || id === "zr") { const zr_ = (zrData().zones || []).find(z => z.zone_sante === key); if (S.province !== "Toutes" && zr_ && zr_.categorie !== "Non touchée") { S.zrZone = key; S.zrAire = ""; } S.zrSel = key; render(); scrollTo({ top: 0, behavior: "smooth" }); }
       else if (id === "zr-aires") { S.zrAire = key; render(); }
@@ -4540,7 +4992,7 @@
     if (t.dataset.check) { S[t.dataset.check] = t.checked; render(); }
     if (t.dataset.zrprov !== undefined) { S.province = t.value; S.zrZone = ""; S.zrAire = ""; S.zoneSel = ""; if (provSel) provSel.value = t.value; render(); }
   });
-  let st; document.addEventListener("input", e => { const t = e.target; if (t.dataset.pil) { const o = pilSaved(); o[t.dataset.pil] = t.value; pilSave(o); return; } if (t.dataset.tsearch) { clearTimeout(st); st = setTimeout(() => { S.tables[t.dataset.tsearch].q = t.value; S.tables[t.dataset.tsearch].limit = 60; rerenderTable(t.dataset.tsearch); }, 250); } });
+  let st; document.addEventListener("input", e => { const t = e.target; if (t.dataset.sei) { seiLev()[t.dataset.sei] = Number(t.value) / 100; seiSimUpdate(); return; } if (t.dataset.seip) { const o = seiOver(); const v = t.value === "" ? "" : (t.dataset.prop === "1" ? Number(t.value) / 100 : Number(t.value)); o[t.dataset.seip] = v; localSet("hub-seihdr-params", JSON.stringify(o)); t.closest(".sei-card")?.classList.add("edited"); return; } if (t.dataset.pil) { const o = pilSaved(); o[t.dataset.pil] = t.value; pilSave(o); return; } if (t.dataset.tsearch) { clearTimeout(st); st = setTimeout(() => { S.tables[t.dataset.tsearch].q = t.value; S.tables[t.dataset.tsearch].limit = 60; rerenderTable(t.dataset.tsearch); }, 250); } });
 
   /* ================= Initialisation ================= */
   const provSel = $("#province-filter");
