@@ -27,7 +27,7 @@ window.HubOutil = (function () {
       let s; try { s = await (await fetch("/api/status", { cache: "no-store" })).json(); } catch (e) { pollT = setTimeout(tick, 3000); return; }
       const log = $("#job-log"), st = $("#job-state");
       if (log) { log.textContent = s.log || ""; log.scrollTop = log.scrollHeight; }
-      const what = { analyse: "Analyse", presentation: "Production des présentations", publication: "Publication" }[s.type] || "Tâche";
+      const what = { analyse: "Analyse", presentation: "Production des présentations", publication: "Publication", synchronisation: "Synchronisation DHIS2" }[s.type] || "Tâche";
       if (st) st.textContent = s.running ? `${T(what)} ${T("en cours…")} ${s.elapsed || 0} s` : s.ok === true ? T(what + " terminée.") : s.ok === false ? T("Échec : lisez le journal ci-dessous.") : "";
       $$("[data-job-btn]").forEach(b => { b.disabled = !!s.running; });
       if (s.running) pollT = setTimeout(tick, 1500); else if (onDone && s.ok !== null) onDone(s);
@@ -124,12 +124,44 @@ window.HubOutil = (function () {
       <div class="flex" style="margin-top:12px"><button class="btn primary" type="button" data-up-only data-job-btn>↻ ${T("Relancer l'analyse")}</button><span class="muted small" id="job-state"></span></div>
       <pre id="job-log" class="logbox"></pre>
       <p class="muted small">${T("Une copie datée de chaque fichier déposé est gardée sur cet ordinateur (data/_depots/AAAA-MM-JJ/). Les fichiers d'origine ne sont jamais modifiés. Les fichiers des provinces sont rangés par province (data/provinces/) ; ils ne sont pas utilisés par l'analyse nationale.")}</p>`)}
+      ${can("admin") ? panel("Synchronisation DHIS2", T("Téléchargement automatique des exports nationaux (liste linéaire des alertes et cas, suivi des contacts, prise en charge) avec un jeton d'accès personnel DHIS2, puis analyse complète. Le jeton reste sur cet ordinateur (config/dhis2.json), il n'est jamais publié."), `<div id="sy-box"><p class="muted small">${T("Chargement…")}</p></div>`) : ""}
       ${panel("Données utilisées par l'analyse", T("Fichier le plus récent de chaque type dans le dossier data/."), `<div id="up-cur"><p class="muted small">${T("Chargement…")}</p></div>`)}
       ${panel("Copies datées des fichiers déposés", T("Historique des dépôts : date, fichier, type reconnu, compte, nom donné dans data/."), `<div id="up-hist"></div>`)}`;
   }
+  /* ---------------------------------------------------------------- synchronisation DHIS2 (administrateur, outil local) */
+  async function loadSynchro() {
+    const box = $("#sy-box"); if (!box) return;
+    let s; try { s = await (await fetch("/api/synchro", { cache: "no-store" })).json(); } catch (e) { box.innerHTML = `<p class="notice warn small">${T("Réglages indisponibles.")}</p>`; return; }
+    if (!s.ok) { box.innerHTML = `<p class="notice warn small">${esc(s.error || T("Réglages indisponibles."))}</p>`; return; }
+    const et = s.etat || {}, der = et.dernier || {}, listes = (s.decouverte || {}).listes || [];
+    const opt = sel => `<option value="">— ${T("choisir")} —</option>${listes.map(l => `<option value="${esc(l.uid)}" ${l.uid === sel ? "selected" : ""}>${esc(l.nom)} · ${esc(l.sortie || l.type || "")}${l.programme ? " · " + esc(l.programme) : ""} (${esc(l.uid)})</option>`).join("")}</select>`;
+    const etatTxt = der.debut ? `${T("Dernière synchronisation")} : ${esc(der.debut.replace("T", " "))} — ${der.ok ? `<b style="color:var(--good)">${T("réussie")}</b>` : `<b style="color:var(--warn)">${T("incomplète")}</b>`} ${(der.fichiers || []).map(f => esc(f.fichier)).join(", ")}${(der.erreurs || []).length ? `<br><span class="muted small">${der.erreurs.map(esc).join("<br>")}</span>` : ""}` : T("Aucune synchronisation encore effectuée.");
+    box.innerHTML = `<form id="sy-form" class="cpt-form">
+        <label class="field">${T("Adresse du DHIS2")}<input name="url" type="url" placeholder="https://…/dhis" value="${esc(s.url || "")}" required></label>
+        <label class="field">${T("Jeton d'accès personnel")} <span class="muted small">${s.jeton_present ? `(${T("enregistré, se termine par")} …${esc(s.jeton_fin)} ; ${T("laisser vide pour le garder")})` : `(DHIS2 : ${T("Profil → Paramètres → Jetons d'accès personnels")})`}</span><input name="jeton" type="password" autocomplete="off" placeholder="${s.jeton_present ? "••••••••" : "d2pat_…"}"></label>
+        <label class="field">${T("Synchronisation automatique")}<select name="periodicite_heures">${[[0, "à la demande seulement"], [1, "toutes les heures"], [3, "toutes les 3 heures"], [6, "toutes les 6 heures"], [12, "toutes les 12 heures"], [24, "une fois par jour"]].map(([v, l]) => `<option value="${v}" ${Number(s.periodicite_heures) === v ? "selected" : ""}>${T(l)}</option>`).join("")}</select></label>
+        <label class="field">${T("Données depuis le")}<input name="depuis" type="date" value="${esc(s.depuis || "2026-05-01")}"></label>
+        <label class="field" style="grid-column:1/-1"><input name="lancer_analyse" type="checkbox" ${s.lancer_analyse !== false ? "checked" : ""}> ${T("Lancer l'analyse complète après chaque téléchargement (tableau de bord mis à jour)")}</label>
+        <div style="grid-column:1/-1"><b>${T("Exports à télécharger")}</b> <span class="muted small">— ${T("une « liste de lignes » enregistrée dans DHIS2 (application Line Listing) pour chaque fichier ; « Découvrir » remplit les listes")}${s.decouverte ? ` (${T("découverte du")} ${esc((s.decouverte.date || "").slice(0, 16).replace("T", " "))}, ${listes.length} ${T("listes")})` : ""}.</span>
+          <div class="table-wrap" style="margin-top:6px"><table><thead><tr><th>${T("Fichier")}</th><th>${T("Liste de lignes DHIS2")}</th><th>${T("Reconnu comme")}</th></tr></thead><tbody>${(s.exports || []).map(e => `<tr><td>${esc(e.nom)} <span class="muted small">${esc(e.fichier)}</span></td><td>${listes.length ? `<select data-syex="${esc(e.nom)}">${opt(e.visualisation)}</select>` : `<input data-syex="${esc(e.nom)}" placeholder="UID" value="${esc(e.visualisation || "")}" maxlength="11">`}</td><td class="muted small">${esc(e.type_attendu)}</td></tr>`).join("")}</tbody></table></div></div>
+        <div style="grid-column:1/-1" class="flex"><button class="btn primary" type="submit">${T("Enregistrer")}</button><button class="btn" type="button" data-sy="tester" data-job-btn>${T("Tester la connexion")}</button><button class="btn" type="button" data-sy="decouvrir" data-job-btn>${T("Découvrir les listes de lignes")}</button><button class="btn" type="button" data-sy="synchroniser" data-job-btn ${s.jeton_present && s.url && s.local ? "" : "disabled"}>${T("Synchroniser maintenant")}</button></div>
+      </form><p class="muted small" style="margin-top:8px">${etatTxt}${s.local ? "" : `<br>${T("Réglage et lancement possibles seulement sur l'ordinateur de l'outil.")}`}</p>`;
+    $("#sy-form").addEventListener("submit", async e => {
+      e.preventDefault(); const f = e.target;
+      const body = { url: f.url.value, periodicite_heures: f.periodicite_heures.value, depuis: f.depuis.value, lancer_analyse: f.lancer_analyse.checked, exports: [...box.querySelectorAll("[data-syex]")].map(x => ({ nom: x.dataset.syex, visualisation: x.value })) };
+      if (f.jeton.value) body.jeton = f.jeton.value;
+      const j = await post("/api/synchro", body).catch(() => ({})); if (!j.ok) { alert(j.error || T("Enregistrement impossible")); return; }
+      loadSynchro();
+    });
+    box.querySelectorAll("[data-sy]").forEach(b => b.addEventListener("click", async () => {
+      const act = b.dataset.sy, j = await post(act === "synchroniser" ? "/api/synchroniser" : "/api/synchro/" + act, {}).catch(() => ({}));
+      if (!j.ok) { alert(j.error || T("Action impossible")); return; }
+      suivre(s2 => { if (act === "synchroniser") fin(s2); else loadSynchro(); });
+    }));
+  }
   function uploadWire() {
     if (!SERVED || !can("analyste")) return;
-    drawUp(); loadInfo();
+    drawUp(); loadInfo(); if (can("admin")) loadSynchro();
     const dz = $("#up-drop"), inp = $("#up-input");
     inp.addEventListener("change", () => { deposer([...inp.files]); inp.value = ""; });
     ["dragenter", "dragover"].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.add("over"); }));
