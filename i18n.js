@@ -1162,3 +1162,4 @@ Object.assign(window.HUB_EN, {
   "Part de la transmission communautaire évitable par la vaccination ciblée (η₆)": "Share of community transmission preventable by targeted vaccination (η₆)", "Capacité de vaccination (personnes / jour, levier à 100 %)": "Vaccination capacity (people / day, lever at 100%)",
   "Personnes déjà vaccinées dans l’unité (compartiment V initial)": "People already vaccinated in the unit (initial V compartment)", "Lits CTE disponibles (contrainte du contrôle optimal)": "Available ETC beds (optimal-control constraint)"
 });
+Object.assign(window.HUB_EN, { "Données détaillées indisponibles pour cette page (chargement de la partie « {0} » impossible). Rechargez la page ou lancez l’actualisation complète.": "Detailed data unavailable for this page (loading the “{0}” part failed). Reload the page or run the full update." });
