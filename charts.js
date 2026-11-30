@@ -27,6 +27,7 @@
   const registry = new Map();
   function register(el, fn) { registry.set(el, fn); fn(); }
   function clearRegistry() { registry.clear(); }
+  function redraw(el) { const fn = registry.get(el); if (fn) fn(); }
   function rerenderAll() { for (const [el, fn] of registry) { if (document.body.contains(el)) fn(); else registry.delete(el); } }
   let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(rerenderAll, 150); });
 
@@ -74,7 +75,8 @@
     container.classList.add("chart");
     if (!data.length) { container.innerHTML = `<div class="empty">${esc(opt.empty || (window.HubT ? HubT("Aucune donnée") : "Aucune donnée"))}</div>`; container.__tbl = null; return; }
     container.__tbl = xyTable(opt);
-    const W = Math.max(280, container.clientWidth || 700), H = opt.height || 260;
+    container.dataset.xy = "1";
+    const W = Math.max(280, container.clientWidth || 700), H = (opt.height || 260) + Math.max(0, +container.dataset.hplus || 0);   // data-hplus : agrandissement décidé par l’équilibrage des rangées
     const m = { t: 14, r: 14, b: 30, l: 46 };
     const pw = W - m.l - m.r, ph = H - m.t - m.b;
     const bars = opt.series.filter(s => (s.type || "bar") === "bar" && !s.hidden);
@@ -295,7 +297,8 @@
     const pts = (focusF.length ? focusF : feats).flatMap(f => ringsOf(f.geometry).flat());
     const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
     const minx = Math.min(...xs), maxx = Math.max(...xs), miny = Math.min(...ys), maxy = Math.max(...ys);
-    const W = Math.max(300, main.clientWidth || container.clientWidth || 700), ratio = (maxy - miny) / (maxx - minx || 1), H = Math.min(640, Math.max(340, W * ratio * 1.02)), pad = focusF.length ? 26 : 12;
+    container.dataset.map = "1";
+    const W = Math.max(300, main.clientWidth || container.clientWidth || 700), ratio = (maxy - miny) / (maxx - minx || 1), H = Math.min(640 + Math.max(0, +container.dataset.hplus || 0), Math.max(340, W * ratio * 1.02)), pad = focusF.length ? 26 : 12;   // data-hplus : plafond relevé par l’équilibrage des rangées
     const sc = Math.min((W - 2 * pad) / (maxx - minx || 1), (H - 2 * pad) / (maxy - miny || 1));
     const ox = (W - (maxx - minx) * sc) / 2, oy = (H - (maxy - miny) * sc) / 2;
     const P = p => [ox + (p[0] - minx) * sc, oy + (maxy - p[1]) * sc];
@@ -1222,5 +1225,5 @@
     a.href = c.toDataURL("image/png"); document.body.appendChild(a); a.click(); a.remove();
   }
 
-  window.HubCharts = { mapCaptionPNG, downloadPanelPNG, reportMapPNG, reportChoropleth, xyTable, stripTags, xy, histogram, choropleth, network, ttree, forceNet, settingNet, tracingDiagram, sexIcon, sexIconHTML, sexKey, PAL, downloadPNG, showTip, hideTip, clearRegistry, rerenderAll, col, esc, nf };
+  window.HubCharts = { mapCaptionPNG, downloadPanelPNG, reportMapPNG, reportChoropleth, xyTable, stripTags, xy, histogram, choropleth, network, ttree, forceNet, settingNet, tracingDiagram, sexIcon, sexIconHTML, sexKey, PAL, downloadPNG, showTip, hideTip, clearRegistry, rerenderAll, redraw, col, esc, nf };
 })();
