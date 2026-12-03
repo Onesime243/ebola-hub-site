@@ -119,6 +119,24 @@
   }
   const badge = (text, cls = "") => `<span class="badge ${cls}">${esc(text)}</span>`;
   const lvl = (v, ok, warn, higher = true) => v === null || v === undefined || !isFinite(v) ? "na" : higher ? (v >= ok ? "ok" : v >= warn ? "warn" : "bad") : (v <= ok ? "ok" : v <= warn ? "warn" : "bad");
+  /* bloc de progression (taux global) : grand pourcentage, barre dégradée avec repère de la cible, encadré d'état (ok / warn / ko) */
+  function progression(label, pct, o = {}) {
+    const v = pct === null || pct === undefined || !isFinite(pct) ? null : Math.max(0, Math.min(100, pct));
+    const etat = v === null || o.cible === undefined ? "" : v >= o.cible ? "ok" : (o.seuil !== undefined && v < o.seuil) ? "ko" : "warn";
+    const ICO = { ok: '<circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/>', ko: '<path d="M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/>', warn: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', nd: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>' };
+    const enc = o.encadre || (etat === "ok" ? ["Cible atteinte", `${"Au niveau ou au-dessus de la cible de"} ${nf(o.cible)} %`] : etat === "ko" ? ["Nettement sous la cible", `${"Cible"} : ${nf(o.cible)} % · ${"à renforcer en priorité"}`] : etat ? ["Sous la cible", `${"Cible"} : ${nf(o.cible)} %`] : ["Non disponible", "Aucune donnée pour ce taux à cette date"]);
+    return `<section class="progression ${etat}"><div class="prog-chiffre"><span class="prog-label">${label}</span><b>${v === null ? "—" : pc(v, o.dec === undefined ? 0 : o.dec)}</b>${o.sous ? `<span class="prog-sous">${o.sous}</span>` : ""}</div>
+      <div>${o.titre ? `<div class="prog-titre">${o.titre}</div>` : ""}<div class="prog-barre"><i style="width:${v === null ? 0 : v}%"></i>${o.cible !== undefined ? `<span class="cible" style="left:${o.cible}%" title="${"Cible"} ${nf(o.cible)} %"></span>` : ""}</div>${o.texte ? `<p>${o.texte}</p>` : ""}</div>
+      <div class="prog-encadre ${etat}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[etat || "nd"]}</svg><div><b>${enc[0]}</b><span>${enc[1]}</span></div></div></section>`;
+  }
+  /* menu déroulant « Télécharger le rapport » : une entrée par fichier avec sa vignette de format (PDF, DOCX, XLSX, PPTX) ;
+     items : { href, nom (download), fmt, titre, sous, blank (nouvel onglet), go (page de l'outil) } */
+  function menuRapport(items, libelle = "Télécharger le rapport", o = {}) {
+    const it = (items || []).filter(Boolean);
+    if (!it.length) return "";
+    return `<details class="menu-rapport ${o.cls || ""}"><summary class="btn ${o.btn === undefined ? "primary" : o.btn}">⤓ ${libelle} <span class="chevron"></span></summary><div class="menu-rapport-liste">${it.map(x =>
+      `<a href="${x.href}" ${x.go ? `data-go="${x.go}"` : x.blank ? 'target="_blank" rel="noopener"' : `download="${esc(x.nom || "")}"`}><span class="fmt ${x.fmt}">${x.fmt.toUpperCase()}</span><div><b>${x.titre}</b>${x.sous ? `<small>${x.sous}</small>` : ""}</div></a>`).join("")}</div></details>`;
+  }
   const pill = (txt, cls) => `<span class="pill ${cls || ""}">${esc(txt)}</span>`;
   const feu = (v, ok, warn, higher = true, fmt = x => pc(x, 0)) => v === null || v === undefined ? `<span class="muted">—</span>` : pill(fmt(v), lvl(v, ok, warn, higher));
   const catSq = c => `<span class="cat" style="background:${CATMAP[c] || TL_NA}" title="${esc(c)}"></span>`;
@@ -183,8 +201,8 @@
       quick.push(`<button data-go="donnees">${svgI("donnees")}<div><b>Charger des fichiers</b><span>Pour une zone ou pour la province</span></div></button>`);
       quick.push(`<button data-run="tout">${svgI("run")}<div><b>Tout analyser</b><span>Toutes les zones puis la province</span></div></button>`);
     }
-    if (P.exports && P.exports.rapport_pdf) quick.push(`<a href="${outp(P.exports.rapport_pdf)}" target="_blank" rel="noopener">${svgI("pdf")}<div><b>Rapport provincial (PDF)</b><span>Situation au ${dfr(P.meta.date_rapport)}</span></div></a>`);
-    if (P.exports && P.exports.classeur) quick.push(`<a href="${outp(P.exports.classeur)}" download>${svgI("zones")}<div><b>Classeur des tableaux</b><span>Excel, sans nom</span></div></a>`);
+    if (P.exports && P.exports.rapport_pdf) quick.push(`<a href="${outp(P.exports.rapport_pdf)}" target="_blank" rel="noopener"><span class="fmt pdf">PDF</span><div><b>Rapport provincial (PDF)</b><span>Situation au ${dfr(P.meta.date_rapport)}</span></div></a>`);
+    if (P.exports && P.exports.classeur) quick.push(`<a href="${outp(P.exports.classeur)}" download><span class="fmt xlsx">XLSX</span><div><b>Classeur des tableaux</b><span>Excel, sans nom</span></div></a>`);
     quick.push(`<button data-go="carte">${svgI("carte")}<div><b>Cartes pour rapport</b><span>A4 avec titre, légende et nord</span></div></button>`);
     if (P.meta.detail_province) { const dz = encodeURIComponent(P.meta.detail_province);
       quick.push(`<a href="zs.html?zone=${dz}#p=dynamics">${svgI("situation")}<div><b>Dynamique et Rt</b><span>Province et zones de 25 cas ou plus</span></div></a>`);
@@ -199,17 +217,20 @@
     const quiet = rows.filter(r => !(r.cs.n || r.s || DETAIL.has(r.code)));
     return `<section class="hero">
       <div class="hero-top"><div><div class="kicker">Riposte à la maladie à virus Ebola · ${greet}</div><h2>Province du ${esc(PROV)}</h2>
-        <div class="when">Situation au ${dfr(S.date)} · ${nf(ZONES.length)} zones de santé · analyse du ${esc(P.meta.genere_le)}</div></div>
-        <div class="who">${me ? `<a class="btn solid" href="${openZS(me.code)}">Ma zone : ${esc(me.nom)} →</a>` : ""}${P.exports && P.exports.rapport_pdf ? `<a class="btn" href="${outp(P.exports.rapport_pdf)}" target="_blank" rel="noopener">⤓ Rapport PDF</a>` : ""}</div></div>
+        <div class="when"><span class="puce-date">Situation au ${dfr(S.date)}</span><span>${nf(ZONES.length)} zones de santé · analyse du ${esc(P.meta.genere_le)}</span></div></div>
+        <div class="who">${me ? `<a class="btn solid" href="${openZS(me.code)}">Ma zone : ${esc(me.nom)} →</a>` : ""}${menuRapport([P.exports && P.exports.rapport_pdf ? { href: outp(P.exports.rapport_pdf), blank: true, fmt: "pdf", titre: "Rapport de situation provincial", sous: `PDF A4 · situation au ${dfr(P.meta.date_rapport)}` } : null,
+          P.exports && P.exports.classeur ? { href: outp(P.exports.classeur), nom: P.exports.classeur, fmt: "xlsx", titre: "Classeur des tableaux", sous: "Excel : synthèse par zone, cas par semaine, suivi, alertes" } : null,
+          window.NKPres ? { href: "#p=presentation", go: "presentation", fmt: "pptx", titre: "Présentation PowerPoint", sous: "Diapositives de la réunion de coordination" } : null], "Télécharger le rapport", { btn: me ? "" : "primary" })}</div></div>
       <div class="hero-kpis">
         <div><div class="v">${nf(pr.n7)}</div><div class="k">cas confirmés en 7 jours</div><div class="s ${trend > 0 ? "up" : trend < 0 ? "down" : ""}">${trend > 0 ? "▲ +" : trend < 0 ? "▼ " : "= "}${nf(trend)} vs 7 jours précédents</div></div>
         <div><div class="v">${P.rt ? nf(P.rt.rt, 2) : nf(pr.n21)}</div><div class="k">${P.rt ? "Rt de la province" : "cas en 21 jours"}</div><div class="s">${P.rt ? `IC 95 % ${nf(P.rt.lo, 2)}–${nf(P.rt.hi, 2)} · au ${dfr(P.rt.date, false)} · ${nf(pr.n21)} cas en 21 j` : `${nf(pr.n)} depuis le début`}</div></div>
         <div><div class="v">${nf(pr.deces21)}</div><div class="k">décès en 21 jours</div><div class="s">létalité cumulée ${pc(ratio(pr.deces, pr.n), 1)}</div></div>
         <div><div class="v">${nf(act.length)}<small style="font-size:15px;opacity:.75"> / ${nf(rows.filter(r => r.cs.n).length)}</small></div><div class="k">zones actives / touchées</div><div class="s">cas dans les 21 derniers jours</div></div>
         <div><div class="v">${nf(sp.a_suivre)}</div><div class="k">contacts à suivre</div><div class="s">${nf(sp.zones)} zones rapportées</div></div>
-        <div><div class="v">${pc(sp.taux, 1)}</div><div class="k">taux de suivi</div><div class="s">cible ${nf(C.taux_suivi_pct)} % · ${nf(sp.jmv)} jamais vus</div></div>
         <div><div class="v">${al ? pc(al.inv_pct, 0) : "—"}</div><div class="k">alertes investiguées</div><div class="s">${al ? `${nf(al.total)} alertes · 7 j au ${dfr(al.dernier)}` : "base des alertes absente"}</div></div>
       </div></section>
+      ${progression("Taux de suivi des contacts", sp.taux, { cible: C.taux_suivi_pct, seuil: 75, dec: 1, sous: `${nf(sp.vus)} / ${nf(sp.a_suivre)} contacts vus · ${nf(sp.zones)} zones rapportées`,
+        titre: `Province · contacts vus / contacts à suivre au ${dfr(S.date)}`, texte: `Cible : ${nf(C.taux_suivi_pct)} % · ${nf(sp.jmv)} contacts jamais vus` })}
       <div class="fresh">${fr("Liste labo des confirmés", ja.labo)}${fr("Suivi des contacts (base provinciale)", ja.suivi)}${fr("Alertes (base provinciale)", ja.alertes)}<span><i></i>Analyses détaillées : ${nf(DETAIL.size)} zones</span></div>
       ${!HAS ? notice("<b>Aucune donnée provinciale.</b> Chargez la liste labo provinciale et les fichiers des zones de santé dans « Données des zones », puis lancez l'analyse.", "warn") : ""}
       <div class="grid g21">
@@ -656,8 +677,8 @@
         ${panel(MAPIND.find(x => x[0] === S.mapInd)[1], `Situation au ${dfr(S.date)} · couleurs épidémiologiques : vert = favorable → rouge = critique ; gris = aucune donnée`,
           `<div class="filters"><label>Indicateur <select data-state="mapInd">${MAPIND.map(([k, l]) => `<option value="${k}" ${S.mapInd === k ? "selected" : ""}>${l}</option>`).join("")}</select></label></div><div id="c-map"></div>`, { png: "carte_province" })}
         ${panel("Rapport et tableaux de la province", `Situation au ${dfr(P.meta.date_rapport)}`, `<div class="quick" style="grid-template-columns:1fr">
-          ${P.exports && P.exports.rapport_pdf ? `<a href="${outp(P.exports.rapport_pdf)}" target="_blank" rel="noopener">${svgI("pdf")}<div><b>Rapport de situation provincial</b><span>PDF A4 : indicateurs, points d'attention, cartes, courbe, tableau par zone</span></div></a>` : ""}
-          ${P.exports && P.exports.classeur ? `<a href="${outp(P.exports.classeur)}" download>${svgI("zones")}<div><b>Classeur des tableaux</b><span>Excel : synthèse par zone, cas par semaine, suivi, alertes</span></div></a>` : ""}
+          ${P.exports && P.exports.rapport_pdf ? `<a href="${outp(P.exports.rapport_pdf)}" target="_blank" rel="noopener"><span class="fmt pdf">PDF</span><div><b>Rapport de situation provincial</b><span>PDF A4 : indicateurs, points d'attention, cartes, courbe, tableau par zone</span></div></a>` : ""}
+          ${P.exports && P.exports.classeur ? `<a href="${outp(P.exports.classeur)}" download><span class="fmt xlsx">XLSX</span><div><b>Classeur des tableaux</b><span>Excel : synthèse par zone, cas par semaine, suivi, alertes</span></div></a>` : ""}
         </div><p class="note">Le rapport de chaque zone de santé se télécharge depuis son tableau de bord (« Carte et rapports »).</p>`)}
       </div>
       ${ks.length ? panel("Cartes pour rapport", "Format A4 paysage : titre, légende avec le nombre de zones par classe, flèche du nord, échelle, source", `<div class="maps-grid">${ks.map(k => `<div class="map-card"><a href="${outp("cartes/" + encodeURIComponent(cm[k]))}" target="_blank" rel="noopener"><img class="map-img" loading="lazy" src="${outp("cartes/" + encodeURIComponent(cm[k]))}" alt="${esc(lab[k] || k)}"></a><div class="flex between" style="margin-top:8px"><b class="small">${esc(lab[k] || k)}</b><button class="btn sm" type="button" data-map-png="${k}" data-map-file="${esc(cm[k])}" title="Carte et commentaire dans une seule image">⤓ PNG</button></div>${((P.exports || {}).commentaires || {})[k] ? `<p class="map-cap">${capHtml(P.exports.commentaires[k])}</p>` : ""}</div>`).join("")}</div>`) : ""}`;
@@ -1042,7 +1063,7 @@
     $("#zone-select").innerHTML = `<option value="">Toute la province</option>` + ZONES.filter(z => casZone(z.code, day(S.date)).n || SVZ[z.code]).map(z => `<option value="${z.code}" ${S.zone === z.code ? "selected" : ""}>${esc(z.nom)}</option>`).join("");
     $("#zone-field").style.display = ["situation", "contacts", "alertes"].includes(S.page) ? "" : "none";
     const t = day(S.date), pr = casZone(null, t), sp = suiviProv(t);
-    $("#side-status").innerHTML = `<b><span class="pulse"></span>Province du ${esc(PROV)}</b><span>Situation au ${dfr(P.meta.date_rapport)}</span>
+    $("#side-status").innerHTML = `<b><span class="pulse"></span>Province du ${esc(PROV)}</b><span class="puce-date">Situation au ${dfr(P.meta.date_rapport)}</span>
       <div class="row"><span>Cas 7 j</span><b>${nf(pr.n7)}</b></div><div class="row"><span>Zones actives</span><b>${nf(ZONES.filter(z => ["Rouge", "Orange"].includes(casZone(z.code, t).cat)).length)}</b></div><div class="row"><span>Taux de suivi</span><b>${pc(sp.taux, 0)}</b></div>`;
     $("#foot-l").textContent = `Ebola Outbreak, outil provincial du ${PROV} · analyse du ${P.meta.genere_le} · v${P.meta.version || ""}`;
     $("#user").innerHTML = USER ? `<span class="avatar" aria-hidden="true">${esc((USER.nom || USER.identifiant).slice(0, 1).toUpperCase())}</span><button class="bandeau-qui" id="userchip" type="button" aria-haspopup="true"><b>${esc(USER.nom || USER.identifiant)}</b><small>${USER.role === "province" ? "Coordination provinciale" : "Zone de santé de " + esc(USER.zone)}${PUBLIC ? " · version en ligne" : ""}</small></button><button class="btn sm deco" type="button" data-logout>Déconnexion</button>
@@ -1163,4 +1184,6 @@
       fetch("/api/etat", { credentials: "same-origin" }).then(r => r.json()).then(j => { if (j.running) { if (S.page !== "donnees" && j.type === "analyse") { S.page = "donnees"; render(); } pollJob(); } }).catch(() => {});
     }).catch(() => render());
   } else render();
+  /* menus « Télécharger le rapport » : fermeture au clic en dehors ou sur une entrée */
+  document.addEventListener("click", e => { document.querySelectorAll("details.menu-rapport[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.removeAttribute("open"); }); });
 })();

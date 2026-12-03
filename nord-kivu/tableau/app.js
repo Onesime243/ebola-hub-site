@@ -192,6 +192,24 @@
   const csvBtn = id => `<button class="btn sm" data-csv="${esc(id)}">⤓ CSV</button>`;
   const pill = (txt, cls) => `<span class="pill ${cls || ""}">${esc(txt)}</span>`;
   const feuPill = (v, ok, warn, higher = true, fmt = x => pc(x, 0)) => pill(fmt(v), lvl(v, ok, warn, higher));
+  /* bloc de progression (taux global) : grand pourcentage, barre dégradée avec repère de la cible, encadré d'état (ok / warn / ko) */
+  function progression(label, pct, o = {}) {
+    const v = pct === null || pct === undefined || !isFinite(pct) ? null : Math.max(0, Math.min(100, pct));
+    const etat = v === null || o.cible === undefined ? "" : v >= o.cible ? "ok" : (o.seuil !== undefined && v < o.seuil) ? "ko" : "warn";
+    const ICO = { ok: '<circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/>', ko: '<path d="M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/>', warn: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', nd: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>' };
+    const enc = o.encadre || (etat === "ok" ? ["Cible atteinte", `${"Au niveau ou au-dessus de la cible de"} ${nf(o.cible)} %`] : etat === "ko" ? ["Nettement sous la cible", `${"Cible"} : ${nf(o.cible)} % · ${"à renforcer en priorité"}`] : etat ? ["Sous la cible", `${"Cible"} : ${nf(o.cible)} %`] : ["Non disponible", "Aucune donnée pour ce taux à cette date"]);
+    return `<section class="progression ${etat}"><div class="prog-chiffre"><span class="prog-label">${label}</span><b>${v === null ? "—" : pc(v, o.dec === undefined ? 0 : o.dec)}</b>${o.sous ? `<span class="prog-sous">${o.sous}</span>` : ""}</div>
+      <div>${o.titre ? `<div class="prog-titre">${o.titre}</div>` : ""}<div class="prog-barre"><i style="width:${v === null ? 0 : v}%"></i>${o.cible !== undefined ? `<span class="cible" style="left:${o.cible}%" title="${"Cible"} ${nf(o.cible)} %"></span>` : ""}</div>${o.texte ? `<p>${o.texte}</p>` : ""}</div>
+      <div class="prog-encadre ${etat}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[etat || "nd"]}</svg><div><b>${enc[0]}</b><span>${enc[1]}</span></div></div></section>`;
+  }
+  /* menu déroulant « Télécharger le rapport » : une entrée par fichier avec sa vignette de format (PDF, DOCX, XLSX, PPTX) ;
+     items : { href, nom (download), fmt, titre, sous, blank (nouvel onglet), go (page de l'outil) } */
+  function menuRapport(items, libelle = "Télécharger le rapport", o = {}) {
+    const it = (items || []).filter(Boolean);
+    if (!it.length) return "";
+    return `<details class="menu-rapport ${o.cls || ""}"><summary class="btn ${o.btn === undefined ? "primary" : o.btn}">⤓ ${libelle} <span class="chevron"></span></summary><div class="menu-rapport-liste">${it.map(x =>
+      `<a href="${x.href}" ${x.go ? `data-go="${x.go}"` : x.blank ? 'target="_blank" rel="noopener"' : `download="${esc(x.nom || "")}"`}><span class="fmt ${x.fmt}">${x.fmt.toUpperCase()}</span><div><b>${x.titre}</b>${x.sous ? `<small>${x.sous}</small>` : ""}</div></a>`).join("")}</div></details>`;
+  }
   const strip = items => `<div class="strip">${items.map(([v, k, s, c]) => `<div><div class="v ${c || ""}">${v}</div><div class="k">${k}</div>${s ? `<div class="s">${s}</div>` : ""}</div>`).join("")}</div>`;
 
   /* ---- tableau simple (rapports) */
@@ -239,9 +257,10 @@
     const sorties = g("fin21") + g("sortie_doublon") + g("sortie_recycle") + g("sortie_confirme") + g("sortie_decede") + g("sortie_transfere");
     const casPer = CAS.filter(c => !c.hors_zs && inPer(c.date) && (!S.aire || c.aire === S.aire));
     const connus = casPer.length ? 100 * casPer.filter(c => c.connu === true || c.src).length / casPer.length : null;
-    const tiles = `<div class="grid g5">
+    const progSuivi = progression("Taux de suivi des contacts", taux, { cible: C.taux_suivi_pct, seuil: 75, dec: 1, sous: `${nf(vus)} / ${nf(as)} contacts vus (du jour)`,
+          titre: `Contacts vus / contacts à suivre au ${dfr(S.date)}${S.aire ? " · " + esc(AN[S.aire] || S.aire) : ""}`, texte: `Cible : ${nf(C.taux_suivi_pct)} % · ${nf(g("pdv"))} perdus de vue · ${nf(g("jmv"))} jamais vus` });
+        const tiles = `<div class="grid g4">
       ${kpi("Contacts à suivre", nf(as), yest !== null ? `${as - yest >= 0 ? "+" : ""}${nf(as - yest)} depuis la veille · ${nf(g("nouveaux"))} nouveaux` : "", { color: "--s1" })}
-      ${kpi("Taux de suivi des contacts", pc(taux), `${nf(vus)} / ${nf(as)} vus (du jour) · cible ${C.taux_suivi_pct} %`, { color: "--st-v24", cls: taux !== null && taux < C.taux_suivi_pct ? "alert" : "good", meter: taux, meterColor: taux < C.taux_suivi_pct ? "--critical" : "--good" })}
       ${kpi("Perdus de vue (≥ 72 h)", nf(g("pdv")), `${nf(g("jmv"))} jamais vus · ${nf(g("absence") + g("reco"))} absences du jour`, { cls: g("pdv") ? "alert" : "good", color: "--st-nv", go: "contacts" })}
       ${kpi("Cas sur la période", nf(casPer.length), `${perTxt()} · ${nf(casPer.filter(c => c.deces).length)} décès`, { color: "--s2", go: "cas" })}
       ${kpi("Cas connus comme contacts", pc(connus, 0), `${nf(casPer.filter(c => c.connu === true || c.src).length)} / ${nf(casPer.length)} cas de la période : « contact connu » ou retrouvés dans une liste de contacts · cible ${C.cas_connus_contacts_pct} %`, { cls: connus !== null && connus < C.cas_connus_contacts_pct ? "alert" : "", color: "--st-conf", meter: connus })}
@@ -272,7 +291,7 @@
         { label: "Absences", color: col("--st-nv"), values: idx.map(i => sv("absence", i) + sv("reco", i)) }], fmtX: (d, l) => l ? dfr(d) : dshort(d) });
       epiCurve($("#c-epi-ov"), CAS.filter(c => !c.hors_zs && (!S.aire || c.aire === S.aire) && c.date && c.date <= S.date));
     });
-    return `<p class="lead">${lead}</p>${tiles}
+    return `<p class="lead">${lead}</p>${progSuivi}${tiles}
       <div class="grid g21">
         ${panel("Courbe épidémique hebdomadaire", "Cas confirmés et probables par semaine de confirmation (ou d'isolement), décès en rouge foncé", `<div id="c-epi-ov"></div>`, { png: "courbe_epidemique" })}
         ${panel("Points d'attention", "Générés automatiquement à partir des données du jour", alertsHTML())}
@@ -705,7 +724,7 @@
     $("#subtitle").innerHTML = (SUBT[S.page] || (() => `${scope()} · ${perTxt()}`))();
     $("#aire-select").innerHTML = `<option value="">Toute la zone de santé</option>` + AIRES.map(a => `<option value="${esc(a.cle)}" ${S.aire === a.cle ? "selected" : ""}>${esc(a.nom)}</option>`).join("");
     const z = bulletin(null, day(S.date));
-    $("#side-status").innerHTML = `<b><span class="pulse"></span>ZS ${esc(D.meta.zone_de_sante)}</b><span>Données jusqu'au ${dfr(D.meta.donnees_jusqu_au)}</span>
+    $("#side-status").innerHTML = `<b><span class="pulse"></span>ZS ${esc(D.meta.zone_de_sante)}</b><span class="puce-date">Données jusqu'au ${dfr(D.meta.donnees_jusqu_au)}</span>
       ${SU ? `<div class="row"><span>Contacts à suivre</span><b>${nf(z.as)}</b></div><div class="row"><span>Taux de suivi</span><b>${pc(z.taux, 0)}</b></div>` : ""}<div class="row"><span>Cas 7 j</span><b>${nf(z.cs.n7)}</b></div><div class="row"><span>Cas 21 j</span><b>${nf(z.cs.n21)}</b></div>`;
     $("#foot-l").textContent = `Ebola Outbreak, outil provincial · zone de santé de ${D.meta.zone_de_sante} · analyse du ${D.meta.genere_le} · v${D.meta.version || ""}`;
     if (!NIV_PROV) document.title = `Ebola : ZS ${D.meta.zone_de_sante}`;
@@ -884,4 +903,6 @@
       list();
     }).catch(() => show(`<div class="empty">Aucune analyse pour cette zone de santé.</div>`));
   }
+  /* menus « Télécharger le rapport » : fermeture au clic en dehors ou sur une entrée */
+  document.addEventListener("click", e => { document.querySelectorAll("details.menu-rapport[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.removeAttribute("open"); }); });
 })();
