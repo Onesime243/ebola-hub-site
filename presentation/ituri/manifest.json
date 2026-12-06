@@ -3,9 +3,9 @@
  "niveau": "province",
  "nom": "Province : Ituri",
  "court": "Ituri",
- "date": "2026-11-29",
- "genere_le": "2026-11-30 18:42",
- "pptx": "Presentation_Reunion_Ituri_20261129.pptx",
+ "date": "2026-12-05",
+ "genere_le": "2026-12-06 07:47",
+ "pptx": "Presentation_Reunion_Ituri_20261205.pptx",
  "diapositives": 39,
  "slides": [
   {
@@ -22,8 +22,8 @@
     "02c_tendances_BUNIA",
     "02c_tendances_RWAMPARA",
     "02c_tendances_NIZI",
-    "02c_tendances_MONGBWALU",
     "02c_tendances_MANDIMA",
+    "02c_tendances_MONGBWALU",
     "02c_tendances_MANGALA",
     "02c_tendances_NIANIA",
     "02c_tendances_LITA",
@@ -31,8 +31,8 @@
     "02c_tendances_KOMANDA",
     "02c_tendances_MAMBASA",
     "02c_tendances_NYANKUNDE",
-    "02c_tendances_TCHOMIA",
     "02c_tendances_FATAKI",
+    "02c_tendances_TCHOMIA",
     "02c_tendances_KILO",
     "02c_tendances_LOLWA",
     "02c_tendances_DAMAS",
@@ -64,7 +64,7 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-11-29",
+   "date": "2026-12-05",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
@@ -84,13 +84,13 @@
     "13_contacts_suivre_vus",
     "14_tableau_contacts"
    ],
-   "date": "2026-11-29"
+   "date": "2026-12-05"
   }
  ],
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 29 novembre 2026, Province : Ituri"
+   "titre": "Situation de la MVE au 5 décembre 2026, Province : Ituri"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -112,13 +112,13 @@
    "fichier": "02c_tendances_NIZI.png",
    "titre": "Tendances, ZS Nizi"
   },
-  "02c_tendances_MONGBWALU": {
-   "fichier": "02c_tendances_MONGBWALU.png",
-   "titre": "Tendances, ZS Mongbwalu"
-  },
   "02c_tendances_MANDIMA": {
    "fichier": "02c_tendances_MANDIMA.png",
    "titre": "Tendances, ZS Mandima"
+  },
+  "02c_tendances_MONGBWALU": {
+   "fichier": "02c_tendances_MONGBWALU.png",
+   "titre": "Tendances, ZS Mongbwalu"
   },
   "02c_tendances_MANGALA": {
    "fichier": "02c_tendances_MANGALA.png",
@@ -148,13 +148,13 @@
    "fichier": "02c_tendances_NYANKUNDE.png",
    "titre": "Tendances, ZS Nyankunde"
   },
-  "02c_tendances_TCHOMIA": {
-   "fichier": "02c_tendances_TCHOMIA.png",
-   "titre": "Tendances, ZS Tchomia"
-  },
   "02c_tendances_FATAKI": {
    "fichier": "02c_tendances_FATAKI.png",
    "titre": "Tendances, ZS Fataki"
+  },
+  "02c_tendances_TCHOMIA": {
+   "fichier": "02c_tendances_TCHOMIA.png",
+   "titre": "Tendances, ZS Tchomia"
   },
   "02c_tendances_KILO": {
    "fichier": "02c_tendances_KILO.png",
@@ -214,11 +214,11 @@
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 29 novembre 2026"
+   "titre": "Situation épidémiologique du jour, 5 décembre 2026"
   },
   "04_cas_du_jour": {
    "fichier": "04_cas_du_jour.png",
-   "titre": "Répartition des 21 nouveaux cas par zone de santé"
+   "titre": "Répartition des 19 nouveaux cas par zone de santé"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -226,11 +226,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 29 novembre 2026"
+   "titre": "Situation des alertes au 5 décembre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 642 alertes"
+   "titre": "Sources des alertes du jour, 985 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
@@ -254,11 +254,11 @@
   },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts au 29 novembre 2026"
+   "titre": "Situation du suivi des contacts, SitRep n° 204 du 4 décembre 2026"
   },
   "12_contacts_tendance": {
    "fichier": "12_contacts_tendance.png",
-   "titre": "Taux de suivi des contacts (21 derniers jours)"
+   "titre": "Taux de suivi des contacts (21 derniers jours, base DHIS2 : saisie partielle)"
   },
   "12_contacts_taux": {
    "fichier": "12_contacts_taux.png",
