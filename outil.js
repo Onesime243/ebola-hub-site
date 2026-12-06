@@ -124,6 +124,7 @@ window.HubOutil = (function () {
       <div class="flex" style="margin-top:12px"><button class="btn primary" type="button" data-up-only data-job-btn>↻ ${T("Relancer l'analyse")}</button><span class="muted small" id="job-state"></span></div>
       <pre id="job-log" class="logbox"></pre>
       <p class="muted small">${T("Une copie datée de chaque fichier déposé est gardée sur cet ordinateur (data/_depots/AAAA-MM-JJ/). Les fichiers d'origine ne sont jamais modifiés. Les fichiers des provinces sont rangés par province (data/provinces/) ; ils ne sont pas utilisés par l'analyse nationale.")}</p>`)}
+      ${can("admin") ? panel("Automatisation : SitRep de l'INSP, DHIS2, analyse et publication", T("Tant que cet ordinateur est allumé et connecté : le site de l'INSP est consulté toutes les 6 h (dernier SitRep « Épidémie de 2026 – virus Bundibugyo », téléchargé dans data/ et lu : cumuls par province et zone, lits, EDS, laboratoire), DHIS2 est synchronisé selon la périodicité réglée ci-dessous, puis l'analyse complète et la publication en ligne se font sans intervention."), `<div id="au-box"><p class="muted small">${T("Chargement…")}</p></div>`) : ""}
       ${can("admin") ? panel("Synchronisation DHIS2", T("Téléchargement automatique des exports nationaux (liste linéaire des alertes et cas, suivi des contacts, prise en charge) avec un jeton d'accès personnel DHIS2, puis analyse complète. Le jeton reste sur cet ordinateur (config/dhis2.json), il n'est jamais publié."), `<div id="sy-box"><p class="muted small">${T("Chargement…")}</p></div>`) : ""}
       ${panel("Données utilisées par l'analyse", T("Fichier le plus récent de chaque type dans le dossier data/."), `<div id="up-cur"><p class="muted small">${T("Chargement…")}</p></div>`)}
       ${panel("Copies datées des fichiers déposés", T("Historique des dépôts : date, fichier, type reconnu, compte, nom donné dans data/."), `<div id="up-hist"></div>`)}`;
@@ -159,9 +160,44 @@ window.HubOutil = (function () {
       suivre(s2 => { if (act === "synchroniser") fin(s2); else loadSynchro(); });
     }));
   }
+  async function loadAuto() {
+    const box = $("#au-box"); if (!box) return;
+    let a; try { a = await (await fetch("/api/automatisation", { cache: "no-store" })).json(); } catch (e) { box.innerHTML = `<p class="notice warn small">${T("Réglages indisponibles.")}</p>`; return; }
+    if (!a.ok) { box.innerHTML = `<p class="notice warn small">${esc(a.error || T("Réglages indisponibles."))}</p>`; return; }
+    const c = a.config || {}, sc = c.sitrep || {}, sw = a.sitrep_web || {}, dc = a.dernier_cycle, du = a.a_faire || {};
+    const dt = v => v ? esc(String(v).slice(0, 16).replace("T", " ")) : "—";
+    const okb = v => v === true ? `<b style="color:var(--good)">${T("réussie")}</b>` : v === false ? `<b style="color:var(--critical)">${T("échec")}</b>` : `<span class="muted">${T("non lancée")}</span>`;
+    const enLigne = sw.dernier_en_ligne ? `n° ${esc(String(sw.dernier_en_ligne.numero))} (${dt(sw.dernier_en_ligne.date)})` : "—";
+    const lanceur = a.lanceur_systeme || {};
+    const etat = `<div class="grid g2" style="margin-top:8px">
+        <div class="notice small"><b>${T("SitRep de l'INSP")}</b> : ${T("dernier en ligne")} ${enLigne} · ${T("dernier dans data/")} ${sw.dernier_local ? "n° " + esc(String(sw.dernier_local)) : "—"} · ${T("dernière vérification")} ${dt(sw.derniere_verification)} · ${T("prochaine")} ${dt(du.prochain_sitrep)}${(sw.derniers_telechargements || []).length ? `<br><span class="muted">${T("derniers téléchargés")} : ${sw.derniers_telechargements.map(x => esc(x.fichier)).join(", ")}</span>` : ""}</div>
+        <div class="notice small"><b>DHIS2</b> : ${T("prochaine synchronisation")} ${dt(du.prochain_dhis2) === "—" ? T("non programmée (jeton ou périodicité manquants)") : dt(du.prochain_dhis2)}<br><b>${T("Dernier passage")}</b> : ${dc ? `${dt(dc.debut)} (${esc(dc.lanceur || "")}) · ${T("nouveau")} : ${dc.nouveau ? T("oui") : T("non")} · ${T("analyse")} ${okb((dc.analyse || {}).ok)} · ${T("publication")} ${okb((dc.publication || {}).ok)}${(dc.erreurs || []).length ? `<br><span style="color:var(--critical)">${dc.erreurs.map(esc).join("<br>")}</span>` : ""}` : T("aucun passage encore effectué")} · ${T("dernière publication automatique")} ${dt(a.derniere_publication)}</div>
+      </div>
+      <p class="muted small" style="margin-top:6px">${lanceur.installe ? `✔ ${T("Lanceur système installé : l'automatisation tourne même quand cette interface est fermée (toutes les 30 min, dès que l'ordinateur est allumé).")}` : `${T("Cette interface lance l'automatisation tant qu'elle est ouverte. Pour qu'elle tourne aussi interface fermée, double-cliquez une fois sur 06_AUTOMATISATION_MAC.command (lanceur système macOS).")}`} ${T("Journal")} : <code>${esc(a.journal || "outputs/automatisation.log")}</code></p>`;
+    box.innerHTML = `<form id="au-form" class="cpt-form">
+        <label class="field" style="grid-column:1/-1"><input name="actif" type="checkbox" ${c.actif !== false ? "checked" : ""}> <b>${T("Automatisation active")}</b></label>
+        <label class="field">${T("Site de l'INSP (nouveaux SitRep)")}<select name="sitrep_periodicite_heures">${[[0, "désactivé"], [1, "toutes les heures"], [3, "toutes les 3 heures"], [6, "toutes les 6 heures"], [12, "toutes les 12 heures"], [24, "une fois par jour"]].map(([v, l]) => `<option value="${v}" ${Number(sc.actif === false ? 0 : sc.periodicite_heures) === v ? "selected" : ""}>${T(l)}</option>`).join("")}</select></label>
+        <label class="field">${T("SitRep manquants téléchargés par passage")}<input name="sitrep_max_fichiers" type="number" min="1" max="50" value="${esc(String(sc.max_fichiers || 3))}"></label>
+        <label class="field"><input name="dhis2_actif" type="checkbox" ${(c.dhis2 || {}).actif !== false ? "checked" : ""}> ${T("Synchroniser DHIS2 (périodicité réglée dans le panneau ci-dessous)")}</label>
+        <label class="field"><input name="analyse_automatique" type="checkbox" ${c.analyse_automatique !== false ? "checked" : ""}> ${T("Relancer l'analyse complète dès qu'un fichier nouveau arrive")}</label>
+        <label class="field" style="grid-column:1/-1"><input name="publication_automatique" type="checkbox" ${c.publication_automatique !== false ? "checked" : ""}> ${T("Publier en ligne automatiquement après chaque analyse réussie (sans intervention)")}</label>
+        <div style="grid-column:1/-1" class="flex"><button class="btn primary" type="submit">${T("Enregistrer")}</button><button class="btn" type="button" data-au="sitrep" data-job-btn ${a.local ? "" : "disabled"}>${T("Vérifier le site de l'INSP maintenant")}</button><button class="btn" type="button" data-au="tout" data-job-btn ${a.local ? "" : "disabled"}>${T("Tout vérifier maintenant (INSP + DHIS2)")}</button><button class="btn" type="button" data-au="analyse" data-job-btn ${a.local ? "" : "disabled"}>${T("Analyser et publier maintenant")}</button></div>
+      </form>${etat}${a.local ? "" : `<p class="muted small">${T("Réglage et lancement possibles seulement sur l'ordinateur de l'outil.")}</p>`}`;
+    $("#au-form").addEventListener("submit", async e => {
+      e.preventDefault(); const f = e.target, per = Number(f.sitrep_periodicite_heures.value);
+      const body = { actif: f.actif.checked, sitrep_actif: per > 0, sitrep_periodicite_heures: per > 0 ? per : (sc.periodicite_heures || 6), sitrep_max_fichiers: f.sitrep_max_fichiers.value, dhis2_actif: f.dhis2_actif.checked, analyse_automatique: f.analyse_automatique.checked, publication_automatique: f.publication_automatique.checked };
+      const j = await post("/api/automatisation", body).catch(() => ({})); if (!j.ok) { alert(j.error || T("Enregistrement impossible")); return; }
+      loadAuto();
+    });
+    box.querySelectorAll("[data-au]").forEach(b => b.addEventListener("click", async () => {
+      const j = await post("/api/automatisation/cycle", { quoi: b.dataset.au }).catch(() => ({}));
+      if (!j.ok) { alert(j.error || T("Action impossible")); return; }
+      suivre(s2 => { loadAuto(); fin(s2); });
+    }));
+  }
   function uploadWire() {
     if (!SERVED || !can("analyste")) return;
-    drawUp(); loadInfo(); if (can("admin")) loadSynchro();
+    drawUp(); loadInfo(); if (can("admin")) { loadAuto(); loadSynchro(); }
     const dz = $("#up-drop"), inp = $("#up-input");
     inp.addEventListener("change", () => { deposer([...inp.files]); inp.value = ""; });
     ["dragenter", "dragover"].forEach(ev => dz.addEventListener(ev, e => { e.preventDefault(); dz.classList.add("over"); }));

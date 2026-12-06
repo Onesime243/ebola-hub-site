@@ -171,6 +171,24 @@
   function kpi(label, value, note, o = {}) {
     return `<div class="kpi ${o.cls || ""} ${o.go ? "clickable" : ""}" ${o.go ? `data-go="${o.go}"` : ""}><div class="label">${o.color ? `<i class="dot" style="background:${col(o.color)}"></i>` : ""}${T(label)}</div><div class="value">${value}</div>${note ? `<div class="note">${note}</div>` : ""}${o.meter !== undefined && o.meter !== null ? `<div class="meter"><i style="width:${Math.max(0, Math.min(100, o.meter))}%;background:${col(o.meterColor || "--brand-2")}"></i></div>` : ""}</div>`;
   }
+  /* bloc de progression (taux global) : grand pourcentage, barre dégradée avec repère de la cible, encadré d'état (ok / warn / ko) */
+  function progression(label, pct, o = {}) {
+    const v = pct === null || pct === undefined || !isFinite(pct) ? null : Math.max(0, Math.min(100, pct));
+    const etat = v === null || o.cible === undefined ? "" : v >= o.cible ? "ok" : (o.seuil !== undefined && v < o.seuil) ? "ko" : "warn";
+    const ICO = { ok: '<circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/>', ko: '<path d="M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/>', warn: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', nd: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>' };
+    const enc = o.encadre || (etat === "ok" ? [T("Cible atteinte"), `${T("Au niveau ou au-dessus de la cible de")} ${nf(o.cible)} %`] : etat === "ko" ? [T("Nettement sous la cible"), `${T("Cible")} : ${nf(o.cible)} % · ${T("à renforcer en priorité")}`] : etat ? [T("Sous la cible"), `${T("Cible")} : ${nf(o.cible)} %`] : [T("Non disponible"), T("Aucune donnée pour ce taux à cette date")]);
+    return `<section class="progression ${etat}"><div class="prog-chiffre"><span class="prog-label">${T(label)}</span><b>${v === null ? "—" : pc(v, o.dec === undefined ? 0 : o.dec)}</b>${o.sous ? `<span class="prog-sous">${o.sous}</span>` : ""}</div>
+      <div>${o.titre ? `<div class="prog-titre">${o.titre}</div>` : ""}<div class="prog-barre"><i style="width:${v === null ? 0 : v}%"></i>${o.cible !== undefined ? `<span class="cible" style="left:${o.cible}%" title="${T("Cible")} ${nf(o.cible)} %"></span>` : ""}</div>${o.texte ? `<p>${o.texte}</p>` : ""}</div>
+      <div class="prog-encadre ${etat}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[etat || "nd"]}</svg><div><b>${enc[0]}</b><span>${enc[1]}</span></div></div></section>`;
+  }
+  /* menu déroulant « Télécharger le rapport » : une entrée par fichier avec sa vignette de format (PDF, DOCX, XLSX, PPTX) ;
+     items : { href, nom (download), fmt, titre, sous, blank (nouvel onglet), go (page de l'outil) } */
+  function menuRapport(items, libelle = "Télécharger le rapport", o = {}) {
+    const it = (items || []).filter(Boolean);
+    if (!it.length) return "";
+    return `<details class="menu-rapport ${o.cls || ""}"><summary class="btn ${o.btn === undefined ? "primary" : o.btn}">⤓ ${T(libelle)} <span class="chevron"></span></summary><div class="menu-rapport-liste">${it.map(x =>
+      `<a href="${x.href}" ${x.go ? `data-go="${x.go}"` : x.blank ? 'target="_blank" rel="noopener"' : `download="${esc(x.nom || "")}"`}><span class="fmt ${x.fmt}">${x.fmt.toUpperCase()}</span><div><b>${x.titre}</b>${x.sous ? `<small>${x.sous}</small>` : ""}</div></a>`).join("")}</div></details>`;
+  }
   const badge = (text, cls = "", dot) => `<span class="badge ${cls}">${dot ? `<i style="background:${col(dot)}"></i>` : ""}${esc(T(text))}</span>`;
   const statusBadge = s => badge(s, "", stColor(s));
   function stackbar(counts, total) {
@@ -235,13 +253,12 @@
     </div>` : "";
     const sitTiles = fromPdf ? `
     <div class="sitrep-head"><span class="sitrep-badge">SitRep N° ${esc(String(s.numero || "—"))}</span> ${T("Chiffres officiels nationaux, rapport du")} <b>${dfmt(s.date_sitrep)}</b>${s.date_publication ? `, ${T("publié le")} ${dfmt(s.date_publication)}` : ""} · <span class="muted">${esc(s.source_pdf)}</span>${(s.avertissements || []).length ? ` · <b style="color:${col("--critical")}">⚠ ${esc(s.avertissements.join(" ; "))}</b>` : ""}</div>
-    <div class="grid g6">
+    <div class="grid g5">
       ${kpi("Cumul des cas", nf(k.confirmes), `${T("Cas confirmés")}${plus(s.nouveaux_cas_24h)}`, { color: "--st-conf" })}
       ${kpi("Cumul des décès confirmés", nf(k.deces_confirmes), `${T("Décès")}${plus(s.deces_24h)}`, { color: "--critical" })}
       ${kpi("Létalité", pc(k.letalite_pct), T("Décès confirmés / cas confirmés"), { color: "--ink-2" })}
       ${kpi("Patients en isolement / CTE", k.isolement === null || k.isolement === undefined ? "N/C" : nf(k.isolement), T("Fin de journée, toutes provinces"), { color: "--s1" })}
       ${kpi("Cumul des guéris", k.gueris === null ? "N/C" : nf(k.gueris), T("Sorties guéries cumulées"), { color: "--good" })}
-      ${kpi("Taux de suivi des contacts", pc(k.suivi_contacts_pct), s.contacts_a_suivre ? `${nf(s.contacts_vus)} / ${nf(s.contacts_a_suivre)} ${T("vus (du jour) · cible 95 %")}` : T("Du jour · cible 95 %"), { color: "--st-v24", cls: k.suivi_contacts_pct < 95 ? "alert" : "good", meter: k.suivi_contacts_pct, meterColor: k.suivi_contacts_pct < 95 ? "--critical" : "--good" })}
     </div>` : `
     <div class="grid g4">
       ${kpi("Cas confirmés", nf(k.confirmes), srcNote, { color: "--st-conf", cls: stale })}
@@ -249,9 +266,15 @@
       ${kpi("Guéris", k.gueris === null ? "N/C" : nf(k.gueris), srcNote, { color: "--good", cls: stale })}
       ${kpi("Létalité", pc(k.letalite_pct), stale ? srcNote : T("Décès / confirmés"), { color: "--ink-2", cls: stale })}
     </div>`;
-    return `${sourceLine()}${prov ? provTiles : sitTiles}
-    ${prov ? `<div class="grid g3">
-      ${kpi("Taux de suivi des contacts", pc(ft ? ft.taux_vus_pct : null), ft ? `${nf(ft.contacts_vus)} / ${nf(ft.contacts_a_suivre)} ${T("vus")} · ${dshort(ft.date)} · ${T("cible 95 %")}` : T("Du jour · cible 95 %"), { color: "--st-v24", cls: ft && ft.taux_vus_pct < 95 ? "alert" : "good", meter: ft ? ft.taux_vus_pct : null, meterColor: ft && ft.taux_vus_pct < 95 ? "--critical" : "--good" })}
+    /* bloc de progression du taux de suivi des contacts (SitRep au national, Linelist pour une province ou une période) */
+    const tsv = prov ? (ft ? ft.taux_vus_pct : null) : fromPdf ? k.suivi_contacts_pct : r.pct_contacts_vus_24h;
+    const tsCible = prov || fromPdf ? 95 : 80;
+    const tsSous = prov ? (ft ? `${nf(ft.contacts_vus)} / ${nf(ft.contacts_a_suivre)} ${T("vus")} · ${dshort(ft.date)}` : "") : fromPdf ? (s.contacts_a_suivre ? `${nf(s.contacts_vus)} / ${nf(s.contacts_a_suivre)} ${T("vus (du jour)")}` : T("Du jour · SitRep")) : `${nf(r.contacts_vus_24h)} / ${nf(r.contacts_actifs)} · ${dshort(r.date_reference_suivi)}`;
+    const progSuivi = progression("Taux de suivi des contacts", tsv, { cible: tsCible, seuil: tsCible - 15, dec: 1, sous: tsSous,
+      titre: prov ? `${T("Province")} : ${esc(prov.province)} · ${T("contacts vus / contacts à suivre")}` : T(fromPdf ? "Contacts vus / contacts à suivre, chiffres officiels du SitRep" : "Contacts vus ≤ 24 h / contacts en suivi actif (Linelist)"),
+      texte: `${T("Cible")} : ${nf(tsCible)} %` });
+    return `${sourceLine()}${prov ? provTiles : sitTiles}${progSuivi}
+    ${prov ? `<div class="grid g2">
       ${kpi("Nouveaux cas connus comme contacts", pc(r.pct_nouveaux_cas_connus_contacts), `${T("National")} · ${T("Confirmés 14 j déjà listés comme contacts")}`, { cls: r.pct_nouveaux_cas_connus_contacts < 50 ? "alert" : "good", meter: r.pct_nouveaux_cas_connus_contacts, meterColor: r.pct_nouveaux_cas_connus_contacts < 50 ? "--critical" : "--good", go: "chains" })}
       ${kpi("Contacts vus ≤24 h", pc(r.pct_contacts_vus_24h), `${T("National")} · ${nf(r.contacts_vus_24h)} / ${nf(r.contacts_actifs)} · ${dshort(r.date_reference_suivi)}`, { cls: r.pct_contacts_vus_24h < 80 ? "alert" : "good", meter: r.pct_contacts_vus_24h, meterColor: r.pct_contacts_vus_24h < 80 ? "--critical" : "--good" })}
     </div>` : `<div class="grid g5">
@@ -288,17 +311,37 @@
     const rows = (s.provinces || []).map(p => ({ ...p, ...(pil[p.province] || {}) }));
     return panel("SitRep : situation par province", `${T("Tableau 1 et texte des piliers du SitRep N°")} ${esc(String(s.numero || ""))}, ${T("lus automatiquement")}`, table("sr-prov", rows, [
       { k: "province", t: "Province" }, { k: "nouveaux_24h", t: "Nouv. 24 h", num: true }, { k: "cas", t: "Cas cumulés", num: true }, { k: "deces", t: "Décès", num: true },
-      { k: "letalite_pct", t: "Létalité", v: x => pc(x.letalite_pct, 1) }, { k: "zs_actives", t: "ZS actives", v: x => `${nf(x.zs_actives)}/${nf(x.zs_total)}` },
-      { k: "suivi_contacts_pct", t: "Suivi contacts", v: x => x.suivi_contacts_pct === undefined ? "—" : pc(x.suivi_contacts_pct, 1), sortv: x => x.suivi_contacts_pct },
-      { k: "isolement", t: "En isolement", num: true }, { k: "eds_non_realises_24h", t: "EDS non réalisés 24 h", num: true }, { k: "corps_swabes_24h", t: "Corps swabés 24 h", num: true }],
+      { k: "letalite_pct", t: "Létalité", v: x => pc(x.letalite_pct, 1) }, { k: "zs_touchees", t: "ZS touchées", v: x => `${nf(x.zs_touchees)}/${nf(x.zs_total)}${x.zs_actives !== null && x.zs_actives !== undefined ? ` · ${nf(x.zs_actives)} ${T("actives")}` : ""}`, sortv: x => x.zs_touchees },
+      { k: "suivi_contacts_pct", t: "Suivi contacts", v: x => x.suivi_contacts_pct === undefined || x.suivi_contacts_pct === null ? (x.contacts_nd ? "ND" : "—") : `${pc(x.suivi_contacts_pct, 1)} <span class="muted small">(${nf(x.contacts_vus)}/${nf(x.contacts_a_suivre)})</span>`, sortv: x => x.suivi_contacts_pct },
+      { k: "isolement", t: "Patients aux lits", num: true, v: x => x.pec_lits !== undefined ? `${nf(x.pec_lits)}${x.pec_confirmes !== undefined ? ` <span class="muted small">(${nf(x.pec_confirmes)} ${T("conf.")})</span>` : ""}` : nf(x.isolement), sortv: x => x.pec_lits ?? x.isolement },
+      { k: "eds_non_realises_24h", t: "EDS non réalisés 24 h", num: true }, { k: "corps_swabes_24h", t: "Corps swabés 24 h", num: true }],
       { search: false, sort: "cas" }), { csv: "sr-prov" });
+  }
+  /* piliers du SitRep par province (prise en charge, EDS, laboratoire, vaccination), lus dans le texte du SitRep */
+  function sitrepPiliersPanel() {
+    const s = D.sources.sitrep || {}, pil = s.provinces_piliers || [];
+    if (!pil.some(x => x.pec_lits !== undefined || x.eds_realises_24h !== undefined || x.lab_echantillons_24h !== undefined || x.vaccines_cumul !== undefined)) return "";
+    const ordre = Object.fromEntries((s.provinces || []).map((p, i) => [p.province, i]));
+    const rows = pil.slice().sort((a, b) => (ordre[a.province] ?? 99) - (ordre[b.province] ?? 99));
+    const n = (v, suf = "") => v === undefined || v === null ? "—" : nf(v) + suf;
+    const lab = s.lab_24h, dj = [s.nouveaux_cas_24h !== null && s.nouveaux_cas_24h !== undefined ? `${nf(s.nouveaux_cas_24h)} ${T("nouveaux cas")}` : "", s.deces_24h !== null && s.deces_24h !== undefined ? `${nf(s.deces_24h)} ${T("décès")}${s.deces_communautaires_24h !== undefined && s.deces_communautaires_24h !== null ? ` (${nf(s.deces_communautaires_24h)} ${T("communautaires")}, ${nf(s.deces_cte_24h)} ${T("intra-CTE")})` : ""}` : "", lab ? `${nf(lab.echantillons)} ${T("échantillons analysés")}, ${nf(lab.positifs)} ${T("positifs")} (${pc(lab.positivite_pct, 1)})` : "", s.resume ? `${nf(s.resume.zs_touchees)}/${nf(s.resume.zs_total)} ${T("ZS touchées")}${s.resume.aires_touchees ? `, ${nf(s.resume.aires_touchees)} ${T("aires de santé")}` : ""}` : ""].filter(Boolean).join(" · ");
+    return panel("SitRep : piliers par province", `${T("Prise en charge, EDS, laboratoire et vaccination des dernières 24 h, lus dans le texte du SitRep N°")} ${esc(String(s.numero || ""))} ${T("du")} ${dfmt(s.date_sitrep)}${dj ? ` · ${T("situation du jour")} : ${dj}` : ""}`, table("sr-pil", rows, [
+      { k: "province", t: "Province" },
+      { k: "pec_lits", t: "Patients aux lits", v: x => x.pec_lits === undefined ? "—" : `<b>${nf(x.pec_lits)}</b>${x.pec_confirmes !== undefined ? ` <span class="muted small">${nf(x.pec_confirmes)} ${T("conf.")}${x.pec_suspects !== undefined ? ` · ${nf(x.pec_suspects)} ${T("susp.")}` : ""}</span>` : ""}`, sortv: x => x.pec_lits },
+      { k: "pec_occupation_pct", t: "Occupation des lits", v: x => x.pec_occupation_pct === undefined ? "—" : `<b style="color:${col(x.pec_occupation_pct >= 85 ? "--critical" : x.pec_occupation_pct >= 60 ? "--warn" : "--good")}">${pc(x.pec_occupation_pct, 0)}</b>`, sortv: x => x.pec_occupation_pct },
+      { k: "pec_admissions_24h", t: "Admissions 24 h", v: x => n(x.pec_admissions_24h), sortv: x => x.pec_admissions_24h }, { k: "pec_critiques", t: "Cas critiques", v: x => n(x.pec_critiques), sortv: x => x.pec_critiques }, { k: "pec_gueris_cumul", t: "Guéris (cumul)", v: x => n(x.pec_gueris_cumul), sortv: x => x.pec_gueris_cumul },
+      { k: "eds_realises_24h", t: "EDS 24 h", v: x => x.eds_realises_24h === undefined && x.eds_attendus_24h === undefined ? "—" : `${n(x.eds_realises_24h)}${x.eds_attendus_24h !== undefined ? ` / ${nf(x.eds_attendus_24h)} ${T("alertes")}` : ""}${x.eds_non_realises_24h ? ` <b style="color:${col("--critical")}">(${nf(x.eds_non_realises_24h)} ${T("non réalisés")})</b>` : ""}`, sortv: x => x.eds_non_realises_24h },
+      { k: "corps_swabes_24h", t: "Corps swabés", v: x => n(x.corps_swabes_24h), sortv: x => x.corps_swabes_24h },
+      { k: "lab_echantillons_24h", t: "Laboratoire 24 h", v: x => x.lab_echantillons_24h === undefined ? "—" : `${nf(x.lab_echantillons_24h)} ${T("éch.")}${x.lab_positifs_24h !== undefined ? ` · <b>${nf(x.lab_positifs_24h)}</b> ${T("positifs")}` : ""}`, sortv: x => x.lab_echantillons_24h },
+      { k: "vaccines_cumul", t: "Vaccinés (cumul)", v: x => x.vaccines_cumul === undefined ? "—" : `${nf(x.vaccines_cumul)}${x.couverture_vaccinale_pct !== undefined ? ` <span class="muted small">(${pc(x.couverture_vaccinale_pct, 0)})</span>` : ""}`, sortv: x => x.vaccines_cumul }],
+      { search: false, sort: null }), { csv: "sr-pil" });
   }
   function sitrepExtraPanels() {
     const s = D.sources.sitrep || {}, h = s.historique || [], conc = D.sitrep_concordance || [];
-    const hist = h.length >= 2 ? panel("Évolution selon les SitRep déposés", `${h.length} ${T("SitRep lus")} (${dfmt(h[0].date_rapport)} → ${dfmt(h[h.length - 1].date_rapport)})`, `<div class="grid g2"><div id="c-sr-cum"></div><div id="c-sr-suivi"></div></div>`, { png: "evolution_sitrep" })
+    const hist = h.length >= 2 ? panel("Évolution selon les SitRep déposés", `${h.length} ${T("SitRep lus")} (${dfmt(h[0].date_rapport)} → ${dfmt(h[h.length - 1].date_rapport)})`, `<div class="grid g2"><div id="c-sr-cum"></div><div id="c-sr-suivi"></div><div id="c-sr-jour"></div><div id="c-sr-lits"></div></div>`, { png: "evolution_sitrep" })
       : `<div class="notice small">${T("Déposez chaque jour le SitRep PDF (SitRep_MVEBDB_n°_jj_mm_aaaa.pdf) dans data/ : l’outil reconstitue l’évolution des chiffres officiels à partir de tous les SitRep déposés.")}</div>`;
     const big = conc.filter(x => Math.abs(x.ecart_cas) >= 5).length;
-    return `${hist}${conc.length ? panel("Concordance SitRep / Linelist par zone de santé", `${T("Cas et décès cumulés du tableau 2 du SitRep comparés à la Linelist ; écart = SitRep − Linelist")}, ${nf(big)} ${T("zone(s) avec un écart d’au moins 5 cas")}`, table("sr-conc", conc, [
+    return `${sitrepPiliersPanel()}${hist}${conc.length ? panel("Concordance SitRep / Linelist par zone de santé", `${T("Cas et décès cumulés du tableau 2 du SitRep comparés à la Linelist ; écart = SitRep − Linelist")}, ${nf(big)} ${T("zone(s) avec un écart d’au moins 5 cas")}`, table("sr-conc", conc, [
       { k: "province", t: "Province" }, { k: "zone_sante", t: "Zone de santé" }, { k: "cas_sitrep", t: "Cas SitRep", num: true }, { k: "cas_linelist", t: "Cas Linelist", num: true },
       { k: "ecart_cas", t: "Écart", num: true, v: x => `<b style="color:${Math.abs(x.ecart_cas) >= 5 ? col("--critical") : "inherit"}">${x.ecart_cas > 0 ? "+" : ""}${nf(x.ecart_cas)}</b>`, sortv: x => Math.abs(x.ecart_cas) },
       { k: "deces_sitrep", t: "Décès SitRep", num: true }, { k: "deces_linelist", t: "Décès Linelist", num: true }, { k: "nouveaux_24h", t: "Nouv. 24 h", num: true }],
@@ -307,9 +350,11 @@
   function sitrepCharts() {
     const h = (D.sources.sitrep || {}).historique || [];
     if (h.length < 2 || !$("#c-sr-cum")) return;
-    const rows = h.map(x => ({ date: x.date_rapport, cas: x.confirmes, deces: x.deces, gueris: x.gueris, suivi: x.suivi_contacts_pct, iso: x.isolement }));
+    const rows = h.map(x => ({ date: x.date_rapport, cas: x.confirmes, deces: x.deces, gueris: x.gueris, suivi: x.suivi_contacts_pct, iso: x.isolement, nouv: x.nouveaux_cas_24h, lits: x.lits, ech: x.lab_echantillons_24h, pos: x.lab_positifs_24h }));
     Ch.xy($("#c-sr-cum"), { data: rows, x: "date", xLabel: (v, r, tip) => tip ? dfmt(v) : dshort(v), height: 230, title: T("Cumuls officiels"), series: [{ key: "cas", label: T("Cumul des cas"), color: "--s2", type: "line" }, { key: "deces", label: T("Cumul des décès confirmés"), color: "--critical", type: "line" }, { key: "gueris", label: T("Cumul des guéris"), color: "--good", type: "line" }] });
     Ch.xy($("#c-sr-suivi"), { data: rows, x: "date", xLabel: (v, r, tip) => tip ? dfmt(v) : dshort(v), height: 230, yFmt: v => nf(v, 0) + " %", series: [{ key: "suivi", label: T("Taux de suivi des contacts"), color: "--st-v24", type: "line" }], hlines: [{ y: 95, color: "--good", legend: T("cible 95 %") }] });
+    if ($("#c-sr-jour") && rows.some(r => r.nouv !== null && r.nouv !== undefined)) Ch.xy($("#c-sr-jour"), { data: rows, x: "date", xLabel: (v, r, tip) => tip ? dfmt(v) : dshort(v), height: 230, title: T("Situation du jour selon les SitRep"), series: [{ key: "nouv", label: T("Nouveaux cas confirmés (24 h)"), color: "--s2", type: "bar" }, { key: "pos", label: T("Échantillons positifs (24 h)"), color: "--critical", type: "line" }] });
+    if ($("#c-sr-lits") && rows.some(r => r.lits)) Ch.xy($("#c-sr-lits"), { data: rows, x: "date", xLabel: (v, r, tip) => tip ? dfmt(v) : dshort(v), height: 230, title: T("Patients aux lits et en isolement"), series: [{ key: "lits", label: T("Patients aux lits (somme des provinces)"), color: "--s7", type: "line" }, { key: "iso", label: T("Patients en isolement/CTE (page 1)"), color: "--s1", type: "line" }] });
   }
   function overviewCharts() {
     sitrepCharts();
@@ -3533,9 +3578,8 @@
     const set = PER ? (MAPSET || D.cartes || null) : (D.cartes || null);
     const L = D.livrables || {}, lb = L.base || "../reports/";
     const dl = (L.rapport || L.presentation || L.synthese) ? panel("Rapport national, présentation et synthèse par zone", PER && !isPublic ? `${T("Produits automatiquement pour la période du")} ${dfmt(PER.debut)} ${T("au")} ${dfmt(PER.fin)} ${T("à partir des données arrêtées à cette date")}` : T("Produits automatiquement à chaque exécution, à partir des dernières données chargées"), `<div class="flex" style="gap:10px;flex-wrap:wrap">
-      ${L.rapport ? `<a class="btn primary" href="${lb}${encodeURIComponent(L.rapport)}${VQ()}" download="${esc(L.rapport)}">⤓ ${T("Rapport épidémiologique national (PDF)")}</a>` : ""}
-      ${L.presentation ? `<a class="btn" href="${lb}${encodeURIComponent(L.presentation)}${VQ()}" download="${esc(L.presentation)}">⤓ ${T("Présentation de la riposte (PowerPoint)")}</a>` : ""}
-      ${L.synthese ? `<a class="btn" href="${lb}${encodeURIComponent(L.synthese)}${VQ()}" download="${esc(L.synthese)}">⤓ ${T("Synthèse par zone de santé (Excel)")}</a>` : ""}</div>
+      ${menuRapport([[L.rapport, "pdf", "Rapport épidémiologique national", "PDF"], [L.presentation, "pptx", "Présentation de la riposte", "PowerPoint"], [L.synthese, "xlsx", "Synthèse par zone de santé", "Excel"]]
+        .map(([f, fmt, t, sous]) => f ? { href: `${lb}${encodeURIComponent(f)}${VQ()}`, nom: f, fmt, titre: T(t), sous: T(sous) } : null), "Télécharger le rapport", { cls: "gauche" })}</div>
       <p class="small muted" style="margin-top:8px">${T("Question opérationnelle de la présentation")} : ${esc(T(L.question || ""))}</p>`) : "";
     const intro = dl + `<div class="notice">${T("Cartes thématiques prêtes pour les rapports et présentations : titre, cadre, flèche du nord, échelle en km, légende avec bornes et effectifs par classe, limites de province, source, projection (Mercator, WGS 84) et date ; chacune est accompagnée d’un commentaire (méthode, résultats, limites) à reprendre dans le rapport.")} ${T("Fichiers PNG haute définition (A4 paysage) dans le dossier reports du projet.")}</div>`;
     if (PER && !set && isPublic) return `${intro}<div class="notice">${T("Sur le site public, les cartes sont publiées pour la situation complète : revenez à « Tout » dans la période d’analyse.")}</div>`;
@@ -4933,8 +4977,8 @@
     document.documentElement.lang = lang;
     const tab = TABS.find(t => t.id === S.tab) || { t: S.tab };   // vue sans entrée de menu : ne pas planter
     $("#page-title").textContent = T(tab.t);
-    $("#page-sub").textContent = PER ? `${T("Période du")} ${dfmt(PER.debut)} ${T("au")} ${dfmt(PER.fin)} · ${T("données extraites le")} ${dfmt(D.meta.donnees_jusqu_au || D.meta.extraction)}`
-      : `${T("Situation au")} ${dfmt(D.meta.cutoff)} · ${T("données extraites le")} ${dfmt(D.meta.extraction)}`;
+    $("#page-sub").innerHTML = PER ? `<span class="puce-date">${T("Période du")} ${dfmt(PER.debut)} ${T("au")} ${dfmt(PER.fin)}</span><span>${T("données extraites le")} ${dfmt(D.meta.donnees_jusqu_au || D.meta.extraction)}</span>`
+      : `<span class="puce-date">${T("Situation au")} ${dfmt(D.meta.cutoff)}</span><span>${T("données extraites le")} ${dfmt(D.meta.extraction)}</span>`;
     buildNav();
     { const pb = $("#periodbar"); if (pb) pb.style.display = ((S.tab === "ops" && !PER) || ["comptes", "publication"].includes(S.tab)) ? "none" : ""; }   // le menu Opérations a son propre filtre de dates (instantané)
     Ch.clearRegistry(); Ch.hideTip();
@@ -5080,8 +5124,8 @@
   function pbLivrables() {
     const L = D.livrables || {}, lb = L.base || "../reports/periodes/";
     if (!(L.rapport || L.presentation || L.synthese)) return "";
-    const a = (f, t) => f ? `<a class="btn sm ${t === "Présentation (PowerPoint)" ? "primary" : ""}" href="${lb}${encodeURIComponent(f)}${VQ()}" download="${esc(f)}">⤓ ${T(t)}</a>` : "";
-    return `<div class="flex" style="gap:6px;flex-wrap:wrap;margin-top:6px"><span class="small"><b>${T("Livrables de la période")} :</b></span>${a(L.presentation, "Présentation (PowerPoint)")}${a(L.rapport, "Rapport (PDF)")}${a(L.synthese, "Synthèse par zone (Excel)")}</div>`;
+    const a = (f, fmt, t, sous) => f ? { href: `${lb}${encodeURIComponent(f)}${VQ()}`, nom: f, fmt, titre: T(t), sous: T(sous) } : null;
+    return `<div class="flex" style="gap:6px;flex-wrap:wrap;margin-top:6px"><span class="small"><b>${T("Livrables de la période")} :</b></span>${menuRapport([a(L.presentation, "pptx", "Présentation", "PowerPoint, chiffres de la période"), a(L.rapport, "pdf", "Rapport", "PDF"), a(L.synthese, "xlsx", "Synthèse par zone", "Excel")], "Télécharger", { btn: "sm", cls: "gauche" })}</div>`;
   }
   function gotoPeriod(d0, d1) {
     const base = location.pathname + (d0 ? `?p=${d0}_${d1}` : "") + location.hash;
@@ -5146,5 +5190,7 @@
 
   if (isPublic || !TABS.some(t => t.id === "upload")) $("#up-btn")?.remove(); else $("#up-btn")?.addEventListener("click", () => go("upload"));
   O.userChip();
+  /* menus « Télécharger le rapport » : fermeture au clic en dehors ou sur une entrée */
+  document.addEventListener("click", e => { document.querySelectorAll("details.menu-rapport[open]").forEach(d => { if (!d.contains(e.target) || e.target.closest("a")) d.removeAttribute("open"); }); });
   fillProv(); translateStatic(); readHash(); periodBar(); render();
 })();
