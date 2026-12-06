@@ -4,7 +4,7 @@
  "nom": "Province : Ituri",
  "court": "Ituri",
  "date": "2026-12-05",
- "genere_le": "2026-12-06 07:47",
+ "genere_le": "2026-12-06 11:28",
  "pptx": "Presentation_Reunion_Ituri_20261205.pptx",
  "diapositives": 39,
  "slides": [
@@ -230,7 +230,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 985 alertes"
+   "titre": "Sources des alertes du jour, 993 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
