@@ -3,9 +3,9 @@
  "niveau": "province",
  "nom": "Province : Ituri",
  "court": "Ituri",
- "date": "2026-12-05",
- "genere_le": "2026-12-07 07:47",
- "pptx": "Presentation_Reunion_Ituri_20261205.pptx",
+ "date": "2026-12-06",
+ "genere_le": "2026-12-07 14:36",
+ "pptx": "Presentation_Reunion_Ituri_20261206.pptx",
  "diapositives": 39,
  "slides": [
   {
@@ -34,8 +34,8 @@
     "02c_tendances_FATAKI",
     "02c_tendances_TCHOMIA",
     "02c_tendances_KILO",
-    "02c_tendances_DAMAS",
     "02c_tendances_LOLWA",
+    "02c_tendances_DAMAS",
     "02c_tendances_RIMBA",
     "02c_tendances_ARU",
     "02c_tendances_DRODRO",
@@ -64,7 +64,7 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
@@ -84,13 +84,13 @@
     "13_contacts_suivre_vus",
     "14_tableau_contacts"
    ],
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   }
  ],
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 5 décembre 2026, Province : Ituri"
+   "titre": "Situation de la MVE au 6 décembre 2026, Province : Ituri"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -160,13 +160,13 @@
    "fichier": "02c_tendances_KILO.png",
    "titre": "Tendances, ZS Kilo"
   },
-  "02c_tendances_DAMAS": {
-   "fichier": "02c_tendances_DAMAS.png",
-   "titre": "Tendances, ZS Damas"
-  },
   "02c_tendances_LOLWA": {
    "fichier": "02c_tendances_LOLWA.png",
    "titre": "Tendances, ZS Lolwa"
+  },
+  "02c_tendances_DAMAS": {
+   "fichier": "02c_tendances_DAMAS.png",
+   "titre": "Tendances, ZS Damas"
   },
   "02c_tendances_RIMBA": {
    "fichier": "02c_tendances_RIMBA.png",
@@ -214,11 +214,11 @@
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 5 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 6 décembre 2026"
   },
   "04_cas_du_jour": {
    "fichier": "04_cas_du_jour.png",
-   "titre": "Répartition des 30 nouveaux cas par zone de santé"
+   "titre": "Répartition des 33 nouveaux cas par zone de santé"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -226,11 +226,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 5 décembre 2026"
+   "titre": "Situation des alertes au 6 décembre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 1 084 alertes"
+   "titre": "Sources des alertes du jour, 684 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
