@@ -4,7 +4,7 @@
  "nom": "Province : Nord Kivu",
  "court": "Nord Kivu",
  "date": "2026-12-05",
- "genere_le": "2026-12-06 22:16",
+ "genere_le": "2026-12-07 07:47",
  "pptx": "Presentation_Reunion_Nord_Kivu_20261205.pptx",
  "diapositives": 28,
  "slides": [
@@ -26,8 +26,8 @@
     "02c_tendances_MUSIENENE",
     "02c_tendances_MUTWANGA",
     "02c_tendances_MABALAKO",
-    "02c_tendances_VUHOVI",
     "02c_tendances_KALUNGUTA",
+    "02c_tendances_VUHOVI",
     "02c_tendances_LUBERO",
     "02c_tendances_KYONDO",
     "02c_tendances_MASEREKA",
@@ -117,13 +117,13 @@
    "fichier": "02c_tendances_MABALAKO.png",
    "titre": "Tendances, ZS Mabalako"
   },
-  "02c_tendances_VUHOVI": {
-   "fichier": "02c_tendances_VUHOVI.png",
-   "titre": "Tendances, ZS Vuhovi"
-  },
   "02c_tendances_KALUNGUTA": {
    "fichier": "02c_tendances_KALUNGUTA.png",
    "titre": "Tendances, ZS Kalunguta"
+  },
+  "02c_tendances_VUHOVI": {
+   "fichier": "02c_tendances_VUHOVI.png",
+   "titre": "Tendances, ZS Vuhovi"
   },
   "02c_tendances_LUBERO": {
    "fichier": "02c_tendances_LUBERO.png",
@@ -175,7 +175,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 742 alertes"
+   "titre": "Sources des alertes du jour, 746 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",

@@ -4,7 +4,7 @@
  "nom": "Province : Ituri",
  "court": "Ituri",
  "date": "2026-12-05",
- "genere_le": "2026-12-06 22:15",
+ "genere_le": "2026-12-07 07:47",
  "pptx": "Presentation_Reunion_Ituri_20261205.pptx",
  "diapositives": 39,
  "slides": [
@@ -34,8 +34,8 @@
     "02c_tendances_FATAKI",
     "02c_tendances_TCHOMIA",
     "02c_tendances_KILO",
-    "02c_tendances_LOLWA",
     "02c_tendances_DAMAS",
+    "02c_tendances_LOLWA",
     "02c_tendances_RIMBA",
     "02c_tendances_ARU",
     "02c_tendances_DRODRO",
@@ -160,13 +160,13 @@
    "fichier": "02c_tendances_KILO.png",
    "titre": "Tendances, ZS Kilo"
   },
-  "02c_tendances_LOLWA": {
-   "fichier": "02c_tendances_LOLWA.png",
-   "titre": "Tendances, ZS Lolwa"
-  },
   "02c_tendances_DAMAS": {
    "fichier": "02c_tendances_DAMAS.png",
    "titre": "Tendances, ZS Damas"
+  },
+  "02c_tendances_LOLWA": {
+   "fichier": "02c_tendances_LOLWA.png",
+   "titre": "Tendances, ZS Lolwa"
   },
   "02c_tendances_RIMBA": {
    "fichier": "02c_tendances_RIMBA.png",
@@ -230,7 +230,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 1 061 alertes"
+   "titre": "Sources des alertes du jour, 1 084 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
