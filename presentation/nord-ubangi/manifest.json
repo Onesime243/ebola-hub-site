@@ -4,9 +4,9 @@
  "nom": "Province : Nord Ubangi",
  "court": "Nord Ubangi",
  "date": "2026-12-06",
- "genere_le": "2026-12-07 17:37",
+ "genere_le": "2026-12-07 18:27",
  "pptx": "Presentation_Reunion_Nord_Ubangi_20261206.pptx",
- "diapositives": 11,
+ "diapositives": 10,
  "slides": [
   {
    "titre": "Situation cumulée",
@@ -45,14 +45,6 @@
     "08b_alertes_sources_3j",
     "08_alertes_tendance"
    ]
-  },
-  {
-   "titre": "Suivi des contacts",
-   "images": [
-    "10_indicateurs_contacts",
-    "12_contacts_tendance"
-   ],
-   "date": "2026-12-04"
   }
  ],
  "images": {
@@ -103,14 +95,6 @@
   "08_alertes_tendance": {
    "fichier": "08_alertes_tendance.png",
    "titre": "Alertes notifiées par jour (14 jours)"
-  },
-  "10_indicateurs_contacts": {
-   "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts, SitRep n° 204 du 4 décembre 2026"
-  },
-  "12_contacts_tendance": {
-   "fichier": "12_contacts_tendance.png",
-   "titre": "Taux de suivi des contacts (21 derniers jours, base DHIS2 : saisie partielle)"
   }
  }
 }

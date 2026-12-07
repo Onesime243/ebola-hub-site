@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "genere_le": "2026-12-07 17:37",
+ "genere_le": "2026-12-07 18:27",
  "niveaux": [
   {
    "code": "national",
@@ -652,7 +652,7 @@
    "court": "Nord Ubangi",
    "date": "2026-12-06",
    "pptx": "Presentation_Reunion_Nord_Ubangi_20261206.pptx",
-   "diapositives": 11,
+   "diapositives": 10,
    "images": [
     "01_indicateurs_cumul",
     "02_courbe_hebdomadaire",
@@ -665,9 +665,7 @@
     "08_alertes_sources",
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "10_indicateurs_contacts",
-    "12_contacts_tendance"
+    "08_alertes_tendance"
    ],
    "slides": [
     {
@@ -707,14 +705,6 @@
       "08b_alertes_sources_3j",
       "08_alertes_tendance"
      ]
-    },
-    {
-     "titre": "Suivi des contacts",
-     "images": [
-      "10_indicateurs_contacts",
-      "12_contacts_tendance"
-     ],
-     "date": "2026-12-04"
     }
    ]
   },
