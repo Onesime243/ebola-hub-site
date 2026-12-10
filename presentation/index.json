@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "genere_le": "2026-12-10 08:57",
+ "date": "2026-12-10",
+ "genere_le": "2026-12-10 10:26",
  "niveaux": [
   {
    "code": "national",
@@ -794,9 +794,7 @@
     "08_alertes_sources",
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites"
+    "08_alertes_tendance"
    ],
    "slides": [
     {
@@ -833,9 +831,7 @@
       "07b_alertes_comparatif_3j",
       "08_alertes_sources",
       "08b_alertes_sources_3j",
-      "08_alertes_tendance",
-      "09_alertes_unites",
-      "09b_alertes_sources_unites"
+      "08_alertes_tendance"
      ]
     }
    ]
