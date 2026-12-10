@@ -4,7 +4,7 @@
  "nom": "Province : Bas Uele",
  "court": "Bas Uele",
  "date": "2026-12-09",
- "genere_le": "2026-12-10 13:00",
+ "genere_le": "2026-12-10 14:56",
  "pptx": "Presentation_Reunion_Bas_Uele_20261209.pptx",
  "diapositives": 14,
  "slides": [
@@ -103,7 +103,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 38 alertes"
+   "titre": "Sources des alertes du jour, 69 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
