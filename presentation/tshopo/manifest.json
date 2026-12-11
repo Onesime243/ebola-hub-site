@@ -3,9 +3,9 @@
  "niveau": "province",
  "nom": "Province : Tshopo",
  "court": "Tshopo",
- "date": "2026-12-10",
- "genere_le": "2026-12-11 18:44",
- "pptx": "Presentation_Reunion_Tshopo_20261210.pptx",
+ "date": "2026-12-11",
+ "genere_le": "2026-12-11 23:45",
+ "pptx": "Presentation_Reunion_Tshopo_20261211.pptx",
  "diapositives": 18,
  "slides": [
   {
@@ -42,7 +42,7 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
@@ -62,13 +62,13 @@
     "13_contacts_suivre_vus",
     "14_tableau_contacts"
    ],
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   }
  ],
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 10 décembre 2026, Province : Tshopo"
+   "titre": "Situation de la MVE au 11 décembre 2026, Province : Tshopo"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -108,7 +108,7 @@
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 10 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 11 décembre 2026"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -116,11 +116,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 10 décembre 2026"
+   "titre": "Situation des alertes au 11 décembre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 131 alertes"
+   "titre": "Sources des alertes du jour, 51 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
