@@ -4,7 +4,7 @@
  "nom": "Province : Sud Ubangi",
  "court": "Sud Ubangi",
  "date": "2026-12-10",
- "genere_le": "2026-12-11 15:07",
+ "genere_le": "2026-12-11 18:44",
  "pptx": "Presentation_Reunion_Sud_Ubangi_20261210.pptx",
  "diapositives": 9,
  "slides": [
@@ -36,13 +36,15 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-12-07",
+   "date": "2026-12-10",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
     "08_alertes_sources",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance"
+    "08_alertes_tendance",
+    "09_alertes_unites",
+    "09b_alertes_sources_unites"
    ]
   }
  ],
@@ -73,11 +75,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 7 décembre 2026"
+   "titre": "Situation des alertes au 10 décembre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 15 alertes"
+   "titre": "Sources des alertes du jour, 7 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
@@ -90,6 +92,14 @@
   "08_alertes_tendance": {
    "fichier": "08_alertes_tendance.png",
    "titre": "Alertes notifiées par jour (14 jours)"
+  },
+  "09_alertes_unites": {
+   "fichier": "09_alertes_unites.png",
+   "titre": "Alertes du jour par zone de santé"
+  },
+  "09b_alertes_sources_unites": {
+   "fichier": "09b_alertes_sources_unites.png",
+   "titre": "Sources des alertes du jour par zone de santé"
   }
  }
 }
