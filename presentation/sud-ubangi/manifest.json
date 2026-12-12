@@ -3,9 +3,9 @@
  "niveau": "province",
  "nom": "Province : Sud Ubangi",
  "court": "Sud Ubangi",
- "date": "2026-12-11",
- "genere_le": "2026-12-12 18:49",
- "pptx": "Presentation_Reunion_Sud_Ubangi_20261211.pptx",
+ "date": "2026-12-12",
+ "genere_le": "2026-12-12 22:43",
+ "pptx": "Presentation_Reunion_Sud_Ubangi_20261212.pptx",
  "diapositives": 9,
  "slides": [
   {
@@ -51,7 +51,7 @@
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 11 décembre 2026, Province : Sud Ubangi"
+   "titre": "Situation de la MVE au 12 décembre 2026, Province : Sud Ubangi"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -67,7 +67,7 @@
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 11 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 12 décembre 2026"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
