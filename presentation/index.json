@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "genere_le": "2026-12-12 01:00",
+ "genere_le": "2026-12-12 08:05",
  "niveaux": [
   {
    "code": "national",
@@ -576,8 +576,8 @@
     "02b_tendances",
     "02c_tendances_VIADANA",
     "02c_tendances_GANGA",
-    "02c_tendances_ANGO",
     "02c_tendances_BUTA",
+    "02c_tendances_ANGO",
     "03_indicateurs_jour",
     "05_jours_sans_cas",
     "07_indicateurs_alertes",
@@ -605,8 +605,8 @@
       "02b_tendances",
       "02c_tendances_VIADANA",
       "02c_tendances_GANGA",
-      "02c_tendances_ANGO",
-      "02c_tendances_BUTA"
+      "02c_tendances_BUTA",
+      "02c_tendances_ANGO"
      ]
     },
     {
