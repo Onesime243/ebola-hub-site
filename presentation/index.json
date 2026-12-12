@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "genere_le": "2026-12-12 13:52",
+ "genere_le": "2026-12-12 18:49",
  "niveaux": [
   {
    "code": "national",
@@ -569,7 +569,7 @@
    "court": "Bas Uele",
    "date": "2026-12-11",
    "pptx": "Presentation_Reunion_Bas_Uele_20261211.pptx",
-   "diapositives": 14,
+   "diapositives": 12,
    "images": [
     "01_indicateurs_cumul",
     "02_courbe_hebdomadaire",
@@ -586,10 +586,7 @@
     "08b_alertes_sources_3j",
     "08_alertes_tendance",
     "09_alertes_unites",
-    "09b_alertes_sources_unites",
-    "10_indicateurs_contacts",
-    "12_contacts_tendance",
-    "14_tableau_contacts"
+    "09b_alertes_sources_unites"
    ],
    "slides": [
     {
@@ -633,15 +630,6 @@
       "09_alertes_unites",
       "09b_alertes_sources_unites"
      ]
-    },
-    {
-     "titre": "Suivi des contacts",
-     "images": [
-      "10_indicateurs_contacts",
-      "12_contacts_tendance",
-      "14_tableau_contacts"
-     ],
-     "date": "2026-10-31"
     }
    ]
   },

@@ -4,9 +4,9 @@
  "nom": "Province : Bas Uele",
  "court": "Bas Uele",
  "date": "2026-12-11",
- "genere_le": "2026-12-12 13:52",
+ "genere_le": "2026-12-12 18:49",
  "pptx": "Presentation_Reunion_Bas_Uele_20261211.pptx",
- "diapositives": 14,
+ "diapositives": 12,
  "slides": [
   {
    "titre": "Situation cumulée",
@@ -49,15 +49,6 @@
     "09_alertes_unites",
     "09b_alertes_sources_unites"
    ]
-  },
-  {
-   "titre": "Suivi des contacts",
-   "images": [
-    "10_indicateurs_contacts",
-    "12_contacts_tendance",
-    "14_tableau_contacts"
-   ],
-   "date": "2026-10-31"
   }
  ],
  "images": {
@@ -124,18 +115,6 @@
   "09b_alertes_sources_unites": {
    "fichier": "09b_alertes_sources_unites.png",
    "titre": "Sources des alertes du jour par zone de santé"
-  },
-  "10_indicateurs_contacts": {
-   "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts au 31 octobre 2026"
-  },
-  "12_contacts_tendance": {
-   "fichier": "12_contacts_tendance.png",
-   "titre": "Taux de suivi des contacts (21 derniers jours)"
-  },
-  "14_tableau_contacts": {
-   "fichier": "14_tableau_contacts.png",
-   "titre": "Tableau détaillé du suivi des contacts par zone de santé"
   }
  }
 }

@@ -4,7 +4,7 @@
  "nom": "Province : Ituri",
  "court": "Ituri",
  "date": "2026-12-11",
- "genere_le": "2026-12-12 13:52",
+ "genere_le": "2026-12-12 18:49",
  "pptx": "Presentation_Reunion_Ituri_20261211.pptx",
  "diapositives": 39,
  "slides": [
@@ -218,7 +218,7 @@
   },
   "04_cas_du_jour": {
    "fichier": "04_cas_du_jour.png",
-   "titre": "Répartition des 13 nouveaux cas par zone de santé"
+   "titre": "Répartition des 19 nouveaux cas par zone de santé"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -230,7 +230,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 1 041 alertes"
+   "titre": "Sources des alertes du jour, 1 176 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
