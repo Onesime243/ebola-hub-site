@@ -4,7 +4,7 @@
  "nom": "Province : Nord Ubangi",
  "court": "Nord Ubangi",
  "date": "2026-12-12",
- "genere_le": "2026-12-13 22:11",
+ "genere_le": "2026-12-14 15:59",
  "pptx": "Presentation_Reunion_Nord_Ubangi_20261212.pptx",
  "diapositives": 10,
  "slides": [
@@ -43,9 +43,7 @@
     "07b_alertes_comparatif_3j",
     "08_alertes_sources",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites"
+    "08_alertes_tendance"
    ]
   }
  ],
@@ -97,14 +95,6 @@
   "08_alertes_tendance": {
    "fichier": "08_alertes_tendance.png",
    "titre": "Alertes notifiées par jour (14 jours)"
-  },
-  "09_alertes_unites": {
-   "fichier": "09_alertes_unites.png",
-   "titre": "Alertes du jour par zone de santé"
-  },
-  "09b_alertes_sources_unites": {
-   "fichier": "09b_alertes_sources_unites.png",
-   "titre": "Sources des alertes du jour par zone de santé"
   }
  }
 }
