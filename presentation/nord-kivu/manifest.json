@@ -4,7 +4,7 @@
  "nom": "Province : Nord Kivu",
  "court": "Nord Kivu",
  "date": "2026-12-12",
- "genere_le": "2026-12-14 15:59",
+ "genere_le": "2026-12-14 19:16",
  "pptx": "Presentation_Reunion_Nord_Kivu_20261212.pptx",
  "diapositives": 28,
  "slides": [
@@ -163,7 +163,7 @@
   },
   "04_cas_du_jour": {
    "fichier": "04_cas_du_jour.png",
-   "titre": "Répartition des 17 nouveaux cas par zone de santé"
+   "titre": "Répartition des 18 nouveaux cas par zone de santé"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
