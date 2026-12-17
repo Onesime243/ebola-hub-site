@@ -175,6 +175,7 @@ window.HUB_METHOD = {
   fr: `
 <h3>1. Sources et principe</h3>
 <p>Chaque jour, l’équipe remplace dans <code>data/</code> l’export <b>Linelist</b> et l’export <b>Contact tracing</b> (DHIS2). Le pipeline sélectionne automatiquement les fichiers les plus récents (date dans le nom, sinon date de modification), puis recalcule toutes les analyses. Seuls les quatre chiffres clés (confirmés, décès, guéris, létalité) proviennent du SitRep.</p>
+<p><b>Précédence des sources (17 décembre 2026).</b> Pour tout indicateur présent à la fois dans le SitRep de l’INSP et dans les exports DHIS2 (cumuls de cas et de décès par province et par zone de santé, décès communautaires et intra-CTE des dernières 24 h), le SitRep fait foi : les saisies DHIS2 sont en retard. Les exports DHIS2 ne servent qu’à ce que le SitRep ne donne pas (dynamique, délais, suivi des contacts, cumul des décès selon le lieu depuis le début de l’épidémie). Les tableaux de bord sont recalculés à chaque récupération : site de l’INSP, synchronisation DHIS2 ou dépôt de fichiers.</p>
 <h3>2. Preprocessing</h3>
 <ol>
 <li><b>Lecture robuste</b> : détection automatique de la ligne d’en-tête ; harmonisation des noms de colonnes par un dictionnaire d’alias (tolérant aux variations d’export).</li><li><b>Codes DHIS2</b> : les exports en codes d’options (CC, NC, DCD, V, MVE-001, LPSPBN…) sont convertis en libellés ; codes supplémentaires dans <code>config/codes_dhis2.json</code>.</li>
@@ -337,6 +338,7 @@ les suspects levés reprennent le statut de leur fenêtre de suivi.</p>
   en: `
 <h3>1. Sources and principle</h3>
 <p>Every day the team replaces the <b>line list</b> and <b>contact tracing</b> exports (DHIS2) in <code>data/</code>. The pipeline automatically selects the most recent files (date in the file name, otherwise modification date) and recomputes every analysis. Only the four headline figures (confirmed, deaths, recovered, CFR) come from the SitRep.</p>
+<p><b>Source precedence (17 December 2026).</b> For any indicator present both in the INSP SitRep and in the DHIS2 exports (cumulative cases and deaths by province and health zone, community and in-ETC deaths of the last 24 h), the SitRep prevails: DHIS2 entries lag behind. DHIS2 exports are only used for what the SitRep does not provide (dynamics, delays, contact follow-up, cumulative deaths by place since the start of the outbreak). Dashboards are recomputed after every retrieval: INSP website, DHIS2 synchronisation or file upload.</p>
 <h3>2. Preprocessing</h3>
 <ol>
 <li><b>Robust reading</b>: automatic header-row detection; column names harmonised through an alias dictionary.</li>
