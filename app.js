@@ -89,7 +89,7 @@
     lab: "Tous", labTab: "act", nowH: 30, fLevel: "National", fTerr: "National", pcT: "National", pcZ: "", fTarget: "confirmes", fH: 30, tables: {},
     ovStack: "aucun", netIcons: true, gen: "0", idxPeriod: "0", ssSet: "", ssPlace: "Tous", ssMin: "2", ssCases: true, dynG: "National", growBase: "dds", growWin: "12s", dyStack: "sexe", dyBase: "o", dyDays: "60", rtDays: "120",
     siCmp: false, rlWin: "28j", projH: "30", distK: "dds_notification", recZone: "", recSup: "0.3", recColor: "issue", recX: "onset", recIcons: true, recDoc: false, epiMin: "3", resZone: "", perfG: "National",
-    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", trNiv: "National", trU: "", trF: "12", seU: "National", seH: "120", sgEtat: "tous", tsNiv: "Zone de santé", tsF: "12", tsZone: "", tcNiv: "Zone de santé", tcF: "12", tcZone: ""
+    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", trNiv: "National", trU: "", trF: "12", seU: "National", seH: "120", sgEtat: "tous", tsNiv: "Zone de santé", tsF: "12", tsZone: "", tcNiv: "Zone de santé", tcF: "12", tcZone: "", dcWin: "7"
   };
   const TABS = [
     { id: "briefing", t: "Briefing du jour", g: "Situation", i: "M4 4h16v2H4zm0 5h10v2H4zm0 5h16v2H4zm0 5h10v2H4zm12-5 2 2 4-4-1.4-1.4L18 14.2l-.6-.6z" },
@@ -120,6 +120,7 @@
     { id: "analysepath", t: "Aires de santé prioritaires (PATH)", g: "Risque", i: "M3 4h18v3H3zm0 5h18v2H3zm0 4h18v2H3zm0 4h12v2H3zm14 0h4v2h-4z" },
     { id: "alerts", t: "Surveillance des alertes", g: "Surveillance", i: "M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6V11a6 6 0 0 0-5-5.9V4h-2v1.1A6 6 0 0 0 6 11v5l-2 2v1h16v-1z" },
     { id: "eds", t: "Décès et EDS", g: "Surveillance", i: "M10 2h4v6h6v4h-6v10h-4V12H4V8h6z" },
+    { id: "decescom", t: "Décès communautaires", g: "Surveillance", i: "M12 2 3 7v6c0 5 4 9 9 10 5-1 9-5 9-10V7zm-1 5h2v4h4v2h-4v4h-2v-4H7v-2h4z" },
     { id: "clinic", t: "Symptômes et clinique", g: "Surveillance", i: "M12 21l-1.5-1.3C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.5 11.2z" },
     { id: "labs", t: "Laboratoires", g: "Surveillance", alias: ["lab2"], i: "M9 2h6v2h-1v5l5 9a2 2 0 0 1-2 3H7a2 2 0 0 1-2-3l5-9V4H9z" },
     { id: "ppl", t: "Personnel de santé (PPL)", g: "Surveillance", i: "M10 2h4v4h4v4h-4v4h-4v-4H6V6h4zM4 18h16v3H4z" },
@@ -3382,6 +3383,70 @@
       series: [{ key: "eds", label: T("Équipe d’enterrement (EDS)"), color: "--s1" }, { key: "fam", label: T("Famille / communauté"), color: "--critical" }] });
   }
 
+  /* ---------------- Décès communautaires (SitRep d'abord, Linelist pour le cumul) ---------------- */
+  const DC = () => D.deces_communautaires || null;
+  const dcTerr = key => { const X = DC(); if (!X || !X.territoires) return null; if (X.territoires[key]) return X.territoires[key]; const k = Object.keys(X.territoires).find(n => norm(n) === norm(key)); return k ? X.territoires[k] : null; };
+  const dcWin = (key, w) => { const t = dcTerr(key); return t && t.fenetres ? t.fenetres[w] || null : null; };
+  const dcStatus = p => p === null || p === undefined ? "" : p >= 50 ? "crit" : p >= 30 ? "warn" : "good";
+  const dcPts = v => v === null || v === undefined ? "—" : `<b style="color:${col(v > 0 ? "--critical" : v < 0 ? "--good" : "--muted")}">${v > 0 ? "+" : ""}${nf(v, 1)} pt</b>`;
+  const dcGrow = (v, p) => p ? `<span class="delta ${v > p ? "bad" : v < p ? "good" : "flat"}">${v > p ? "▲" : v < p ? "▼" : "="} ${v - p > 0 ? "+" : ""}${nf(100 * (v - p) / p, 0)} %</span>` : "—";
+  const DC_WIN = [["7", "7 jours"], ["14", "14 jours"], ["21", "21 jours"]];
+  function decesComView() {
+    const X = DC(); if (!X) return `<div class="empty">${T("Décès communautaires indisponibles : relancez l’analyse complète.")}</div>`;
+    const key = S.province === "Toutes" ? "National" : S.province, Tt = dcTerr(key);
+    if (!Tt) return `<div class="empty">${T("Aucun SitRep lu ne détaille cette province.")}</div>`;
+    const F = Tt.fenetres || {}, L = Tt.linelist || {}, sr = X.sitrep || {}, lt = L.tout || {}, fs = F.sitrep || {};
+    const w = S.dcWin, fw = F[w] || {};
+    const kp = (lab, f) => kpi2(lab, pc(f.part, 0), { status: dcStatus(f.part), delta: { v: f.comm, p: f.comm_prec, better: "down" },
+      note: `${nf(f.comm)} ${T("communautaires")} / ${nf(f.total)} ${T("décès confirmés")} · ${T("période précédente")} ${pc(f.part_prec, 0)} (${dcPts(f.var_part_pts)}) · ${nf(f.n_sitrep)} SitRep` });
+    const rows = [
+      { k: "7 jours", src: "SitRep", f: F["7"] }, { k: "14 jours", src: "SitRep", f: F["14"] }, { k: "21 jours", src: "SitRep", f: F["21"] },
+      { k: "Depuis le premier SitRep lu", src: "SitRep", f: fs }, { k: "Depuis le début de l’épidémie", src: "Linelist DHIS2", f: lt }
+    ].filter(r => r.f && (r.f.total || r.f.total === 0)).map(r => ({ ...r, ...r.f, periode: r.f.debut ? `${dshort(r.f.debut)} → ${dshort(r.f.fin)}` : "—" }));
+    const provs = Object.values(X.territoires || {}).filter(t => t.niveau === "Province" && (S.province === "Toutes" || norm(t.nom) === norm(S.province)))
+      .map(t => ({ province: t.nom, ...(t.fenetres?.[w] || {}) })).filter(r => r.total !== undefined);
+    const zones = (X.zones?.[w] || []).filter(z => S.province === "Toutes" || norm(z.province) === norm(S.province));
+    const seg = `<div class="seg" data-seg="dcWin">${DC_WIN.map(([v, t]) => `<button data-v="${v}" class="${S.dcWin === v ? "on" : ""}">${T(t)}</button>`).join("")}</div>`;
+    const llRows = ["7", "14", "21", "tout"].map(k => L[k] ? { k: k === "tout" ? "Depuis le début de l’épidémie" : `${k} jours`, ...L[k] } : null).filter(Boolean);
+    return `
+    <div class="notice"><b>${T("Source")} :</b> ${T("SitRep de l’INSP")} n° ${esc(String(sr.premier_numero ?? "—"))} → ${esc(String(sr.numero ?? "—"))} (${dfmt(sr.premiere_date)} → ${dfmt(sr.date)}, ${nf(sr.n_sitrep)} ${T("SitRep lus sur")} ${nf(sr.jours_couverts)} ${T("jours")}). ${T("Quand un indicateur existe dans le SitRep et dans DHIS2, le SitRep fait foi ; la Linelist DHIS2 ne sert qu’au cumul depuis le début de l’épidémie et à la comparaison.")}${key !== "National" ? ` · ${T("Province")} : ${esc(key)}` : ""}</div>
+    <div class="grid g4">
+      ${kp("Part des décès communautaires (7 j)", F["7"] || {})}
+      ${kp("Part des décès communautaires (14 j)", F["14"] || {})}
+      ${kp("Part des décès communautaires (21 j)", F["21"] || {})}
+      ${kpi2("Part des décès communautaires depuis le début", pc(lt.part, 0), { status: dcStatus(lt.part), note: `${nf(lt.comm)} ${T("hors CTE")} / ${nf(lt.total)} ${T("décès confirmés")} · ${T("Linelist DHIS2, lieu du décès")} · ${T("SitRep depuis le n°")} ${esc(String(sr.premier_numero ?? "—"))} : ${pc(fs.part, 0)}` })}
+    </div>
+    ${panel("Part et croissance des décès communautaires selon la fenêtre", T("Fenêtre terminée à la date du dernier SitRep lu ; période précédente = fenêtre de même longueur juste avant ; croissance = variation du nombre par rapport à la période précédente"),
+      table("dc-win", rows, [{ k: "k", t: "Fenêtre" }, { k: "periode", t: "Période" }, { k: "src", t: "Source" }, { k: "comm", t: "Décès communautaires", num: true }, { k: "cte", t: "Intra-CTE", num: true }, { k: "total", t: "Total décès confirmés", num: true },
+        { k: "part", t: "Part communautaire", v: x => `<b>${pc(x.part, 1)}</b>` }, { k: "part_prec", t: "Part période précédente", v: x => pc(x.part_prec, 1) }, { k: "var_part_pts", t: "Variation (points)", v: x => dcPts(x.var_part_pts) },
+        { k: "var_comm_pct", t: "Croissance des décès communautaires", v: x => x.comm_prec === undefined ? "—" : dcGrow(x.comm, x.comm_prec), csv: x => x.var_comm_pct }, { k: "var_total_pct", t: "Croissance de tous les décès", v: x => x.total_prec === undefined ? "—" : dcGrow(x.total, x.total_prec), csv: x => x.var_total_pct },
+        { k: "n_sitrep", t: "SitRep", num: true }], { search: false, sort: null }), { csv: "dc-win", help: true })}
+    <div class="grid g2">
+      ${panel("Décès confirmés par jour : communautaires et intra-CTE", T("SitRep de l’INSP (tableau 2, dernières 24 h) ; un jour sans barre = SitRep non disponible"), `<div id="c-dc-d"></div>`)}
+      ${panel("Part des décès communautaires (7 jours glissants)", T("Décès communautaires / décès confirmés des 7 derniers jours de SitRep ; repère : 50 %"), `<div id="c-dc-p"></div>`)}
+    </div>
+    <div class="grid g2">
+      ${panel("Par province", `${T("SitRep, fenêtre de")} ${T(DC_WIN.find(x => x[0] === w)[1])} · ${dshort(fw.debut)} → ${dshort(fw.fin)}`, table("dc-prov", provs, [{ k: "province", t: "Province" }, { k: "comm", t: "Communautaires", num: true }, { k: "cte", t: "Intra-CTE", num: true }, { k: "total", t: "Total", num: true }, { k: "part", t: "Part", v: x => pc(x.part, 0) }, { k: "part_prec", t: "Part précédente", v: x => pc(x.part_prec, 0) }, { k: "var_part_pts", t: "Variation", v: x => dcPts(x.var_part_pts) }, { k: "comm_prec", t: "Croissance", v: x => dcGrow(x.comm, x.comm_prec), csv: x => x.var_comm_pct }], { search: false, sort: "comm" }), { csv: "dc-prov", tools: seg })}
+      ${panel("Par zone de santé", `${T("SitRep, fenêtre de")} ${T(DC_WIN.find(x => x[0] === w)[1])} · ${T("zones avec au moins un décès confirmé sur la fenêtre ou la précédente")}`, table("dc-zs", zones, [{ k: "zone_sante", t: "Zone de santé" }, { k: "province", t: "Province" }, { k: "comm", t: "Communautaires", num: true }, { k: "cte", t: "Intra-CTE", num: true }, { k: "total", t: "Total", num: true }, { k: "part", t: "Part", v: x => pc(x.part, 0) }, { k: "comm_prec", t: "Comm. précédente", num: true }, { k: "var_comm", t: "Écart", num: true, v: x => `<b style="color:${col(x.var_comm > 0 ? "--critical" : x.var_comm < 0 ? "--good" : "--muted")}">${x.var_comm > 0 ? "+" : ""}${nf(x.var_comm)}</b>` }], { sort: "comm", maxh: 460 }), { csv: "dc-zs" })}
+    </div>
+    <div class="grid g2">
+      ${panel("Linelist DHIS2 : décès des cas confirmés par semaine selon le lieu", T("Hors CTE (communauté, autre structure, lieu non précisé) et au CTE, depuis le début de l’épidémie ; comparaison, en retard sur le SitRep"), `<div id="c-dc-w"></div>`)}
+      ${panel("Linelist DHIS2 : mêmes fenêtres, pour comparaison", T("Lieu du décès des cas confirmés (lignes d’opérations) ; l’écart avec le SitRep mesure le retard de saisie"), table("dc-ll", llRows, [{ k: "k", t: "Fenêtre" }, { k: "comm", t: "Hors CTE", num: true }, { k: "cte", t: "Au CTE", num: true }, { k: "total", t: "Total", num: true }, { k: "part", t: "Part hors CTE", v: x => pc(x.part, 0) }, { k: "part_prec", t: "Part précédente", v: x => pc(x.part_prec, 0) }], { search: false, sort: null }) + (lt.total ? `<p class="small">${T("Depuis le début, hors CTE")} : ${nf(lt.communaute)} ${T("en communauté")}, ${nf(lt.structure)} ${T("dans une autre structure de santé")}, ${nf(lt.non_precise)} ${T("lieu non précisé")}.</p>` : ""))}
+    </div>
+    ${panel("Méthode", "", `<div class="method"><ul>${Object.values(X.definitions || {}).map(d => `<li>${T(d)}</li>`).join("")}</ul></div>`)}`;
+  }
+  function decesComCharts() {
+    const X = DC(); if (!X) return;
+    const key = S.province === "Toutes" ? "National" : S.province, Tt = dcTerr(key); if (!Tt) return;
+    const sr = (Tt.serie_sitrep || []).map(r => ({ d: r.date, comm: r.comm, cte: r.cte, part7: r.part7, part: r.part }));
+    const dl = (v, r, tip) => tip ? `${dfmt(v)} · SitRep n° ${(Tt.serie_sitrep || []).find(x => x.date === v)?.numero ?? ""}` : dshort(v);
+    Ch.xy($("#c-dc-d"), { data: sr, x: "d", stacked: true, height: 260, xLabel: dl, xTitle: T("Jour"), series: [{ key: "comm", label: T("Décès communautaires"), color: "--critical" }, { key: "cte", label: T("Décès intra-CTE"), color: "--s1" }] });
+    Ch.xy($("#c-dc-p"), { data: sr, x: "d", height: 260, percent: true, xLabel: dl, xTitle: T("Jour"), hlines: [{ y: 50, color: "--ink-2", dash: "5 4" }],
+      series: [{ key: "part7", type: "line", label: T("Part communautaire, 7 jours glissants"), color: "--critical" }, { key: "part", type: "points", label: T("Part du jour"), color: "--s7" }] });
+    const H = (Tt.hebdo_linelist || []).map(x => ({ week: x.semaine, hors: x.hors_cte, cte: x.cte }));
+    Ch.xy($("#c-dc-w"), { data: H, x: "week", stacked: true, height: 260, xLabel: wkLab, xTitle: T("Semaine"), series: [{ key: "hors", label: T("Hors CTE"), color: "--critical" }, { key: "cte", label: T("Au CTE"), color: "--s1" }] });
+  }
+
   /* ---------------- Symptômes et score clinique ---------------- */
   function clinicView() {
     const s = LL().symptomes; if (!s) return noLln();
@@ -4137,7 +4202,8 @@
     <div class="grid g6 brief-kpis">
       ${kpi2("Cas confirmés (7 j)", nf(K.nouveaux_7j?.v), { status: st7, delta: { v: K.nouveaux_7j?.v, p: K.nouveaux_7j?.prec, better: "down" }, spark: tv, note: `${T("8 dernières semaines")} · ${nf(K.cumul_confirmes?.v)} ${T("au total")}`, go: "dynamics" })}
       ${rtRefKpi("rtm")}
-      ${kpi2("Décès confirmés (7 j)", nf(d7.v), { status: dSt, delta: { v: d7.v, p: d7.prec, better: "down" }, spark: td, note: `${nf(d7.hors_cte)} ${T("hors CTE")} (${pc(d7.v ? 100 * d7.hors_cte / d7.v : null, 0)})`, go: "ops" })}
+      ${(() => { const s7 = dcWin(key, "7"); return s7 && s7.total ? kpi2("Décès confirmés (7 j)", nf(s7.total), { status: dSt, delta: { v: s7.total, p: s7.total_prec, better: "down" }, spark: td, note: `${nf(s7.comm)} ${T("communautaires")} (${pc(s7.part, 0)}) · SitRep · ${T("Linelist")} : ${nf(d7.v)}`, go: "decescom" })
+        : kpi2("Décès confirmés (7 j)", nf(d7.v), { status: dSt, delta: { v: d7.v, p: d7.prec, better: "down" }, spark: td, note: `${nf(d7.hors_cte)} ${T("hors CTE")} (${pc(d7.v ? 100 * d7.hors_cte / d7.v : null, 0)})`, go: "ops" }); })()}
       ${kpi2("Cas issus des contacts", pc(cic, 0), { status: cst, note: `${nf(K.cas_issus_contacts?.num)} / ${nf(K.cas_issus_contacts?.den)} · ${T("14 derniers jours")}`, target: { txt: "≥ 80 %", pct: cic }, go: "followup" })}
       ${kpi2("Contacts vus ≤ 24 h", pc(cv, 0), { status: vst, spark: ft, note: `${nf(K.contacts_vus_24h?.num)} / ${nf(K.contacts_vus_24h?.den)} · ${T("8 derniers jours")}`, target: { txt: "≥ 95 %", pct: cv }, go: "followup" })}
       ${kpi2("Délai symptômes → isolement", di === null || di === undefined ? "—" : `${nf(di, 1)} j`, { status: dst, delta: { v: di, p: K.delai_isolement?.prec, better: "down", abs: true, d: 1 }, note: `${T("médiane")} · ${nf(K.delai_isolement?.n)} ${T("cas isolés")}`, target: { txt: "≤ 3 j" }, go: "pilotage" })}
@@ -4168,6 +4234,7 @@
   }
   /* ---- glossaire contextuel (ⓘ sur les panneaux) ---- */
   const GLOSS = {
+    "Part des décès communautaires": { fr: "Décès communautaires (swabs positifs) rapportés aux décès confirmés (communautaires + intra-CTE) du SitRep sur la fenêtre. Une part élevée signifie que beaucoup de malades meurent sans avoir été pris en charge : détection tardive, alertes non remontées, refus de référencement. La croissance compare la fenêtre à la précédente de même longueur. Source : SitRep de l’INSP (tableau 2) ; la Linelist DHIS2 ne sert qu’au cumul depuis le début de l’épidémie.", en: "Community deaths (positive swabs) over confirmed deaths (community + in-ETC) from the SitRep over the window. A high share means many patients die without care: late detection, alerts not reported, referral refusals. Growth compares the window with the previous one of the same length. Source: INSP SitRep (table 2); the DHIS2 Linelist is only used for the cumulative total since the start of the outbreak." },
     "Sources et écarts": { fr: "Les cumuls officiels (cas, décès, guéris) viennent du SitRep du jour ; la dynamique (cas par semaine, Rt, prévisions) et le suivi des contacts viennent de la Linelist et de la base de contact tracing, extraites le jour indiqué. L’écart entre les deux reflète les délais de saisie et les corrections : il est normal s’il reste faible et stable.", en: "Official cumulative figures (cases, deaths, recovered) come from the day’s SitRep; the dynamics (weekly cases, Rt, forecasts) and contact follow-up come from the line list and the contact-tracing database, extracted on the indicated date. The gap between the two reflects data-entry delays and corrections: it is normal as long as it stays small and stable." },
     "Zones de santé par catégorie de risque": { fr: "Grille de la riposte : Rouge = hotspot (hausse > 25 %, décès communautaires, foyers groupés…), Orange = cas dans les 21 derniers jours, Jaune = dernier cas il y a 21 à 42 jours, Verte = plus de 42 jours sans cas. Le score (0–100) hiérarchise les zones à l’intérieur d’une catégorie.", en: "Response grid: Red = hotspot (rise > 25%, community deaths, clustered deaths…), Orange = cases in the last 21 days, Yellow = last case 21–42 days ago, Green = more than 42 days without a case. The score (0–100) ranks zones within a category." },
     "Signaux du jour": { fr: "Alertes produites automatiquement : progression de zones, décès hors CTE, cas sans lien, zones en croissance significative (tendances multi-modèles), zones nouvellement touchées, zones silencieuses. La gravité ordonne la liste ; la décision proposée est indicative et doit être validée en réunion.", en: "Automatically generated alerts: zones progressing, deaths outside ETCs, cases without an epidemiological link, zones in significant growth (multi-model trends), newly affected zones, silent zones. Severity orders the list; the proposed decision is indicative and must be validated in the coordination meeting." },
@@ -4847,7 +4914,7 @@
           <li>${seiL("Le contrôle optimal suppose un effort immédiatement mobilisable : borne supérieure du bénéfice atteignable ; les coûts quadratiques sont des proxys mathématiques, pas des dépenses.", "Optimal control assumes effort can be mobilised immediately: an upper bound of the achievable benefit; quadratic costs are mathematical proxies, not expenditure.")}</li></ul>`, { fold: false })}
     </div>`;
   }
-  const VIEWS = { "sei-metho": [seiMethoView], "sei-param": [seiParamView, seiParamCharts], "sei-proj": [seiProjView, seiProjCharts], "sei-ctrl": [seiCtrlView, seiCtrlCharts], "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
+  const VIEWS = { "sei-metho": [seiMethoView], "sei-param": [seiParamView, seiParamCharts], "sei-proj": [seiProjView, seiProjCharts], "sei-ctrl": [seiCtrlView, seiCtrlCharts], "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], decescom: [decesComView, decesComCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
   /* Menu latéral en blocs dépliables : un bloc par thème, le bloc de la page ouverte est toujours déplié ;
      les blocs ouverts par l'utilisateur sont mémorisés (navigateur). */
   const NAV_G = {
