@@ -5148,6 +5148,27 @@
     return again;
   }
   { let bt; addEventListener("resize", () => { clearTimeout(bt); bt = setTimeout(() => { if (balanceRows()) render(); }, 320); }); }
+  /* ---- Tuiles KPI en dégradé sur toutes les pages (design demandé le 2026-12-17) : la couleur du dégradé est déduite de l'état
+     de la tuile (alerte, bon, avertissement, non disponible) ou de la teinte du point de couleur du libellé ---- */
+  const KG_CLASSES = ["kg-red", "kg-orange", "kg-green", "kg-teal", "kg-blue", "kg-purple", "kg-slate"];
+  function kgFromColor(css) {
+    const m = String(css || "").match(/(\d+(?:\.\d+)?)[,\s]+(\d+(?:\.\d+)?)[,\s]+(\d+(?:\.\d+)?)(?:[,\s/]+(\d+(?:\.\d+)?))?/);
+    if (!m) return "";
+    if (m[4] !== undefined && Number(m[4]) === 0) return "kg-slate";
+    const r = +m[1] / 255, g = +m[2] / 255, b = +m[3] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+    if (d < .12) return "kg-slate";
+    let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; h = (h * 60 + 360) % 360;
+    return h < 15 || h >= 345 ? "kg-red" : h < 60 ? "kg-orange" : h < 160 ? "kg-green" : h < 195 ? "kg-teal" : h < 240 ? "kg-blue" : "kg-purple";
+  }
+  function kpiGradients() {
+    $$("#content .kpi").forEach(k => {
+      if (KG_CLASSES.some(c => k.classList.contains(c))) return;
+      let c = k.classList.contains("alert") || k.classList.contains("crit") ? "kg-red" : k.classList.contains("good") ? "kg-green" : k.classList.contains("warn") ? "kg-orange" : (k.classList.contains("nd") || k.classList.contains("pil-nd")) ? "kg-slate" : "";
+      if (!c) { const dot = k.querySelector(".dot"); if (dot) c = kgFromColor(getComputedStyle(dot).backgroundColor); }
+      if (!c) { const v = k.querySelector(".value"); if (v && v.style.color) c = kgFromColor(getComputedStyle(v).color); }
+      k.classList.add("kg", c || "kg-blue");
+    });
+  }
   function render() {
     if (!VIEWS[S.tab]) S.tab = "briefing";
     window.HubLang = lang;
@@ -5165,6 +5186,7 @@
     $("#content").innerHTML = html();
     const ex = EXTRA_PANELS[S.tab]; if (ex) { try { $("#content").insertAdjacentHTML("beforeend", ex()); } catch (e) { console.warn("panneau ajouté", e); } }
     if (charts) charts();
+    kpiGradients();
     enhancePanels();
     buildToc();
     placeLectures();
