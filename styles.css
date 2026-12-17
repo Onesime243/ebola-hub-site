@@ -964,3 +964,20 @@ details.menu-rapport.gauche .menu-rapport-liste{right:auto;left:0}
 .kpi.kg.kg-slate{background:linear-gradient(135deg,#334155 0%,#64748b 100%)}
 :root[data-theme="dark"] .kpi.kg{box-shadow:0 8px 22px rgba(0,0,0,.4)}
 @media print{.kpi.kg{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* ---- Mode décision (2026-12-17) : méthodes, définitions et explications masquées, lisibles après un clic ;
+   :root.explications (bouton « Explications » de l'en-tête) affiche tout ---- */
+.panel-head p.sub-fold{display:none}.panel.sub-open .panel-head p.sub-fold{display:block}
+.prose-block.folded>:not(h2):not(.fold-btn){display:none}
+.prose-block>.fold-btn{margin:-6px 0 10px}
+.clamp{position:relative;max-height:3em;overflow:hidden}
+.clamp::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.4em;background:linear-gradient(to bottom,transparent,var(--surface-2))}
+.clamp.open{max-height:none}.clamp.open::after{display:none}
+.clamp-btn{margin:-4px 0 10px}
+:root.explications .panel-head p.sub-fold{display:block}
+:root.explications .panel.folded>:not(.panel-head){display:block}
+:root.explications .prose-block.folded>*{display:block}
+:root.explications .clamp{max-height:none}:root.explications .clamp::after{display:none}
+:root.explications .clamp-btn,:root.explications .fold-btn,:root.explications [data-subfold]:not([data-help]){display:none}
+#textes-toggle.on{color:var(--accent);font-weight:700}
+@media print{.clamp{max-height:none}.clamp::after,.clamp-btn{display:none}.panel-head p.sub-fold{display:block}.prose-block.folded>*{display:block}}
