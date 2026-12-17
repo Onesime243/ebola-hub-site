@@ -89,7 +89,7 @@
     lab: "Tous", labTab: "act", nowH: 30, fLevel: "National", fTerr: "National", pcT: "National", pcZ: "", fTarget: "confirmes", fH: 30, tables: {},
     ovStack: "aucun", netIcons: true, gen: "0", idxPeriod: "0", ssSet: "", ssPlace: "Tous", ssMin: "2", ssCases: true, dynG: "National", growBase: "dds", growWin: "12s", dyStack: "sexe", dyBase: "o", dyDays: "60", rtDays: "120",
     siCmp: false, rlWin: "28j", projH: "30", distK: "dds_notification", recZone: "", recSup: "0.3", recColor: "issue", recX: "onset", recIcons: true, recDoc: false, epiMin: "3", resZone: "", perfG: "National",
-    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", trNiv: "National", trU: "", trF: "12", seU: "National", seH: "120", sgEtat: "tous", tsNiv: "Zone de santé", tsF: "12", tsZone: "", tcNiv: "Zone de santé", tcF: "12", tcZone: "", dcWin: "7"
+    rtmG: "National", rtmSet: "all", rtmDays: "120", zrCat: "Toutes", rtmMode: "zones", iclG: "National", rtzProv: "Toutes", rtzG: "National", rtzTau: "7", rtzDays: "60", opTab: "deces", opProv: "Toutes", opWin: "cumul", opZone: "Toutes", opCte: "Tous", opD1: "", opD2: "", opCls: "c", opMapK: "dec", opChamp: "Tous", iclTau: "14", pilT: "National", pilZ: "", pilA: "", jlD1: "", jlD2: "", jlBase: "exp", jlZone: "Toutes", jlSt: "Tous", zrColor: "categorie", zrLab: "score", zrSel: "", zrZone: "", zrAire: "", zrLet: false, rgPrio: "P1-P2", rgStat: "actifs", rgSel: "", gsProv: "Toutes", gsSel: "", gsNiv: "Prioritaires", gsLab: "rang", gsDate: "", pplProv: "Toutes", sitNiv: "national", apDate: "", apProv: "National", phGrp: "All", phFig: "hotspot", phFlowProv: "", trNiv: "National", trU: "", trF: "12", seU: "National", seH: "120", sgEtat: "tous", tsNiv: "Zone de santé", tsF: "12", tsZone: "", tcNiv: "Zone de santé", tcF: "12", tcZone: "", dcWin: "7"
   };
   const TABS = [
     { id: "briefing", t: "Briefing du jour", g: "Situation", i: "M4 4h16v2H4zm0 5h10v2H4zm0 5h16v2H4zm0 5h10v2H4zm12-5 2 2 4-4-1.4-1.4L18 14.2l-.6-.6z" },
@@ -118,6 +118,7 @@
     { id: "riskzones", t: "Zones à risque", g: "Risque", i: "M12 2 1 21h22L12 2zm1 15h-2v2h2zm0-7h-2v5h2z" },
     { id: "spatialrisk", t: "Où l’épidémie peut arriver (risque spatial)", g: "Risque", i: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2a8 8 0 0 1 7.7 6h-3.2l-2-3-3 6-2-3H4.3A8 8 0 0 1 12 4zm0 16a8 8 0 0 1-7.7-6h3.2l2 3 3-6 2 3h5.2A8 8 0 0 1 12 20z" },
     { id: "analysepath", t: "Aires de santé prioritaires (PATH)", g: "Risque", i: "M3 4h18v3H3zm0 5h18v2H3zm0 4h18v2H3zm0 4h12v2H3zm14 0h4v2h-4z" },
+    { id: "pathcalc", t: "Hotspots PATH (calcul automatique)", g: "Risque", i: "M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-2-6 1-10zM4 20h16v2H4z" },
     { id: "alerts", t: "Surveillance des alertes", g: "Surveillance", i: "M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6V11a6 6 0 0 0-5-5.9V4h-2v1.1A6 6 0 0 0 6 11v5l-2 2v1h16v-1z" },
     { id: "eds", t: "Décès et EDS", g: "Surveillance", i: "M10 2h4v6h6v4h-6v10h-4V12H4V8h6z" },
     { id: "decescom", t: "Décès communautaires", g: "Surveillance", i: "M12 2 3 7v6c0 5 4 9 9 10 5-1 9-5 9-10V7zm-1 5h2v4h4v2h-4v4h-2v-4H7v-2h4z" },
@@ -3239,6 +3240,114 @@
       rows: rows.map(x => cols.map(c => { const v = c.csv ? c.csv(x) : strip(c.v ? c.v(x) : x[c.k]); return v === null || v === undefined ? "" : v; })) };
     window.HubXLSX.download(apId(), [sheet]);
   }
+  /* ---- Hotspots PATH recalculés automatiquement (port Python du script R v4 de PATH : scripts/path_hotspots.py) ---- */
+  const PHD = () => D.path_hotspots || null;
+  const PH_ICO = {
+    grid: "M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z",
+    flame: "M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-2-6 1-10z",
+    chart: "M4 20h16v2H4zM5 10h3v8H5zm5-5h3v13h-3zm5 3h3v10h-3z",
+    pulse: "M3 12h4l2-6 4 12 2-6h6v2h-4.8l-3.2 8L9 10l-1 4H3z",
+    cross: "M10 2h4v6h6v4h-6v10h-4V12H4V8h6z",
+    map: "M3 5 9 3l6 2 6-2v16l-6 2-6-2-6 2zm6 0v14m6-12v14"
+  };
+  /* carte KPI en dégradé : libellé en capitales, grand nombre, sous-titre, icône en filigrane */
+  const kpig = (label, value, sub, color = "blue", ico = "grid", o = {}) =>
+    `<div class="kpig ${color} ${o.go ? "clickable" : ""}" ${o.go ? `data-go="${o.go}"` : ""}><div class="kpig-label">${T(label)}</div><div class="kpig-value">${value}</div>${sub ? `<div class="kpig-sub">${sub}</div>` : ""}<svg class="kpig-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${PH_ICO[ico] || PH_ICO.grid}"/></svg></div>`;
+  const phCritCol = n => { const t = Math.max(0, Math.min(1, ((n || 1) - 1) / 3)), a = [0xfd, 0xe9, 0xe7], b = [0xc0, 0x39, 0x2b]; return `rgb(${a.map((x, i) => Math.round(x + (b[i] - x) * t)).join(",")})`; };
+  const phK = x => norm(String(x || "").replace(/[-_]/g, " "));
+  function phGroupInfo(R, g) {
+    const G = R.groups || {}; if (G[g]) return G[g];
+    const rows = (R.hotspots || []).filter(h => phK(h.province_name) === phK(g)), P = (R.provinces || []).find(p => phK(p.province_name) === phK(g));
+    const ht = rows.reduce((s, h) => s + (h.cum_cases || 0), 0), at = P ? P.cum : null;
+    return { hotspot_total: ht, all_area_total: at, pct: at ? Math.round(100 * ht / at) : null, n: rows.length, calc: true };
+  }
+  function phView() {
+    const R = PHD();
+    if (!R) return `<div class="empty">${T("Hotspots PATH (calcul automatique) indisponibles : relancez l’analyse complète (Linelist DHIS2 et contours GRID3 des aires de santé dans config/grid3/).")}</div>`;
+    const C = R.chiffres || {}, Dt = R.dates || {}, F = R.fichiers || {}, figs = R.figures || {}, base = F.base || `../reports/${R.dossier}/`;
+    const grps = ["All", ...(R.provinces || []).map(p => p.province_name).filter(p => (R.hotspots || []).some(h => h.province_name === p))];
+    if (S._phGP !== S.province) { S._phGP = S.province; S.phGrp = grps.find(x => x !== "All" && phK(x) === phK(S.province)) || "All"; }
+    if (!grps.includes(S.phGrp)) S.phGrp = "All";
+    const g = S.phGrp, gi = phGroupInfo(R, g), all = g === "All";
+    const rows = (R.hotspots || []).filter(h => all || h.province_name === g);
+    const P = all ? null : (R.provinces || []).find(p => p.province_name === g);
+    const sum = k => rows.reduce((s, h) => s + (Number(h[k]) || 0), 0);
+    const n3 = rows.filter(h => (h.n_reasons || 0) >= 3).length;
+    const L2 = (fr, en) => lang === "en" ? en : fr;
+    const url = f => `${base}${f.split("/").map(encodeURIComponent).join("/")}${VQ()}`;
+    const dl = (f, t, cls = "") => f ? `<a class="btn ${cls}" href="${url(f)}" download="${esc(f.split("/").pop())}">⤓ <span>${T(t)}</span></a>` : "";
+    const img = (f, alt) => f ? `<div class="ph-fig-wrap"><a href="${url(f)}" target="_blank" rel="noopener"><img class="ph-fig" src="${url(f)}" alt="${esc(alt)}" loading="lazy"></a></div>` : `<div class="empty">${T("Figure non produite")}</div>`;
+    const totalRow = { _total: true, province_name: "", zone_name: "", area_name: T("Total"), cum_cases: sum("cum_cases"), new_cases_7d: sum("new_cases_7d"), new_cases_21d: sum("new_cases_21d") };
+    const scope = all ? T("toutes les provinces") : `${T("province")} : ${esc(g)}`;
+    const week = `${esc(Dt.lab_prev || "")} – ${esc(Dt.lab_latest || "")}`;
+    const cols = [
+      { k: "zone_name", t: "Health zone" }, { k: "area_name", t: "Health area", v: x => x._total ? `<b>${x.area_name}</b>` : esc(x.area_name), csv: x => x.area_name },
+      { k: "cum_cases", t: "Cumulative cases", num: true, v: x => x._total ? `<b>${nf(x.cum_cases)}</b>` : nf(x.cum_cases), sortv: x => x._total ? -1 : x.cum_cases },
+      { k: "new_cases_7d", t: "New cases (last 7d)", num: true, v: x => x._total ? `<b>${nf(x.new_cases_7d)}</b>` : nf(x.new_cases_7d), sortv: x => x._total ? -1 : x.new_cases_7d },
+      { k: "new_cases_21d", t: "New cases (last 21d)", num: true, v: x => x._total ? `<b>${nf(x.new_cases_21d)}</b>` : nf(x.new_cases_21d), sortv: x => x._total ? -1 : x.new_cases_21d },
+      { k: "n_reasons", t: "# criteria", num: true, v: x => x._total ? "" : `<span class="ph-crit" style="background:${phCritCol(x.n_reasons)}">${nf(x.n_reasons)}</span>`, sortv: x => x._total ? -1 : x.n_reasons, csv: x => x.n_reasons },
+      { k: "sustained", t: "Sustained", v: x => esc(x.sustained || ""), sortv: x => x.sustained ? 1 : 0 }, { k: "increase", t: "15%+ increase", v: x => esc(x.increase || ""), sortv: x => x.pct_chg },
+      { k: "burden", t: "High burden", v: x => esc(x.burden || ""), sortv: x => x.burden ? 1 : 0 }, { k: "comm_deaths", t: "Community deaths", v: x => esc(x.comm_deaths || ""), sortv: x => x.cd_7d || 0 }];
+    if (all) cols.unshift({ k: "province_name", t: "Province" });
+    const part = gi.all_area_total ? `${T("Les aires hotspot représentent")} <b>${nf(gi.hotspot_total)}</b> ${T("cas confirmés cumulés sur les")} <b>${nf(gi.all_area_total)}</b> ${T("de toutes les aires de santé")}${all ? "" : ` (${esc(g)})`} (<b>${nf(gi.pct, 0)} %</b>).` : "";
+    const flows = figs.flows || {}, fp = flows.provinces || {}, fpNames = Object.keys(fp);
+    if (!S.phFlowProv || !fp[S.phFlowProv]) S.phFlowProv = fpNames.find(x => phK(x) === phK(g)) || fpNames[0] || "";
+    const figOpts = [["hotspot", "Tableau des hotspots"], ["change", "Variation des cas (nuage de points)"], ["change_prov", "Variation par province"], ["days_map", "Carte : jours depuis le dernier cas"], ["top_map", "Carte : 15 premiers hotspots"], ["days_table", "Tableau : jours depuis le dernier cas"], ["flow", "Cascade de laboratoire (Bas-Uele)"], ["flow_prov", "Cascade de laboratoire par province"]];
+    const fig = S.phFig || "hotspot";
+    const figBody = fig === "hotspot" ? img((figs.hotspot_tables || {})[g] || (figs.hotspot_tables || {}).All, `BVD Hotspots ${g}`) : fig === "change" ? img(figs.change_all, "Change in confirmed cases") : fig === "change_prov" ? img(figs.change_prov, "Change by province")
+      : fig === "days_map" ? img(figs.days_map, "Days since last case map") : fig === "top_map" ? img(figs.top_map, "Top hotspots map") : fig === "days_table" ? img(figs.days_table, "Days since last case table")
+      : fig === "flow" ? `<div class="grid g2">${img((flows.bas_uele || {}).overall, "Bas-Uele overall")}${img((flows.bas_uele || {}).monthly, "Bas-Uele monthly")}</div>${figs.bu_cases_table && !isPublic ? `<p class="small muted" style="margin-top:8px">${T("Tableau des cas confirmés du Bas-Uele (identifiants de laboratoire, sur cet ordinateur seulement)")} : <a href="${url(figs.bu_cases_table)}" target="_blank" rel="noopener">${esc(figs.bu_cases_table.split("/").pop())}</a></p>` : ""}`
+      : `<div style="margin-bottom:8px"><label class="field" style="min-width:220px"><span>${T("Province")}</span><select data-state="phFlowProv">${fpNames.map(p => `<option value="${esc(p)}" ${p === S.phFlowProv ? "selected" : ""}>${esc(p)}${fp[p].machine ? ` · ${esc(fp[p].machine)}` : ""}</option>`).join("")}</select></label></div><div class="grid g2">${img((fp[S.phFlowProv] || {}).overall, `${S.phFlowProv} overall`)}${img((fp[S.phFlowProv] || {}).monthly, `${S.phFlowProv} monthly`)}</div>`;
+    const ds = (R.days_since || []).filter(x => all || x.province_name === g), ch = (R.change || []).filter(x => all || x.province_name === g);
+    const prov = (R.provinces || []).filter(p => all || p.province_name === g);
+    const um = (R.unmatched || []).filter(x => all || phK(x.province_key) === phK(g));
+    const pr = R.params || {};
+    return `
+    <div class="flex" style="gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+      ${segBtns("phGrp", grps.map(x => [x, x === "All" ? "Toutes les provinces" : x]))}
+      <div class="flex" style="gap:8px;flex-wrap:wrap">${dl(F.qgis_area_xlsx, "Aires hotspot pour QGIS (Excel)", "primary")}${dl(F.area_weekly_csv, "Aires par semaine (CSV)")}${dl(F.qgis_cases_xlsx, "Cas confirmés géolocalisés (Excel)")}${dl(F.qgis_cases_csv, "Cas confirmés géolocalisés (CSV)")}</div>
+    </div>
+    <p class="small muted" style="margin:0 0 12px"><b>BVD Hotspots by Health Area</b> · ${T("calcul automatique à chaque synchronisation (INSP ou DHIS2), même méthode que le script R v4 de PATH")} · ${T("semaine")} ${week} (${T("semaine close le samedi")} ${dfmt(Dt.as_of)}) · ${T("données : linelist INSP au")} ${dfmt(Dt.latest_in_linelist)} · ${T("source")} : ${esc((R.source || {}).fichier || "")} · ${T("généré le")} ${esc(R.genere || "")}</p>
+    <div class="grid g5">
+      ${kpig("Aires hotspot", nf(rows.length), `${nf(n3)} ${T("à 3 critères ou plus")} · ${scope}`, "blue", "grid")}
+      ${kpig("Nouveaux cas (7 j) dans les hotspots", nf(sum("new_cases_7d")), `${nf(sum("new_cases_21d"))} ${T("sur 21 jours")} · ${T("toutes aires")} : ${nf(all ? C.new_7d_all : P?.new_7d)}`, "red", "flame")}
+      ${kpig("Part des cas cumulés", gi.pct === null || gi.pct === undefined ? "—" : `${nf(gi.pct, 0)} %`, gi.all_area_total ? `${nf(gi.hotspot_total)} ${T("sur")} ${nf(gi.all_area_total)} ${T("cas confirmés cumulés")}` : "", "orange", "chart")}
+      ${kpig("Aires actives (42 j)", nf(all ? C.areas_active : P?.active), `${nf(all ? C.areas_n : P?.areas)} ${T("aires avec au moins 1 cas confirmé")}`, "green", "pulse")}
+      ${kpig("Décès communautaires (7 j)", nf(all ? C.cd_7d : P?.cd_7d), `${all ? nf(C.cd_all) + " " + T("depuis le début") + " · " : ""}${T("cas confirmés, alerte « Communauté » + « Décès »")}`, "purple", "cross")}
+    </div>
+    ${panel(`${T("Hotspots par aire de santé")} · ${all ? T("Toutes les provinces") : esc(g)} · ${T("semaine")} ${week}`, T("Aires classées par nombre de critères décroissant puis nouveaux cas des 7 derniers jours ; ligne Total en bas ; mêmes colonnes que le tableau PATH"),
+      `${table("ph-hs", [...rows, totalRow], cols, { sort: null, limit: 200, maxh: 720, searchText: x => x._total ? "" : `${x.province_name} ${x.zone_name} ${x.area_name}` })}
+      ${part ? `<p class="ap-part">${part}</p>` : ""}
+      <div class="small muted" style="margin-top:8px">${(R.notes || []).map(n => `<p style="margin:4px 0">${esc(n)}</p>`).join("")}</div>`, { csv: "ph-hs", help: true })}
+    ${panel("Figures produites", T("Mêmes figures que le script PATH (en anglais) ; cliquez sur une figure pour l’ouvrir en taille réelle"), `
+      <div style="margin-bottom:10px">${segBtns("phFig", figOpts)}</div>${figBody}`)}
+    <div class="grid g2">
+      ${panel("Résumé par province", T("Cas confirmés cumulés à la fin de semaine, nouveaux cas 7 et 21 jours, aires avec au moins un cas, aires actives (42 jours), décès communautaires 7 jours"),
+        table("ph-prov", prov, [{ k: "province_name", t: "Province" }, { k: "cum", t: "Cas cumulés", num: true }, { k: "new_7d", t: "Nouveaux 7 j", num: true }, { k: "new_21d", t: "Nouveaux 21 j", num: true }, { k: "areas", t: "Aires", num: true }, { k: "active", t: "Aires actives", num: true }, { k: "cd_7d", t: "Décès comm. 7 j", num: true }], { search: false, sort: "cum" }), { csv: "ph-prov" })}
+      ${panel("Contrôle de qualité", T("Chiffres de contrôle du script : enregistrements, cas confirmés, cas rattachés à une aire GRID3"),
+        table("ph-qc", [...(R.qc || []), { metric: "Facilities matched to GRID3 (manual coordinates)", value: C.facilities_ok }, { metric: "Facilities requiring review", value: C.facilities_review }, { metric: "Duplicate GRID3 name keys", value: C.grid3_dups }, { metric: "Rows with missing/unparseable date", value: C.n_bad_date }], [{ k: "metric", t: "Indicateur" }, { k: "value", t: "Valeur", num: true, v: x => nf(x.value, Number.isInteger(x.value) ? 0 : 1) }], { search: false, sort: null }), { csv: "ph-qc" })}
+    </div>
+    <div class="grid g2">
+      ${panel("Jours depuis le dernier cas confirmé, par aire de santé", `${T("Classes")} : 0–7, 8–14, 15–28, 29–42, 42+ · ${nf(ds.length)} ${T("aires")}`,
+        table("ph-ds", ds, [{ k: "province_name", t: "Province" }, { k: "zone_name", t: "Zone de santé" }, { k: "area_name", t: "Aire de santé" }, { k: "last_case_date", t: "Dernier cas", v: x => dfmt(x.last_case_date) }, { k: "days_since", t: "Jours", num: true, v: x => `<span class="ph-crit" style="background:${x.days_bin === "0–7" ? "#D73027" : x.days_bin === "8–14" ? "#F46D43" : x.days_bin === "15–28" ? "#FEE08B" : x.days_bin === "29–42" ? "#A6D96A" : "#1A9850"};color:${x.days_bin === "0–7" || x.days_bin === "42+" ? "#fff" : "#0f1720"}">${nf(x.days_since)}</span>`, sortv: x => x.days_since, csv: x => x.days_since }, { k: "days_bin", t: "Classe" }, { k: "cum_latest", t: "Cas cumulés", num: true }, { k: "new_7d", t: "Nouveaux 7 j", num: true }], { sort: "days_since", dir: 1, limit: 60, maxh: 520 }), { csv: "ph-ds" })}
+      ${panel("Variation des cas confirmés par aire de santé", `${T("Semaine")} ${week} · ${T("variation absolue et relative (plafonnée à")} ${nf(pr.y_cap)} %)`,
+        table("ph-ch", ch, [{ k: "province_name", t: "Province" }, { k: "zone_name", t: "Zone de santé" }, { k: "area_name", t: "Aire de santé" }, { k: "cum_prev", t: "Cumul précédent", num: true }, { k: "cum_latest", t: "Cumul actuel", num: true }, { k: "new_7d", t: "Nouveaux 7 j", num: true }, { k: "pct_chg", t: "Variation %", v: x => x.is_new ? T("nouvelle aire") : x.pct_chg === null || x.pct_chg === undefined ? "—" : `${x.pct_chg > 0 ? "+" : ""}${nf(x.pct_chg, 0)} %${x.is_capped ? " ▲" : ""}`, sortv: x => x.pct_plot, csv: x => x.pct_chg }], { sort: "new_7d", limit: 60, maxh: 520 }), { csv: "ph-ch" })}
+    </div>
+    ${um.length ? panel("Aires de santé non rattachées à GRID3", `${nf(um.length)} ${T("aires de la linelist sans correspondance dans les contours GRID3 (non cartographiées, mais comptées dans les tableaux)")} · ${nf(C.unmatched_cases)} ${T("cas confirmés")}`,
+      table("ph-um", um, [{ k: "province_key", t: "Province" }, { k: "zone_key", t: "Zone de santé" }, { k: "area_key", t: "Aire de santé (clé)" }, { k: "totalcases", t: "Cas confirmés", num: true }], { sort: "totalcases", limit: 40 }), { csv: "ph-um" }) : ""}
+    ${(R.facility_review || []).length ? panel("Formations sanitaires à vérifier (coordonnées manuelles)", T("Points de la liste des 25 structures tombant dans plusieurs aires GRID3 ou aucune"), table("ph-fr", R.facility_review, Object.keys(R.facility_review[0]).map(k => ({ k, t: k })), { limit: 40 }), { csv: "ph-fr" }) : ""}
+    ${gsProse("Méthode (script R v4 de PATH, porté en Python sans ajout ni retrait)", [
+      L2(`Semaine épidémiologique close le samedi (« as_of » = dernier samedi avant ou à la date du fichier ${esc(Dt.latest_in_linelist || "")}) ; comparaison avec la semaine précédente (${esc(Dt.d_prev || "")}). Cas confirmés = classification finale « ${esc(pr.confirmed_label || "Cas confirmé")} » ; les codes DHIS2 (CC, COM, DCD…) sont décodés en libellés avant le calcul, comme dans l’export nominal de PATH.`,
+         `Epidemiological week ending on Saturday ("as_of" = last Saturday on or before the file date ${esc(Dt.latest_in_linelist || "")}); compared with the previous week (${esc(Dt.d_prev || "")}). Confirmed cases = final classification "${esc(pr.confirmed_label || "Cas confirmé")}"; DHIS2 codes (CC, COM, DCD…) are decoded to labels before the computation, as in PATH's named export.`),
+      L2("Aires de santé rattachées aux contours GRID3 (config/grid3) par clé province / zone / aire normalisée (Latin-ASCII, minuscules), avec la table de correspondance manuelle et les 25 formations sanitaires géolocalisées du script ; les aires sans correspondance restent dans les tableaux mais pas sur les cartes.",
+         "Health areas matched to GRID3 boundaries (config/grid3) by a normalised province / zone / area key (Latin-ASCII, lower case), with the script's manual crosswalk and 25 geolocated facilities; unmatched areas stay in the tables but not on the maps.")],
+      [L2(`Inclusion : au moins 1 cas confirmé dans les ${nf(pr.baseline_days)} derniers jours.`, `Inclusion: at least 1 confirmed case in the last ${nf(pr.baseline_days)} days.`),
+       L2(`Sustained : ${nf(pr.min_new_cases)} nouveaux cas ou plus par semaine, sur chacune des 2 dernières semaines.`, `Sustained: ${nf(pr.min_new_cases)}+ new cases per week in each of the last 2 weeks.`),
+       L2(`15%+ increase : au moins ${nf(pr.min_new_cases)} nouveaux cas ET hausse de ${nf(pr.pct_increase)} % ou plus des cas cumulés sur 7 jours.`, `15%+ increase: at least ${nf(pr.min_new_cases)} new cases AND a ${nf(pr.pct_increase)}%+ increase in cumulative cases over 7 days.`),
+       L2(`High burden : ${nf(pr.high_burden_cases)} cas confirmés cumulés ou plus.`, `High burden: ${nf(pr.high_burden_cases)}+ cumulative confirmed cases.`),
+       L2(`Community deaths : au moins ${nf(pr.min_comm_deaths)} cas confirmé avec source d’alerte « Communauté » et nature d’alerte « Décès » dans les 7 derniers jours (approximation linelist).`, `Community deaths: at least ${nf(pr.min_comm_deaths)} confirmed case with alert source "Communauté" and alert nature "Décès" in the last 7 days (linelist proxy).`)],
+      `<p class="small muted">${L2("Les figures (tableaux gt, nuages de points, cartes, cascades de laboratoire) et les exports QGIS sont régénérés à chaque actualisation dans reports/path_hotspots/&lt;semaine&gt;/ ; le script R d’origine est documenté dans docs/methodologie.md.", "Figures (gt tables, scatter plots, maps, lab cascades) and QGIS exports are regenerated at every update in reports/path_hotspots/&lt;week&gt;/; the original R script is documented in docs/methodologie.md.")}</p>`)}`;
+  }
   function ringsView() {
     const R = ringData();
     if (!R) return `<div class="empty">${T("Analyse des anneaux indisponible : relancez l’analyse complète (Linelist et suivi des contacts).")}</div>`;
@@ -3403,8 +3512,8 @@
       { k: "7 jours", src: "SitRep", f: F["7"] }, { k: "14 jours", src: "SitRep", f: F["14"] }, { k: "21 jours", src: "SitRep", f: F["21"] },
       { k: "Depuis le premier SitRep lu", src: "SitRep", f: fs }, { k: "Depuis le début de l’épidémie", src: "Linelist DHIS2", f: lt }
     ].filter(r => r.f && (r.f.total || r.f.total === 0)).map(r => ({ ...r, ...r.f, periode: r.f.debut ? `${dshort(r.f.debut)} → ${dshort(r.f.fin)}` : "—" }));
-    const provs = Object.values(X.territoires || {}).filter(t => t.niveau === "Province" && (S.province === "Toutes" || norm(t.nom) === norm(S.province)))
-      .map(t => ({ province: t.nom, ...(t.fenetres?.[w] || {}) })).filter(r => r.total !== undefined);
+    const provs = Object.values(X.territoires || {}).filter(t => t.niveau === "Province" && (S.province === "Toutes" || norm(t.territoire) === norm(S.province)))
+      .map(t => ({ province: t.territoire, ...(t.fenetres?.[w] || {}) })).filter(r => r.total !== undefined);
     const zones = (X.zones?.[w] || []).filter(z => S.province === "Toutes" || norm(z.province) === norm(S.province));
     const seg = `<div class="seg" data-seg="dcWin">${DC_WIN.map(([v, t]) => `<button data-v="${v}" class="${S.dcWin === v ? "on" : ""}">${T(t)}</button>`).join("")}</div>`;
     const llRows = ["7", "14", "21", "tout"].map(k => L[k] ? { k: k === "tout" ? "Depuis le début de l’épidémie" : `${k} jours`, ...L[k] } : null).filter(Boolean);
@@ -4234,6 +4343,7 @@
   }
   /* ---- glossaire contextuel (ⓘ sur les panneaux) ---- */
   const GLOSS = {
+    "Hotspots par aire de santé": { fr: "Classement hebdomadaire des aires de santé de PATH (script R v4), recalculé ici automatiquement à partir de la Linelist DHIS2 : une aire est « hotspot » si elle a au moins un cas confirmé dans les 42 derniers jours et remplit au moins un des quatre critères (transmission soutenue, hausse de 15 % ou plus, forte charge cumulée, décès communautaire). Les aires sont classées par nombre de critères puis par nouveaux cas des 7 derniers jours.", en: "PATH's weekly ranking of health areas (R script v4), recomputed here automatically from the DHIS2 line list: an area is a hotspot if it has at least one confirmed case in the last 42 days and meets at least one of the four criteria (sustained transmission, 15%+ increase, high cumulative burden, community death). Areas are ranked by number of criteria then by new cases in the last 7 days." },
     "Part des décès communautaires": { fr: "Décès communautaires (swabs positifs) rapportés aux décès confirmés (communautaires + intra-CTE) du SitRep sur la fenêtre. Une part élevée signifie que beaucoup de malades meurent sans avoir été pris en charge : détection tardive, alertes non remontées, refus de référencement. La croissance compare la fenêtre à la précédente de même longueur. Source : SitRep de l’INSP (tableau 2) ; la Linelist DHIS2 ne sert qu’au cumul depuis le début de l’épidémie.", en: "Community deaths (positive swabs) over confirmed deaths (community + in-ETC) from the SitRep over the window. A high share means many patients die without care: late detection, alerts not reported, referral refusals. Growth compares the window with the previous one of the same length. Source: INSP SitRep (table 2); the DHIS2 Linelist is only used for the cumulative total since the start of the outbreak." },
     "Sources et écarts": { fr: "Les cumuls officiels (cas, décès, guéris) viennent du SitRep du jour ; la dynamique (cas par semaine, Rt, prévisions) et le suivi des contacts viennent de la Linelist et de la base de contact tracing, extraites le jour indiqué. L’écart entre les deux reflète les délais de saisie et les corrections : il est normal s’il reste faible et stable.", en: "Official cumulative figures (cases, deaths, recovered) come from the day’s SitRep; the dynamics (weekly cases, Rt, forecasts) and contact follow-up come from the line list and the contact-tracing database, extracted on the indicated date. The gap between the two reflects data-entry delays and corrections: it is normal as long as it stays small and stable." },
     "Zones de santé par catégorie de risque": { fr: "Grille de la riposte : Rouge = hotspot (hausse > 25 %, décès communautaires, foyers groupés…), Orange = cas dans les 21 derniers jours, Jaune = dernier cas il y a 21 à 42 jours, Verte = plus de 42 jours sans cas. Le score (0–100) hiérarchise les zones à l’intérieur d’une catégorie.", en: "Response grid: Red = hotspot (rise > 25%, community deaths, clustered deaths…), Orange = cases in the last 21 days, Yellow = last case 21–42 days ago, Green = more than 42 days without a case. The score (0–100) ranks zones within a category." },
@@ -4914,7 +5024,7 @@
           <li>${seiL("Le contrôle optimal suppose un effort immédiatement mobilisable : borne supérieure du bénéfice atteignable ; les coûts quadratiques sont des proxys mathématiques, pas des dépenses.", "Optimal control assumes effort can be mobilised immediately: an upper bound of the achievable benefit; quadratic costs are mathematical proxies, not expenditure.")}</li></ul>`, { fold: false })}
     </div>`;
   }
-  const VIEWS = { "sei-metho": [seiMethoView], "sei-param": [seiParamView, seiParamCharts], "sei-proj": [seiProjView, seiProjCharts], "sei-ctrl": [seiCtrlView, seiCtrlCharts], "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], decescom: [decesComView, decesComCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
+  const VIEWS = { "sei-metho": [seiMethoView], "sei-param": [seiParamView, seiParamCharts], "sei-proj": [seiProjView, seiProjCharts], "sei-ctrl": [seiCtrlView, seiCtrlCharts], "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], pathcalc: [phView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], decescom: [decesComView, decesComCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
   /* Menu latéral en blocs dépliables : un bloc par thème, le bloc de la page ouverte est toujours déplié ;
      les blocs ouverts par l'utilisateur sont mémorisés (navigateur). */
   const NAV_G = {
