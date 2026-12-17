@@ -4549,6 +4549,42 @@
     location.reload();
   }
   /* ---- mode réunion ---- */
+  /* ---- Mode décision (2026-12-17) : méthodes, définitions, sous-titres explicatifs et longues notes sont masqués et ne se
+     lisent qu'après un clic ; le bouton « Explications » de l'en-tête les affiche tous ---- */
+  const TXT_SUB_MAX = 80, TXT_CLAMP_MIN = 220;
+  function compactTexts() {
+    const root = $("#content"); if (!root) return;
+    const foldBtn = () => `<button class="btn sm fold-btn" type="button" data-fold>${T("Afficher")} ▾</button>`;
+    /* panneaux de texte (méthode, limites, définitions…) repliés */
+    $$("#content .panel.prose-panel").forEach(p => {
+      if (p.dataset.txt) return; p.dataset.txt = "1";
+      if (!p.classList.contains("folded")) { p.classList.add("folded"); const tools = p.querySelector(".panel-tools"); if (tools && !tools.querySelector("[data-fold]")) tools.insertAdjacentHTML("beforeend", foldBtn()); }
+    });
+    /* blocs de prose (gsProse) repliés sous leur titre */
+    $$("#content section.prose-block").forEach(b => {
+      if (b.dataset.txt) return; b.dataset.txt = "1";
+      b.classList.add("folded"); const h = b.querySelector(":scope > h2"); if (h) h.insertAdjacentHTML("afterend", foldBtn()); else b.insertAdjacentHTML("afterbegin", foldBtn());
+    });
+    /* sous-titres explicatifs des panneaux : visibles au clic sur ⓘ (le bouton du glossaire sert aussi) */
+    $$("#content .panel > .panel-head > div > p").forEach(sub => {
+      if (sub.dataset.txt) return; sub.dataset.txt = "1";
+      const txt = (sub.textContent || "").trim();
+      if (txt.length <= TXT_SUB_MAX || sub.querySelector("button,select,input,label")) return;
+      const panel = sub.closest(".panel"); if (!panel || panel.classList.contains("prose-panel")) return;
+      sub.classList.add("sub-fold");
+      const tools = panel.querySelector(":scope > .panel-head > .panel-tools"); if (!tools) return;
+      const help = tools.querySelector(".help-btn");
+      if (help) help.dataset.subfold = "1"; else tools.insertAdjacentHTML("afterbegin", `<button class="btn sm help-btn" type="button" data-subfold="1" title="${T("Explication")}">ⓘ</button>`);
+    });
+    /* notices et notes longues : deux lignes puis « Lire la suite » */
+    $$("#content .notice, #content p.small, #content div.small, #content .ap-part, #content .map-cap, #content .interp, #content .method-box, #content .help-box").forEach(el => {
+      if (el.dataset.txt || el.closest(".clamp, .prose-block, .prose-panel, .kpi")) return; el.dataset.txt = "1";
+      if ((el.textContent || "").trim().length < TXT_CLAMP_MIN || el.querySelector("button,select,input")) return;
+      el.classList.add("clamp");
+      el.insertAdjacentHTML("afterend", `<button class="btn sm clamp-btn" type="button" data-clamp>${T("Lire la suite")} ▾</button>`);
+    });
+  }
+  function applyTextes(on) { document.documentElement.classList.toggle("explications", !!on); localSet("hub-explications", on ? "1" : "0"); const b = $("#textes-toggle"); if (b) { b.classList.toggle("on", !!on); b.textContent = `${on ? "▣" : "▢"} ${T("Explications")}`; } }
   function applyReunion(on) { document.documentElement.classList.toggle("reunion", !!on); localSet("hub-reunion", on ? "1" : "0"); const b = $("#reunion-toggle"); if (b) { b.classList.toggle("on", !!on); b.textContent = `${on ? "▣" : "▢"} ${T("Réunion")}`; } }
 
   /* ================= CROISSANCE OU DÉCROISSANCE : top 10 par catégorie, classement par points, carte (2026-11-29) ================= */
@@ -5188,6 +5224,7 @@
     if (charts) charts();
     kpiGradients();
     enhancePanels();
+    compactTexts();
     buildToc();
     placeLectures();
     compactGrids();
@@ -5206,12 +5243,14 @@
     const sbt = t.closest("[data-subtab]"); if (sbt && !sbt.disabled) { S[sbt.dataset.subtab] = sbt.dataset.v; render(); return; }
     const nav = t.closest("#navigation button[data-tab]"); if (nav) { go(nav.dataset.tab, nav.dataset.tab === "journey" ? S.caseKey : undefined); return; }
     const kg = t.closest(".kpi[data-go], .btn[data-go]"); if (kg) { go(kg.dataset.go); return; }
+    const sf = t.closest("[data-subfold]"); if (sf) { const pn = sf.closest(".panel"); if (pn) pn.classList.toggle("sub-open"); if (sf.dataset.help) showHelp(sf, sf.dataset.help); return; }
     const hb = t.closest("[data-help]"); if (hb) { showHelp(hb, hb.dataset.help); return; }
+    const cb = t.closest("[data-clamp]"); if (cb) { const el = cb.previousElementSibling; if (el) { el.classList.toggle("open"); cb.textContent = el.classList.contains("open") ? `${T("Réduire")} ▴` : `${T("Lire la suite")} ▾`; } return; }
     const sp = t.closest("[data-seipre]"); if (sp) { const v = sp.dataset.seipre, u = seiUnit(), lev = seiLev(); const opt = u && u.strategies ? u.strategies.find(s => s.id === "combinee") : null; LEV_KEYS().forEach((k, i) => { lev[k] = v === "max" ? 1 : v === "opt" && opt ? Number((opt.effort || [])[i]) || 0 : 0; }); render(); return; }
     if (t.closest("[data-seireset]")) { localSet("hub-seihdr-params", "{}"); render(); return; }
     const td = t.closest("[data-tdet]"); if (td) { e.preventDefault(); const u = (D.tendances?.unites || []).find(x => trKey(x) === td.dataset.tdet); if (u) { S.trNiv = u.niveau; S.trU = td.dataset.tdet; S.trF = S.tab === "tend-synthese" ? S.tsF : S.tcF; go("tendances"); } return; }
     const sgb = t.closest("[data-sig]"); if (sgb) { sigSet(sgb.dataset.sig, sgb.dataset.etat); render(); return; }
-    const fb = t.closest("[data-fold]"); if (fb) { const sec = fb.closest(".panel"); sec.classList.toggle("folded"); const f = sec.classList.contains("folded"); fb.textContent = f ? `${T("Afficher")} ▾` : `${T("Masquer")} ▴`; if (!f) Ch.rerenderAll(); return; }
+    const fb = t.closest("[data-fold]"); if (fb) { const sec = fb.closest(".panel, .prose-block"); sec.classList.toggle("folded"); const f = sec.classList.contains("folded"); fb.textContent = f ? `${T("Afficher")} ▾` : `${T("Masquer")} ▴`; if (!f) Ch.rerenderAll(); return; }
     const tc = t.closest("[data-toc]"); if (tc) { e.preventDefault(); const sec = document.getElementById(tc.dataset.toc); if (sec) { sec.classList.remove("folded"); const fb2 = sec.querySelector("[data-fold]"); if (fb2) fb2.textContent = `${T("Masquer")} ▴`; Ch.rerenderAll(); sec.scrollIntoView({ behavior: "smooth", block: "start" }); } return; }
     const oq = t.closest("[data-opq]");
     if (oq) { const G = D.operations?.lignes; const last = G?.sources?.derniere_notification || D.meta.cutoff; S.opD2 = last;
@@ -5281,11 +5320,13 @@
   provSel.addEventListener("change", e => { S.province = e.target.value; S.zoneSel = ""; S.zrZone = ""; S.zrAire = ""; S.follZone = "Toutes"; S.idxZone = "Toutes"; render(); });
   function applyTheme(th) { document.documentElement.dataset.theme = th; $("#theme-toggle").textContent = `${th === "dark" ? "☀" : "◐"} ${T("Thème")}`; localSet("hub-theme", th); }
   $("#theme-toggle").addEventListener("click", () => { applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"); render(); });
-  function setLang(l) { lang = l === "en" ? "en" : "fr"; localSet("hub-lang", lang); $("#lang-toggle").textContent = `${lang.toUpperCase()} ▾`; applyTheme(document.documentElement.dataset.theme || "light"); fillProv(); translateStatic(); $("#user-chip")?.remove(); O.userChip(); render(); }
+  function setLang(l) { lang = l === "en" ? "en" : "fr"; localSet("hub-lang", lang); applyTextes(document.documentElement.classList.contains("explications")); applyReunion(document.documentElement.classList.contains("reunion")); $("#lang-toggle").textContent = `${lang.toUpperCase()} ▾`; applyTheme(document.documentElement.dataset.theme || "light"); fillProv(); translateStatic(); $("#user-chip")?.remove(); O.userChip(); render(); }
   $("#menu-toggle").addEventListener("click", () => $("#menubar").classList.toggle("open"));
   function translateStatic() { $$("[data-i18n]").forEach(el => { el.dataset.fr ??= el.textContent; el.textContent = T(el.dataset.fr); }); $("#privacy").textContent = T(D.meta.privacy || ""); $("#generated").textContent = `${T("Généré le")} ${D.meta.generated_at}`; const sd = $("#side-date"); if (sd) sd.textContent = `${T("Situation au")} ${dfmt(D.meta.cutoff)}`; }
   applyTheme(localGet("hub-theme") || "light");
   applyReunion(localGet("hub-reunion") === "1");
+  applyTextes(localGet("hub-explications") === "1");
+  $("#textes-toggle")?.addEventListener("click", () => applyTextes(!document.documentElement.classList.contains("explications")));
   $("#reunion-toggle")?.addEventListener("click", () => applyReunion(!document.documentElement.classList.contains("reunion")));
   $("#lang-toggle").textContent = `${lang.toUpperCase()} ▾`;
 
