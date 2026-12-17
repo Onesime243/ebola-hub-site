@@ -1525,5 +1525,7 @@ Object.assign(window.HUB_EN, {
   "Variation des cas confirmés par aire de santé": "Change in confirmed cases by health area", "variation absolue et relative (plafonnée à": "absolute and relative change (capped at", "Cumul précédent": "Previous cumulative", "Cumul actuel": "Current cumulative", "Variation %": "Change %", "nouvelle aire": "new area",
   "Aires de santé non rattachées à GRID3": "Health areas not matched to GRID3", "aires de la linelist sans correspondance dans les contours GRID3 (non cartographiées, mais comptées dans les tableaux)": "line-list areas with no match in the GRID3 boundaries (not mapped, but counted in the tables)", "Aire de santé (clé)": "Health area (key)",
   "Formations sanitaires à vérifier (coordonnées manuelles)": "Facilities to review (manual coordinates)", "Points de la liste des 25 structures tombant dans plusieurs aires GRID3 ou aucune": "Points from the list of 25 facilities falling in several GRID3 areas or none",
-  "Méthode (script R v4 de PATH, porté en Python sans ajout ni retrait)": "Method (PATH R script v4, ported to Python with nothing added or removed)"
+  "Méthode (script R v4 de PATH, porté en Python sans ajout ni retrait)": "Method (PATH R script v4, ported to Python with nothing added or removed)",
+  /* Mode décision (2026-12-17) */
+  "Explications": "Explanations", "Explication": "Explanation", "Lire la suite": "Read more", "Réduire": "Collapse", "Masquer": "Hide"
 });
