@@ -932,3 +932,35 @@ details.menu-rapport.gauche .menu-rapport-liste{right:auto;left:0}
 .ph-fig{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
 .ph-fig-wrap{max-height:900px;overflow:auto;border-radius:8px}
 .ph-crit{display:inline-block;min-width:26px;text-align:center;border-radius:6px;padding:2px 8px;font-weight:700;color:#0f1720}
+
+/* ---- Tuiles KPI en dégradé sur toutes les pages (2026-12-17) : même design que les cartes de la page Hotspots PATH ;
+   la classe kg-* est posée par app.js (kpiGradients) d'après l'état de la tuile ou la teinte de son point de couleur ---- */
+.kpi.kg{color:#fff;border:0;border-bottom:0;box-shadow:0 8px 22px rgba(15,23,32,.16);align-items:flex-start;text-align:left;min-height:128px;padding:18px 20px 16px;justify-content:center;gap:0}
+.kpi.kg::after{display:none}
+.kpi.kg::before{order:0;position:absolute;right:14px;top:50%;transform:translateY(-50%);width:64px;height:64px;margin:0;border-radius:0;box-shadow:none;background-color:transparent;background-size:64px;opacity:.2;filter:brightness(0) invert(1);pointer-events:none}
+.kpi.kg .label{order:1;justify-content:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;opacity:.92;line-height:1.3;margin:0;max-width:none;padding-right:64px}
+.kpi.kg .value,.kpi.kg .row{order:2}
+.kpi.kg .row{justify-content:flex-start}
+.kpi.kg .value,.kpi.kg.kpi2 .value{font-size:36px;font-weight:800;color:#fff!important;margin:6px 0 2px;text-shadow:0 1px 2px rgba(0,0,0,.14)}
+.kpi.kg .note{order:3;text-align:left;max-width:none;margin:4px 0 0;padding:6px 64px 0 0;border-top:1px solid rgba(255,255,255,.26);font-size:12px;color:#fff;opacity:.92;line-height:1.35}
+.kpi.kg .note b,.kpi.kg .label b,.kpi.kg .note span,.kpi.kg .value span,.kpi.kg .value small{color:#fff!important}
+.kpi.kg .note .muted,.kpi.kg .muted{color:rgba(255,255,255,.85)!important}
+.kpi.kg .dot{display:none}
+.kpi.kg .meter{background:rgba(255,255,255,.28);max-width:none;order:4;margin-top:8px}.kpi.kg .meter i{background:#fff!important}
+.kpi.kg .target{color:#fff;opacity:.92;align-items:flex-start;max-width:none;order:4}
+.kpi.kg .delta{background:rgba(255,255,255,.22);color:#fff}.kpi.kg .delta.good,.kpi.kg .delta.bad,.kpi.kg .delta.flat{color:#fff;background:rgba(255,255,255,.22)}
+.kpi.kg .spark{order:4}.kpi.kg .spark *{stroke:#fff!important;fill:none}
+.kpi.kg .badge{background:rgba(255,255,255,.22);color:#fff}
+.kpi.kg a{color:#fff;text-decoration:underline}
+.kpi.kg .btn{order:5;align-self:flex-start;background:#fff;color:#0f1720;border-color:#fff}
+.kpi.kg.clickable:hover{transform:translateY(-3px);filter:brightness(1.06);box-shadow:0 12px 28px rgba(15,23,32,.22)}
+.kpi.kg[data-zrcat].on,.kpi.kg[data-gsniv].on{outline:3px solid #fff;outline-offset:-4px}
+.kpi.kg.kg-red{background:linear-gradient(135deg,#b91c1c 0%,#f87171 100%)}
+.kpi.kg.kg-orange{background:linear-gradient(135deg,#ea580c 0%,#fb923c 100%)}
+.kpi.kg.kg-green{background:linear-gradient(135deg,#15803d 0%,#4ade80 100%)}
+.kpi.kg.kg-teal{background:linear-gradient(135deg,#0f766e 0%,#5eead4 100%)}
+.kpi.kg.kg-blue{background:linear-gradient(135deg,#2563eb 0%,#60a5fa 100%)}
+.kpi.kg.kg-purple{background:linear-gradient(135deg,#6d28d9 0%,#a78bfa 100%)}
+.kpi.kg.kg-slate{background:linear-gradient(135deg,#334155 0%,#64748b 100%)}
+:root[data-theme="dark"] .kpi.kg{box-shadow:0 8px 22px rgba(0,0,0,.4)}
+@media print{.kpi.kg{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
