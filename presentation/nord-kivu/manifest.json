@@ -4,7 +4,7 @@
  "nom": "Province : Nord Kivu",
  "court": "Nord Kivu",
  "date": "2026-12-16",
- "genere_le": "2026-12-17 18:22",
+ "genere_le": "2026-12-18 05:26",
  "pptx": "Presentation_Reunion_Nord_Kivu_20261216.pptx",
  "diapositives": 28,
  "slides": [
@@ -26,8 +26,8 @@
     "02c_tendances_MUTWANGA",
     "02c_tendances_MUSIENENE",
     "02c_tendances_MABALAKO",
-    "02c_tendances_KALUNGUTA",
     "02c_tendances_VUHOVI",
+    "02c_tendances_KALUNGUTA",
     "02c_tendances_MASEREKA",
     "02c_tendances_KYONDO",
     "02c_tendances_LUBERO",
@@ -117,13 +117,13 @@
    "fichier": "02c_tendances_MABALAKO.png",
    "titre": "Tendances, ZS Mabalako"
   },
-  "02c_tendances_KALUNGUTA": {
-   "fichier": "02c_tendances_KALUNGUTA.png",
-   "titre": "Tendances, ZS Kalunguta"
-  },
   "02c_tendances_VUHOVI": {
    "fichier": "02c_tendances_VUHOVI.png",
    "titre": "Tendances, ZS Vuhovi"
+  },
+  "02c_tendances_KALUNGUTA": {
+   "fichier": "02c_tendances_KALUNGUTA.png",
+   "titre": "Tendances, ZS Kalunguta"
   },
   "02c_tendances_MASEREKA": {
    "fichier": "02c_tendances_MASEREKA.png",
@@ -163,7 +163,7 @@
   },
   "04_cas_du_jour": {
    "fichier": "04_cas_du_jour.png",
-   "titre": "Répartition des 17 nouveaux cas par zone de santé"
+   "titre": "Répartition des 20 nouveaux cas par zone de santé"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -175,7 +175,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 502 alertes"
+   "titre": "Sources des alertes du jour, 532 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
