@@ -119,7 +119,11 @@
     if (opt.shade && opt.shade.from !== undefined && opt.shade.from !== null && opt.shade.from < n) {
       const x0 = m.l + opt.shade.from * bw, x1 = m.l + ((opt.shade.to ?? n - 1) + 1) * bw;
       el("rect", { x: x0, y: m.t, width: Math.max(0, x1 - x0), height: ph, fill: col(opt.shade.color || "--line"), "fill-opacity": .45 }, svg);
-      if (opt.shade.label) { const t = el("text", { x: x0 + 4, y: m.t + 11, fill: col("--muted"), "font-size": 11 }, svg); t.textContent = opt.shade.label; }
+      if (opt.shade.label) {
+        // libellé à gauche de la zone grisée si elle est étroite (il resterait sinon coupé au bord droit du graphique)
+        const est = opt.shade.label.length * 6.2, right = m.l + pw, fits = x0 + 4 + est <= right;
+        const t = el("text", { x: fits ? x0 + 4 : Math.min(right, x1) - 4, y: m.t + 11, fill: col("--muted"), "font-size": 11, "text-anchor": fits ? "start" : "end" }, svg); t.textContent = opt.shade.label;
+      }
     }
     // bandes multiples (éventail de projections)
     (opt.bands || []).forEach(b => {
