@@ -70,7 +70,9 @@
   /* parties découpées (data/<nom>.js) : « window.DASHBOARD_PARTS = window.DASHBOARD_PARTS || {}; window.DASHBOARD_PARTS["nom"] = {…}; »
      — l'objet utile commence après l'affectation nommée (le premier « { » du fichier est celui de « || {} ») */
   const parsePart = (buf, nm) => { const t = dec.decode(buf); const i = t.indexOf('DASHBOARD_PARTS["' + nm + '"]'); const j = t.indexOf("{", i < 0 ? 0 : i); return JSON.parse(t.slice(j, t.lastIndexOf("}") + 1)); };
-  const loadScripts = list => list.forEach(src => { const s = document.createElement("script"); s.src = src; s.async = false; document.body.appendChild(s); });
+  // version de publication (site-config.js) ajoutée aux adresses des scripts : les navigateurs rechargent la nouvelle version après chaque envoi
+  const VER = (window.HUB_STATIC && window.HUB_STATIC.version) ? "?v=" + encodeURIComponent(window.HUB_STATIC.version) : "";
+  const loadScripts = list => list.forEach(src => { const s = document.createElement("script"); s.src = src + VER; s.async = false; document.body.appendChild(s); });
 
   /* fichiers téléchargeables et images (rapports, cartes, présentations) : déchiffrés à la demande */
   const MIME = { pdf: "application/pdf", png: "image/png", pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation", xlsx: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", jpg: "image/jpeg", jpeg: "image/jpeg" };
@@ -104,7 +106,7 @@
       if (!per) { let f = []; try { f = JSON.parse(sessionStorage.getItem("hub-parts") || "[]"); } catch (e) { f = []; }
         const parts = (window.DASHBOARD_DATA.meta || {}).parts || {};
         for (const nm of f) { if (!parts[nm]) continue; try { Object.assign(window.DASHBOARD_DATA, parsePart(await fetchPlain("data/" + nm + ".js"), nm)); } catch (e) { console.warn("partie", nm, e); window.HUB_PARTS_ECHEC = (window.HUB_PARTS_ECHEC || []).concat(nm); } } }
-      loadScripts(["i18n.js", "i18n_en.js", "charts.js", "xlsx.js", "outil.js", "app.js"]);
+      loadScripts(["i18n.js", "i18n_en.js", "charts.js", "xlsx.js", "courbes-svg.js", "courbes-core.js", "courbes-multi.js", "outil.js", "courbes.js", "app.js"]);   // même ordre que dashboard/index.html (menu « Courbes épidémiologiques » inclus, 2026-12-21)
     } catch (e) {
       if (e && e.cle) { toLogin("La version en ligne a été mise à jour : reconnectez-vous."); return; }
       const c = document.getElementById("content"); if (c) c.innerHTML = `<div class="empty">${(e && e.message) || "Chargement impossible."}</div>`;
