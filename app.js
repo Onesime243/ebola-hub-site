@@ -137,11 +137,14 @@
     { id: "upload", t: "Charger les données", g: "Admin", i: "M5 20h14v-2H5zm7-16-5 5h3v6h4V9h3z", priv: true, role: "analyste" },
     { id: "comptes", t: "Admin : comptes et accès", g: "Admin", i: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4 0-8 2-8 5v1h16v-1c0-3-4-5-8-5z", priv: true, role: "admin" },
     { id: "publication", t: "Publication en ligne", g: "Admin", i: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a15 15 0 0 0-1.3-3.9A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8 8 0 0 1 0-4h3.4a16 16 0 0 0 0 4zm.8 2h3a15 15 0 0 0 1.3 3.9A8 8 0 0 1 5.1 16zm3-8h-3a8 8 0 0 1 4.3-3.9A15 15 0 0 0 8.1 8zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14 14 0 0 1 0-4h4.6a14 14 0 0 1 0 4zm.3 5.9a15 15 0 0 0 1.3-3.9h3a8 8 0 0 1-4.3 3.9zm1.7-5.9a16 16 0 0 0 0-4h3.4a8 8 0 0 1 0 4z", priv: true, role: "admin" },
+    ...((window.HubCourbes && window.HubCourbes.TABS) || []),   // menu « Courbes épidémiologiques » (courbes.js, 2026-12-21)
   ].filter(t => !(isPublic && t.priv && !(pubParcours && PARCOURS_TABS.has(t.id))))
    .filter(t => !t.role || !O || !(window.HUB_USER) || O.can(t.role));
 
   function readHash() {
-    const h = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
+    const raw = decodeURIComponent(location.hash.replace(/^#\/?/, "")), qi = raw.indexOf("?");
+    const h = (qi < 0 ? raw : raw.slice(0, qi)).split("/");
+    if (qi >= 0 && h[0].startsWith("crb-") && window.HubCourbes) window.HubCourbes.fromQuery(raw.slice(qi + 1));   // filtres du menu Courbes
     if (h[0] === "lab2") { S.tab = "labs"; S.labTab = "ct"; return; }   // ancien menu « Laboratoire (Ct, délais) », fusionné dans Laboratoires
     if (h[0] && TABS.some(t => t.id === h[0])) S.tab = h[0];
     if (S.tab === "journey" && h[1]) S.caseKey = h[1];
@@ -151,7 +154,7 @@
     S.tab = tab;
     if (tab === "journey" && param !== undefined) { S.caseKey = param; S.nodeSel = ""; }
     if (tab === "chains" && param !== undefined) S.chain = param;
-    const h = "#/" + tab + (param ? "/" + encodeURIComponent(param) : "");
+    const h = "#/" + tab + (param ? "/" + encodeURIComponent(param) : "") + (tab.startsWith("crb-") && window.HubCourbes ? window.HubCourbes.query() : "");
     if (location.hash !== h) history.pushState(null, "", h);
     render(); window.scrollTo({ top: 0 });
   }
@@ -4536,7 +4539,7 @@
     followup: () => `<div class="notice"><b>${T("Cibles")} :</b> ${T("≥ 95 % des contacts vus chaque jour, ≥ 80 % des nouveaux cas déjà listés comme contacts, 0 contact perdu de vue depuis plus de 3 jours. Les cellules colorées du tableau indiquent l’écart à la cible.")}</div>`
   };
   /* ---- parties du jeu de données chargées à la demande ---- */
-  const PARTS_FOR = { index: "parcours", journey: "parcours", recon: "parcours", chains: "parcours", vaccycles: "parcours", followup: "parcours", superspreading: "parcours", rings: "parcours", forecast: "previsions", indicateurs: "indicateurs" };
+  const PARTS_FOR = { "crb-syn": "parcours", "crb-multi": "parcours", "crb-trans": "parcours", "crb-surv": "parcours", "crb-spat": "parcours", "crb-grav": "parcours", "crb-prev": "parcours", "crb-interv": "parcours", "crb-adv": "parcours", index: "parcours", journey: "parcours", recon: "parcours", chains: "parcours", vaccycles: "parcours", followup: "parcours", superspreading: "parcours", rings: "parcours", forecast: "previsions", indicateurs: "indicateurs" };
   function partMissing(tab) { const need = PARTS_FOR[tab]; if (!need) return null; const keys = ((D.meta && D.meta.parts) || {})[need]; if (!keys) return null; return keys.some(k => !(k in D)) ? need : null; }
   function loadPart(name) {
     let f = []; try { f = JSON.parse(sessionStorage.getItem("hub-parts") || "[]"); } catch (e) { f = []; }
@@ -4577,7 +4580,7 @@
       if (help) help.dataset.subfold = "1"; else tools.insertAdjacentHTML("afterbegin", `<button class="btn sm help-btn" type="button" data-subfold="1" title="${T("Explication")}">ⓘ</button>`);
     });
     /* notices et notes longues : deux lignes puis « Lire la suite » */
-    $$("#content .notice, #content p.small, #content div.small, #content .ap-part, #content .map-cap, #content .interp, #content .method-box, #content .help-box").forEach(el => {
+    $$("#content .notice, #content p.small, #content div.small, #content .ap-part, #content .map-cap, #content .interp, #content .method-box, #content .help-box").filter(el => !el.classList.contains("no-clamp")).forEach(el => {
       if (el.dataset.txt || el.closest(".clamp, .prose-block, .prose-panel, .kpi")) return; el.dataset.txt = "1";
       if ((el.textContent || "").trim().length < TXT_CLAMP_MIN || el.querySelector("button,select,input")) return;
       el.classList.add("clamp");
@@ -5061,6 +5064,13 @@
     </div>`;
   }
   const VIEWS = { "sei-metho": [seiMethoView], "sei-param": [seiParamView, seiParamCharts], "sei-proj": [seiProjView, seiProjCharts], "sei-ctrl": [seiCtrlView, seiCtrlCharts], "tend-synthese": [tendSyntheseView], "tend-carte": [tendCarteView, tendCarteCharts], signaux: [signauxView], briefing: [briefingView, briefingCharts], incident: [imView, imCharts], pilotage: [pilotageView, pilotageCharts], overview: [overview, overviewCharts], territories: [territories, territoriesCharts], followup: [followup, followupCharts], index: [indexView, indexCharts], journey: [journey, journeyCharts], chains: [chainsView, chainsCharts], recon: [reconView, reconCharts], dynamics: [dynamicsView, dynamicsCharts], children: [kidsView, kidsCharts], vaccycles: [vcView, vcCharts], superspreading: [superView, superCharts], resurgence: [resurgenceView, resurgenceCharts], labs: [labsAllView, labsAllCharts], nowcast: [nowcastView, nowcastCharts], forecast: [forecastView, forecastCharts], tendances: [trendView, trendCharts], priority: [priorityView], rtm: [rtmView, rtmCharts], riskzones: [riskZonesView, riskZonesCharts], spatialrisk: [gsView, gsCharts], analysepath: [apView], pathcalc: [phView], rings: [ringsView, ringsCharts], alerts: [alertsView, alertsCharts], eds: [edsView, edsCharts], decescom: [decesComView, decesComCharts], clinic: [clinicView, clinicCharts], pec: [pecView, pecCharts], fusion: [fusionView], maps: [mapsView], ops: [opsView, opsCharts], ppl: [pplView, pplCharts], situation: [sitView], upload: [O.uploadView, O.uploadWire], presentation: [O.presView, O.presWire], indicateurs: [() => O.indView(D), O.indWire], comptes: [O.comptesView, O.comptesWire], publication: [O.pubView, O.pubWire], quality: [qualityView], method: [methodView], terms: [termsView] };
+  /* menu « Courbes épidémiologiques » (2026-12-21) : le module reçoit les aides du tableau de bord et fournit ses huit vues */
+  if (window.HubCourbes) {
+    try {
+      window.HubCourbes.install({ D, S, T, nf, pc, dfmt, dshort, days, addDays, weekStart, norm, col, esc, $, $$, panel, kpi, kpig, kpi2, table, legend, gsProse, render: () => render(), go, PER, REF, isPublic, Ch, lang: () => lang });
+      Object.assign(VIEWS, window.HubCourbes.views());
+    } catch (e) { console.error("Courbes épidémiologiques : installation impossible", e); }
+  }
   /* Menu latéral en blocs dépliables : un bloc par thème, le bloc de la page ouverte est toujours déplié ;
      les blocs ouverts par l'utilisateur sont mémorisés (navigateur). */
   const NAV_G = {
