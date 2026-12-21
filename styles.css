@@ -981,3 +981,66 @@ details.menu-rapport.gauche .menu-rapport-liste{right:auto;left:0}
 :root.explications .clamp-btn,:root.explications .fold-btn,:root.explications [data-subfold]:not([data-help]){display:none}
 #textes-toggle.on{color:var(--accent);font-weight:700}
 @media print{.clamp{max-height:none}.clamp::after,.clamp-btn{display:none}.panel-head p.sub-fold{display:block}.prose-block.folded>*{display:block}}
+
+/* ===== Menu « Courbes épidémiologiques » (2026-12-21) ===== */
+.crb-bar{padding:12px 14px 10px}
+.crb-bar .crb-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end}
+.crb-bar .field{min-width:120px}.crb-bar .field select,.crb-bar .field input{font-size:12.5px;padding:5px 7px;border:1px solid var(--line-2);border-radius:8px;background:var(--surface);color:var(--ink)}
+.crb-bar .field.crb-search{flex:1 1 220px}.crb-bar .field.crb-search input{width:100%}
+.crb-bar .crb-btns{display:flex;gap:6px}
+.crb-scope{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.3px;color:var(--ink-2);line-height:1.5}
+.crb-scope b{color:var(--ink)}
+.crb-kpis{margin:12px 0}
+.crb-h{font-size:15px;margin:16px 0 8px;color:var(--ink)}
+.crb-grid{align-items:start}
+.crb-grid .crb-wide{grid-column:1 / -1}
+.crb-panel .crb-extra:empty,.crb-panel .crb-status:empty{display:none}
+.crb-opts{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:12px;color:var(--muted);margin:0 0 8px}
+.crb-opts > span{font-weight:600;letter-spacing:.02em}
+.crb-opts select,.crb-opts input[type=date]{font-size:12.5px;padding:4px 7px;border:1px solid var(--line-2);border-radius:8px;background:var(--surface);color:var(--ink)}
+.crb-opts input[type=range]{flex:1 1 160px;min-width:120px;accent-color:#C0392B}
+.crb-fc .crb-chip{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink);font-size:12.5px}
+.crb-fc .crb-chip small{color:var(--muted)}
+.crb-status{font-size:12px;padding:6px 10px;border-radius:8px;margin-bottom:8px}
+.crb-status.partiel{background:#fff6e5;color:#8a5a00;border:1px solid #f1d7a6}
+.crb-ins{text-align:left;line-height:1.5}
+.crb-ins b{color:var(--critical)}
+.crb-lect{margin-top:10px}
+.crb-meth{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--surface-2);border-left:3px solid #193453;font-size:12.5px;color:var(--ink-2);line-height:1.5}
+.crb-meth b{color:var(--ink)}.crb-meth p{margin:6px 0 0}
+.crb-svg svg{display:block;max-width:100%}
+.crb-two > div + div{margin-top:6px}
+.crb-risk{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:6px}
+.crb-risk th,.crb-risk td{padding:3px 6px;text-align:right;border-top:1px solid var(--line)}
+.crb-risk th:first-child,.crb-risk td:first-child{text-align:left}
+.crb-risk td i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.crb-fav.on{color:#D97706}
+.crb-etat{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;background:var(--surface-2);color:var(--muted)}
+.crb-etat.ok{background:#e6f4ee;color:#16866C}.crb-etat.partiel{background:#fff6e5;color:#b46a00}.crb-etat.insuffisant{background:#fbe9e7;color:#C0392B}
+/* plein écran d'un graphique */
+body.crb-fullscreen{overflow:hidden}
+.crb-panel.crb-full{position:fixed;inset:12px;z-index:900;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.35);margin:0}
+.crb-panel.crb-full .crb-chart svg{min-height:55vh}
+@media (max-width:860px){.crb-bar .crb-row{gap:8px}.crb-bar .field{min-width:46%}.crb-kpis{grid-template-columns:1fr 1fr}}
+@media print{.crb-bar .crb-row,.crb-fav,[data-crbmeth],[data-crbfull]{display:none!important}.crb-meth{display:block!important}}
+[data-theme="dark"] .crb-status.partiel{background:#3a2d12;color:#f0c674;border-color:#5b4a1e}
+[data-theme="dark"] .crb-etat.ok{background:#15362a;color:#6fd3a9}[data-theme="dark"] .crb-etat.insuffisant{background:#3d1f1b;color:#f08a7a}
+
+/* Courbes épidémiologiques : jamais de tracé hors du cadre du graphique */
+.crb-chart > svg, .crb-svg { overflow: hidden; }
+
+/* Courbes par territoire (petits multiples) */
+.crb-mini-grid{display:grid;gap:14px;align-items:start;margin-top:14px}
+.crb-mini-grid.cols1{grid-template-columns:1fr}.crb-mini-grid.cols2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.crb-mini-grid.cols3{grid-template-columns:repeat(3,minmax(0,1fr))}.crb-mini-grid.cols4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1200px){.crb-mini-grid.cols3,.crb-mini-grid.cols4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.crb-mini-grid{grid-template-columns:1fr !important}}
+.crb-mini{background:var(--surface,#fff);border:1px solid var(--line,#e5e7eb);border-radius:12px;padding:8px 10px 10px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.crb-mini-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}
+.crb-mini-sel{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted,#6b7280);cursor:pointer}
+.crb-mini-svg svg{width:100%;height:auto;display:block;border-radius:6px}
+.crb-mini-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px;font-size:13px}
+.crb-mini-opts .field{min-width:0}
+.crb-mini-help{font-size:12px;margin:8px 0 0}
+html.dark .crb-mini-svg svg{filter:none}
+@media print{.crb-mini-head{display:none}.crb-mini{break-inside:avoid}}
