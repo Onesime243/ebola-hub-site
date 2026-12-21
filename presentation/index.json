@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "genere_le": "2026-12-21 14:21",
+ "date": "2026-12-21",
+ "genere_le": "2026-12-21 16:22",
  "niveaux": [
   {
    "code": "national",
@@ -279,8 +279,8 @@
     "02c_tendances_KALUNGUTA",
     "02c_tendances_VUHOVI",
     "02c_tendances_MASEREKA",
-    "02c_tendances_KYONDO",
     "02c_tendances_LUBERO",
+    "02c_tendances_KYONDO",
     "02c_tendances_BIENA",
     "02c_tendances_KAYNA",
     "02c_tendances_ALIMBONGO",
@@ -324,8 +324,8 @@
       "02c_tendances_KALUNGUTA",
       "02c_tendances_VUHOVI",
       "02c_tendances_MASEREKA",
-      "02c_tendances_KYONDO",
       "02c_tendances_LUBERO",
+      "02c_tendances_KYONDO",
       "02c_tendances_BIENA",
       "02c_tendances_KAYNA",
       "02c_tendances_ALIMBONGO",
@@ -665,9 +665,7 @@
     "08_alertes_sources",
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites"
+    "08_alertes_tendance"
    ],
    "slides": [
     {
@@ -705,9 +703,7 @@
       "07b_alertes_comparatif_3j",
       "08_alertes_sources",
       "08b_alertes_sources_3j",
-      "08_alertes_tendance",
-      "09_alertes_unites",
-      "09b_alertes_sources_unites"
+      "08_alertes_tendance"
      ]
     }
    ]
@@ -792,9 +788,7 @@
     "08_alertes_sources",
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites"
+    "08_alertes_tendance"
    ],
    "slides": [
     {
@@ -831,9 +825,7 @@
       "07b_alertes_comparatif_3j",
       "08_alertes_sources",
       "08b_alertes_sources_3j",
-      "08_alertes_tendance",
-      "09_alertes_unites",
-      "09b_alertes_sources_unites"
+      "08_alertes_tendance"
      ]
     }
    ]
