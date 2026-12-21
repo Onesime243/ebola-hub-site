@@ -4,7 +4,7 @@
  "nom": "Province : Ituri",
  "court": "Ituri",
  "date": "2026-12-20",
- "genere_le": "2026-12-21 16:22",
+ "genere_le": "2026-12-21 18:30",
  "pptx": "Presentation_Reunion_Ituri_20261220.pptx",
  "diapositives": 39,
  "slides": [
@@ -254,7 +254,7 @@
   },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts, SitRep n° 218 du 18 décembre 2026"
+   "titre": "Situation du suivi des contacts, SitRep n° 219 du 19 décembre 2026"
   },
   "12_contacts_tendance": {
    "fichier": "12_contacts_tendance.png",
