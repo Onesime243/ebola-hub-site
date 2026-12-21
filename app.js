@@ -61,6 +61,7 @@
   const isPublic = !!(D.meta && D.meta.public_safe);
   const pubParcours = isPublic && !!D.meta.public_parcours;   // site public avec parcours pseudonymisés (ID + initiales)
   const PARCOURS_TABS = new Set(["index", "journey", "recon"]);
+  const PUBLIC_HIDDEN_GROUPS = new Set(["Admin", "PEC"]);   // menus réservés à l’outil local : jamais affichés sur le site public (2026-12-21)
   /* ---- Générations du réseau de contact tracing : 1 = cas index + ses contacts ; 2 = au moins un contact devenu cas
          ayant lui-même des contacts listés ; etc. ---- */
   const strongLink = x => x.lk && (x.lkc === "Certain" || x.lkc === "Probable") && x.st !== "Doublon";
@@ -138,7 +139,7 @@
     { id: "comptes", t: "Admin : comptes et accès", g: "Admin", i: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4 0-8 2-8 5v1h16v-1c0-3-4-5-8-5z", priv: true, role: "admin" },
     { id: "publication", t: "Publication en ligne", g: "Admin", i: "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a15 15 0 0 0-1.3-3.9A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8 8 0 0 1 0-4h3.4a16 16 0 0 0 0 4zm.8 2h3a15 15 0 0 0 1.3 3.9A8 8 0 0 1 5.1 16zm3-8h-3a8 8 0 0 1 4.3-3.9A15 15 0 0 0 8.1 8zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14 14 0 0 1 0-4h4.6a14 14 0 0 1 0 4zm.3 5.9a15 15 0 0 0 1.3-3.9h3a8 8 0 0 1-4.3 3.9zm1.7-5.9a16 16 0 0 0 0-4h3.4a8 8 0 0 1 0 4z", priv: true, role: "admin" },
     ...((window.HubCourbes && window.HubCourbes.TABS) || []),   // menu « Courbes épidémiologiques » (courbes.js, 2026-12-21)
-  ].filter(t => !(isPublic && t.priv && !(pubParcours && PARCOURS_TABS.has(t.id))))
+  ].filter(t => !(isPublic && PUBLIC_HIDDEN_GROUPS.has(t.g))).filter(t => !(isPublic && t.priv && !(pubParcours && PARCOURS_TABS.has(t.id))))
    .filter(t => !t.role || !O || !(window.HUB_USER) || O.can(t.role));
 
   function readHash() {
@@ -151,6 +152,7 @@
     if (S.tab === "chains" && h[1]) S.chain = h[1];
   }
   function go(tab, param) {
+    if (isPublic && !TABS.some(t => t.id === tab) && tab !== "briefing") tab = "briefing";   // vue absente du site public (menus Admin / PEC) : retour à l’accueil
     S.tab = tab;
     if (tab === "journey" && param !== undefined) { S.caseKey = param; S.nodeSel = ""; }
     if (tab === "chains" && param !== undefined) S.chain = param;
