@@ -4,7 +4,7 @@
  "nom": "Province : Tshopo",
  "court": "Tshopo",
  "date": "2026-12-21",
- "genere_le": "2026-12-21 21:33",
+ "genere_le": "2026-12-22 12:31",
  "pptx": "Presentation_Reunion_Tshopo_20261221.pptx",
  "diapositives": 18,
  "slides": [
@@ -120,7 +120,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 147 alertes"
+   "titre": "Sources des alertes du jour, 148 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
