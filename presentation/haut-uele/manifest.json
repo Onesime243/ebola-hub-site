@@ -3,9 +3,9 @@
  "niveau": "province",
  "nom": "Province : Haut Uele",
  "court": "Haut Uele",
- "date": "2026-12-22",
- "genere_le": "2026-12-23 09:22",
- "pptx": "Presentation_Reunion_Haut_Uele_20261222.pptx",
+ "date": "2026-12-02",
+ "genere_le": "2026-12-23 19:05",
+ "pptx": "Presentation_Reunion_Haut_Uele_20261202.pptx",
  "diapositives": 19,
  "slides": [
   {
@@ -43,15 +43,13 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-12-22",
+   "date": "2026-11-19",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
     "08_alertes_sources",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites"
+    "08_alertes_tendance"
    ]
   },
   {
@@ -63,13 +61,13 @@
     "13_contacts_suivre_vus",
     "14_tableau_contacts"
    ],
-   "date": "2026-12-22"
+   "date": "2026-10-09"
   }
  ],
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 22 décembre 2026, Province : Haut Uele"
+   "titre": "Situation de la MVE au 2 décembre 2026, Province : Haut Uele"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -113,7 +111,7 @@
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 22 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 2 décembre 2026"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -121,11 +119,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 22 décembre 2026"
+   "titre": "Situation des alertes au 19 novembre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 26 alertes"
+   "titre": "Sources des alertes du jour, 8 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
@@ -138,14 +136,6 @@
   "08_alertes_tendance": {
    "fichier": "08_alertes_tendance.png",
    "titre": "Alertes notifiées par jour (14 jours)"
-  },
-  "09_alertes_unites": {
-   "fichier": "09_alertes_unites.png",
-   "titre": "Alertes du jour par zone de santé"
-  },
-  "09b_alertes_sources_unites": {
-   "fichier": "09b_alertes_sources_unites.png",
-   "titre": "Sources des alertes du jour par zone de santé"
   },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",

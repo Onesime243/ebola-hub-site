@@ -1,15 +1,15 @@
 {
- "date": "2026-12-22",
- "genere_le": "2026-12-23 09:22",
+ "date": "2026-12-02",
+ "genere_le": "2026-12-23 19:05",
  "niveaux": [
   {
    "code": "national",
    "niveau": "national",
    "nom": "Niveau national : RDC",
    "court": "RDC",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_National_20261222.pptx",
-   "diapositives": 22,
+   "date": "2026-12-02",
+   "pptx": "Presentation_Reunion_National_20261202.pptx",
+   "diapositives": 19,
    "images": [
     "01_indicateurs_cumul",
     "02_courbe_hebdomadaire",
@@ -19,11 +19,7 @@
     "02c_tendances_HAUTUELE",
     "02c_tendances_TSHOPO",
     "02c_tendances_BASUELE",
-    "02c_tendances_NORDUBANGI",
-    "02c_tendances_SUDKIVU",
-    "02c_tendances_SUDUBANGI",
     "03_indicateurs_jour",
-    "04_cas_du_jour",
     "05_jours_sans_cas",
     "06_carte",
     "06_carte_21j",
@@ -59,17 +55,13 @@
       "02c_tendances_NORDKIVU",
       "02c_tendances_HAUTUELE",
       "02c_tendances_TSHOPO",
-      "02c_tendances_BASUELE",
-      "02c_tendances_NORDUBANGI",
-      "02c_tendances_SUDKIVU",
-      "02c_tendances_SUDUBANGI"
+      "02c_tendances_BASUELE"
      ]
     },
     {
      "titre": "Situation du jour",
      "images": [
-      "03_indicateurs_jour",
-      "04_cas_du_jour"
+      "03_indicateurs_jour"
      ]
     },
     {
@@ -87,7 +79,7 @@
     },
     {
      "titre": "Alertes",
-     "date": "2026-12-22",
+     "date": "2026-12-02",
      "images": [
       "07_indicateurs_alertes",
       "07b_alertes_comparatif_3j",
@@ -107,7 +99,7 @@
       "13_contacts_suivre_vus",
       "14_tableau_contacts"
      ],
-     "date": "2026-12-22"
+     "date": "2026-10-09"
     },
     {
      "titre": "Laboratoire",
@@ -116,7 +108,7 @@
       "16_labo_resultats",
       "17_labo_positivite"
      ],
-     "date": "2026-12-22"
+     "date": "2026-12-02"
     }
    ]
   },
@@ -125,8 +117,8 @@
    "niveau": "province",
    "nom": "Province : Ituri",
    "court": "Ituri",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Ituri_20261222.pptx",
+   "date": "2026-12-02",
+   "pptx": "Presentation_Reunion_Ituri_20261202.pptx",
    "diapositives": 39,
    "images": [
     "01_indicateurs_cumul",
@@ -135,33 +127,32 @@
     "02c_tendances_BUNIA",
     "02c_tendances_RWAMPARA",
     "02c_tendances_NIZI",
+    "02c_tendances_MANGALA",
     "02c_tendances_MANDIMA",
     "02c_tendances_MONGBWALU",
-    "02c_tendances_MANGALA",
     "02c_tendances_NIANIA",
-    "02c_tendances_LITA",
     "02c_tendances_BAMBU",
-    "02c_tendances_MAMBASA",
+    "02c_tendances_LITA",
     "02c_tendances_KOMANDA",
-    "02c_tendances_NYANKUNDE",
-    "02c_tendances_FATAKI",
     "02c_tendances_TCHOMIA",
+    "02c_tendances_FATAKI",
+    "02c_tendances_MAMBASA",
     "02c_tendances_LOLWA",
-    "02c_tendances_KILO",
+    "02c_tendances_NYANKUNDE",
     "02c_tendances_DAMAS",
+    "02c_tendances_KILO",
+    "02c_tendances_DRODRO",
     "02c_tendances_RIMBA",
     "02c_tendances_ARU",
-    "02c_tendances_DRODRO",
-    "02c_tendances_LOGO",
-    "02c_tendances_ARIWARA",
-    "02c_tendances_AUNGBA",
-    "02c_tendances_ADJA",
     "02c_tendances_GETY",
-    "02c_tendances_KAMBALA",
-    "02c_tendances_MAHAGI",
+    "02c_tendances_LOGO",
+    "02c_tendances_AUNGBA",
     "02c_tendances_BOGA",
+    "02c_tendances_KAMBALA",
+    "02c_tendances_ADJA",
+    "02c_tendances_ARIWARA",
+    "02c_tendances_MAHAGI",
     "03_indicateurs_jour",
-    "04_cas_du_jour",
     "05_jours_sans_cas",
     "07_indicateurs_alertes",
     "08_alertes_sources",
@@ -191,38 +182,37 @@
       "02c_tendances_BUNIA",
       "02c_tendances_RWAMPARA",
       "02c_tendances_NIZI",
+      "02c_tendances_MANGALA",
       "02c_tendances_MANDIMA",
       "02c_tendances_MONGBWALU",
-      "02c_tendances_MANGALA",
       "02c_tendances_NIANIA",
-      "02c_tendances_LITA",
       "02c_tendances_BAMBU",
-      "02c_tendances_MAMBASA",
+      "02c_tendances_LITA",
       "02c_tendances_KOMANDA",
-      "02c_tendances_NYANKUNDE",
-      "02c_tendances_FATAKI",
       "02c_tendances_TCHOMIA",
+      "02c_tendances_FATAKI",
+      "02c_tendances_MAMBASA",
       "02c_tendances_LOLWA",
-      "02c_tendances_KILO",
+      "02c_tendances_NYANKUNDE",
       "02c_tendances_DAMAS",
+      "02c_tendances_KILO",
+      "02c_tendances_DRODRO",
       "02c_tendances_RIMBA",
       "02c_tendances_ARU",
-      "02c_tendances_DRODRO",
-      "02c_tendances_LOGO",
-      "02c_tendances_ARIWARA",
-      "02c_tendances_AUNGBA",
-      "02c_tendances_ADJA",
       "02c_tendances_GETY",
+      "02c_tendances_LOGO",
+      "02c_tendances_AUNGBA",
+      "02c_tendances_BOGA",
       "02c_tendances_KAMBALA",
-      "02c_tendances_MAHAGI",
-      "02c_tendances_BOGA"
+      "02c_tendances_ADJA",
+      "02c_tendances_ARIWARA",
+      "02c_tendances_MAHAGI"
      ]
     },
     {
      "titre": "Situation du jour",
      "images": [
-      "03_indicateurs_jour",
-      "04_cas_du_jour"
+      "03_indicateurs_jour"
      ]
     },
     {
@@ -233,7 +223,7 @@
     },
     {
      "titre": "Alertes",
-     "date": "2026-12-22",
+     "date": "2026-12-02",
      "images": [
       "07_indicateurs_alertes",
       "07b_alertes_comparatif_3j",
@@ -253,7 +243,7 @@
       "13_contacts_suivre_vus",
       "14_tableau_contacts"
      ],
-     "date": "2026-12-22"
+     "date": "2026-10-09"
     }
    ]
   },
@@ -262,32 +252,27 @@
    "niveau": "province",
    "nom": "Province : Nord Kivu",
    "court": "Nord Kivu",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Nord_Kivu_20261222.pptx",
-   "diapositives": 28,
+   "date": "2026-12-02",
+   "pptx": "Presentation_Reunion_Nord_Kivu_20261202.pptx",
+   "diapositives": 24,
    "images": [
     "01_indicateurs_cumul",
     "02_courbe_hebdomadaire",
     "02b_tendances",
-    "02c_tendances_BENI",
     "02c_tendances_KATWA",
+    "02c_tendances_BENI",
+    "02c_tendances_MUSIENENE",
     "02c_tendances_BUTEMBO",
     "02c_tendances_OICHA",
     "02c_tendances_MUTWANGA",
-    "02c_tendances_MUSIENENE",
     "02c_tendances_MABALAKO",
-    "02c_tendances_KALUNGUTA",
+    "02c_tendances_LUBERO",
+    "02c_tendances_KYONDO",
     "02c_tendances_VUHOVI",
     "02c_tendances_MASEREKA",
-    "02c_tendances_KYONDO",
-    "02c_tendances_LUBERO",
     "02c_tendances_BIENA",
-    "02c_tendances_KAYNA",
     "02c_tendances_ALIMBONGO",
-    "02c_tendances_MANGUREDJIPA",
-    "02c_tendances_GOMA",
     "03_indicateurs_jour",
-    "04_cas_du_jour",
     "05_jours_sans_cas",
     "07_indicateurs_alertes",
     "08_alertes_sources",
@@ -314,30 +299,25 @@
      "titre": "Tendances des cas confirmés et décès",
      "images": [
       "02b_tendances",
-      "02c_tendances_BENI",
       "02c_tendances_KATWA",
+      "02c_tendances_BENI",
+      "02c_tendances_MUSIENENE",
       "02c_tendances_BUTEMBO",
       "02c_tendances_OICHA",
       "02c_tendances_MUTWANGA",
-      "02c_tendances_MUSIENENE",
       "02c_tendances_MABALAKO",
-      "02c_tendances_KALUNGUTA",
+      "02c_tendances_LUBERO",
+      "02c_tendances_KYONDO",
       "02c_tendances_VUHOVI",
       "02c_tendances_MASEREKA",
-      "02c_tendances_KYONDO",
-      "02c_tendances_LUBERO",
       "02c_tendances_BIENA",
-      "02c_tendances_KAYNA",
-      "02c_tendances_ALIMBONGO",
-      "02c_tendances_MANGUREDJIPA",
-      "02c_tendances_GOMA"
+      "02c_tendances_ALIMBONGO"
      ]
     },
     {
      "titre": "Situation du jour",
      "images": [
-      "03_indicateurs_jour",
-      "04_cas_du_jour"
+      "03_indicateurs_jour"
      ]
     },
     {
@@ -348,7 +328,7 @@
     },
     {
      "titre": "Alertes",
-     "date": "2026-12-22",
+     "date": "2026-12-02",
      "images": [
       "07_indicateurs_alertes",
       "07b_alertes_comparatif_3j",
@@ -368,7 +348,7 @@
       "13_contacts_suivre_vus",
       "14_tableau_contacts"
      ],
-     "date": "2026-12-22"
+     "date": "2026-10-09"
     }
    ]
   },
@@ -377,8 +357,8 @@
    "niveau": "province",
    "nom": "Province : Haut Uele",
    "court": "Haut Uele",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Haut_Uele_20261222.pptx",
+   "date": "2026-12-02",
+   "pptx": "Presentation_Reunion_Haut_Uele_20261202.pptx",
    "diapositives": 19,
    "images": [
     "01_indicateurs_cumul",
@@ -399,8 +379,6 @@
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
     "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites",
     "10_indicateurs_contacts",
     "12_contacts_tendance",
     "12_contacts_taux",
@@ -443,15 +421,13 @@
     },
     {
      "titre": "Alertes",
-     "date": "2026-12-22",
+     "date": "2026-11-19",
      "images": [
       "07_indicateurs_alertes",
       "07b_alertes_comparatif_3j",
       "08_alertes_sources",
       "08b_alertes_sources_3j",
-      "08_alertes_tendance",
-      "09_alertes_unites",
-      "09b_alertes_sources_unites"
+      "08_alertes_tendance"
      ]
     },
     {
@@ -463,7 +439,7 @@
       "13_contacts_suivre_vus",
       "14_tableau_contacts"
      ],
-     "date": "2026-12-22"
+     "date": "2026-10-09"
     }
    ]
   },
@@ -472,30 +448,25 @@
    "niveau": "province",
    "nom": "Province : Tshopo",
    "court": "Tshopo",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Tshopo_20261222.pptx",
-   "diapositives": 18,
+   "date": "2026-12-02",
+   "pptx": "Presentation_Reunion_Tshopo_20261202.pptx",
+   "diapositives": 16,
    "images": [
     "01_indicateurs_cumul",
     "02_courbe_hebdomadaire",
     "02b_tendances",
     "02c_tendances_MAKISOKISANGANI",
-    "02c_tendances_KABONDO",
     "02c_tendances_BAFWASENDE",
+    "02c_tendances_KABONDO",
     "02c_tendances_MANGOBO",
     "02c_tendances_TSHOPO",
-    "02c_tendances_LUBUNGA",
-    "02c_tendances_WANIERUKULA",
     "03_indicateurs_jour",
-    "04_cas_du_jour",
     "05_jours_sans_cas",
     "07_indicateurs_alertes",
     "08_alertes_sources",
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
     "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites",
     "10_indicateurs_contacts",
     "12_contacts_tendance",
     "12_contacts_taux",
@@ -515,19 +486,16 @@
      "images": [
       "02b_tendances",
       "02c_tendances_MAKISOKISANGANI",
-      "02c_tendances_KABONDO",
       "02c_tendances_BAFWASENDE",
+      "02c_tendances_KABONDO",
       "02c_tendances_MANGOBO",
-      "02c_tendances_TSHOPO",
-      "02c_tendances_LUBUNGA",
-      "02c_tendances_WANIERUKULA"
+      "02c_tendances_TSHOPO"
      ]
     },
     {
      "titre": "Situation du jour",
      "images": [
-      "03_indicateurs_jour",
-      "04_cas_du_jour"
+      "03_indicateurs_jour"
      ]
     },
     {
@@ -538,15 +506,13 @@
     },
     {
      "titre": "Alertes",
-     "date": "2026-12-22",
+     "date": "2026-11-19",
      "images": [
       "07_indicateurs_alertes",
       "07b_alertes_comparatif_3j",
       "08_alertes_sources",
       "08b_alertes_sources_3j",
-      "08_alertes_tendance",
-      "09_alertes_unites",
-      "09b_alertes_sources_unites"
+      "08_alertes_tendance"
      ]
     },
     {
@@ -558,7 +524,7 @@
       "13_contacts_suivre_vus",
       "14_tableau_contacts"
      ],
-     "date": "2026-12-22"
+     "date": "2026-10-09"
     }
    ]
   },
@@ -567,29 +533,22 @@
    "niveau": "province",
    "nom": "Province : Bas Uele",
    "court": "Bas Uele",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Bas_Uele_20261222.pptx",
-   "diapositives": 14,
+   "date": "2026-12-02",
+   "pptx": "Presentation_Reunion_Bas_Uele_20261202.pptx",
+   "diapositives": 10,
    "images": [
     "01_indicateurs_cumul",
     "02_courbe_hebdomadaire",
     "02b_tendances",
     "02c_tendances_VIADANA",
     "02c_tendances_GANGA",
-    "02c_tendances_BUTA",
-    "02c_tendances_ANGO",
     "03_indicateurs_jour",
     "05_jours_sans_cas",
     "07_indicateurs_alertes",
     "08_alertes_sources",
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites",
-    "10_indicateurs_contacts",
-    "12_contacts_tendance",
-    "14_tableau_contacts"
+    "08_alertes_tendance"
    ],
    "slides": [
     {
@@ -604,9 +563,7 @@
      "images": [
       "02b_tendances",
       "02c_tendances_VIADANA",
-      "02c_tendances_GANGA",
-      "02c_tendances_BUTA",
-      "02c_tendances_ANGO"
+      "02c_tendances_GANGA"
      ]
     },
     {
@@ -623,213 +580,13 @@
     },
     {
      "titre": "Alertes",
-     "date": "2026-12-22",
-     "images": [
-      "07_indicateurs_alertes",
-      "07b_alertes_comparatif_3j",
-      "08_alertes_sources",
-      "08b_alertes_sources_3j",
-      "08_alertes_tendance",
-      "09_alertes_unites",
-      "09b_alertes_sources_unites"
-     ]
-    },
-    {
-     "titre": "Suivi des contacts",
-     "images": [
-      "10_indicateurs_contacts",
-      "12_contacts_tendance",
-      "14_tableau_contacts"
-     ],
-     "date": "2026-11-13"
-    }
-   ]
-  },
-  {
-   "code": "nord-ubangi",
-   "niveau": "province",
-   "nom": "Province : Nord Ubangi",
-   "court": "Nord Ubangi",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Nord_Ubangi_20261222.pptx",
-   "diapositives": 10,
-   "images": [
-    "01_indicateurs_cumul",
-    "02_courbe_hebdomadaire",
-    "02b_tendances",
-    "02c_tendances_WAPINDA",
-    "02c_tendances_YAKOMA",
-    "03_indicateurs_jour",
-    "05_jours_sans_cas",
-    "07_indicateurs_alertes",
-    "08_alertes_sources",
-    "07b_alertes_comparatif_3j",
-    "08b_alertes_sources_3j",
-    "08_alertes_tendance"
-   ],
-   "slides": [
-    {
-     "titre": "Situation cumulée",
-     "images": [
-      "01_indicateurs_cumul",
-      "02_courbe_hebdomadaire"
-     ]
-    },
-    {
-     "titre": "Tendances des cas confirmés et décès",
-     "images": [
-      "02b_tendances",
-      "02c_tendances_WAPINDA",
-      "02c_tendances_YAKOMA"
-     ]
-    },
-    {
-     "titre": "Situation du jour",
-     "images": [
-      "03_indicateurs_jour"
-     ]
-    },
-    {
-     "titre": "Jours sans nouveau cas",
-     "images": [
-      "05_jours_sans_cas"
-     ]
-    },
-    {
-     "titre": "Alertes",
-     "date": "2026-12-18",
+     "date": "2026-11-19",
      "images": [
       "07_indicateurs_alertes",
       "07b_alertes_comparatif_3j",
       "08_alertes_sources",
       "08b_alertes_sources_3j",
       "08_alertes_tendance"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "sud-kivu",
-   "niveau": "province",
-   "nom": "Province : Sud Kivu",
-   "court": "Sud Kivu",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Sud_Kivu_20261222.pptx",
-   "diapositives": 9,
-   "images": [
-    "01_indicateurs_cumul",
-    "02_courbe_hebdomadaire",
-    "02b_tendances",
-    "02c_tendances_MITIMURHESA",
-    "03_indicateurs_jour",
-    "05_jours_sans_cas",
-    "07_indicateurs_alertes",
-    "08_alertes_sources",
-    "07b_alertes_comparatif_3j",
-    "08b_alertes_sources_3j",
-    "08_alertes_tendance"
-   ],
-   "slides": [
-    {
-     "titre": "Situation cumulée",
-     "images": [
-      "01_indicateurs_cumul",
-      "02_courbe_hebdomadaire"
-     ]
-    },
-    {
-     "titre": "Tendances des cas confirmés et décès",
-     "images": [
-      "02b_tendances",
-      "02c_tendances_MITIMURHESA"
-     ]
-    },
-    {
-     "titre": "Situation du jour",
-     "images": [
-      "03_indicateurs_jour"
-     ]
-    },
-    {
-     "titre": "Jours sans nouveau cas",
-     "images": [
-      "05_jours_sans_cas"
-     ]
-    },
-    {
-     "titre": "Alertes",
-     "date": "2026-10-22",
-     "images": [
-      "07_indicateurs_alertes",
-      "07b_alertes_comparatif_3j",
-      "08_alertes_sources",
-      "08b_alertes_sources_3j",
-      "08_alertes_tendance"
-     ]
-    }
-   ]
-  },
-  {
-   "code": "sud-ubangi",
-   "niveau": "province",
-   "nom": "Province : Sud Ubangi",
-   "court": "Sud Ubangi",
-   "date": "2026-12-22",
-   "pptx": "Presentation_Reunion_Sud_Ubangi_20261222.pptx",
-   "diapositives": 9,
-   "images": [
-    "01_indicateurs_cumul",
-    "02_courbe_hebdomadaire",
-    "02b_tendances",
-    "02c_tendances_BULU",
-    "03_indicateurs_jour",
-    "05_jours_sans_cas",
-    "07_indicateurs_alertes",
-    "08_alertes_sources",
-    "07b_alertes_comparatif_3j",
-    "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites"
-   ],
-   "slides": [
-    {
-     "titre": "Situation cumulée",
-     "images": [
-      "01_indicateurs_cumul",
-      "02_courbe_hebdomadaire"
-     ]
-    },
-    {
-     "titre": "Tendances des cas confirmés et décès",
-     "images": [
-      "02b_tendances",
-      "02c_tendances_BULU"
-     ]
-    },
-    {
-     "titre": "Situation du jour",
-     "images": [
-      "03_indicateurs_jour"
-     ]
-    },
-    {
-     "titre": "Jours sans nouveau cas",
-     "images": [
-      "05_jours_sans_cas"
-     ]
-    },
-    {
-     "titre": "Alertes",
-     "date": "2026-12-22",
-     "images": [
-      "07_indicateurs_alertes",
-      "07b_alertes_comparatif_3j",
-      "08_alertes_sources",
-      "08b_alertes_sources_3j",
-      "08_alertes_tendance",
-      "09_alertes_unites",
-      "09b_alertes_sources_unites"
      ]
     }
    ]
