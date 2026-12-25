@@ -3,10 +3,10 @@
  "niveau": "national",
  "nom": "Niveau national : RDC",
  "court": "RDC",
- "date": "2026-12-02",
- "genere_le": "2026-12-23 19:05",
- "pptx": "Presentation_Reunion_National_20261202.pptx",
- "diapositives": 19,
+ "date": "2026-12-24",
+ "genere_le": "2026-12-25 15:45",
+ "pptx": "Presentation_Reunion_National_20261224.pptx",
+ "diapositives": 22,
  "slides": [
   {
    "titre": "Situation cumulée",
@@ -23,13 +23,17 @@
     "02c_tendances_NORDKIVU",
     "02c_tendances_HAUTUELE",
     "02c_tendances_TSHOPO",
-    "02c_tendances_BASUELE"
+    "02c_tendances_BASUELE",
+    "02c_tendances_NORDUBANGI",
+    "02c_tendances_SUDKIVU",
+    "02c_tendances_SUDUBANGI"
    ]
   },
   {
    "titre": "Situation du jour",
    "images": [
-    "03_indicateurs_jour"
+    "03_indicateurs_jour",
+    "04_cas_du_jour"
    ]
   },
   {
@@ -47,7 +51,7 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-12-02",
+   "date": "2026-12-24",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
@@ -76,13 +80,13 @@
     "16_labo_resultats",
     "17_labo_positivite"
    ],
-   "date": "2026-12-02"
+   "date": "2026-12-24"
   }
  ],
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 2 décembre 2026, Niveau national : RDC"
+   "titre": "Situation de la MVE au 24 décembre 2026, Niveau national : RDC"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -112,9 +116,25 @@
    "fichier": "02c_tendances_BASUELE.png",
    "titre": "Tendances, DPS Bas Uele"
   },
+  "02c_tendances_NORDUBANGI": {
+   "fichier": "02c_tendances_NORDUBANGI.png",
+   "titre": "Tendances, DPS Nord Ubangi"
+  },
+  "02c_tendances_SUDKIVU": {
+   "fichier": "02c_tendances_SUDKIVU.png",
+   "titre": "Tendances, DPS Sud Kivu"
+  },
+  "02c_tendances_SUDUBANGI": {
+   "fichier": "02c_tendances_SUDUBANGI.png",
+   "titre": "Tendances, DPS Sud Ubangi"
+  },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 2 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 24 décembre 2026"
+  },
+  "04_cas_du_jour": {
+   "fichier": "04_cas_du_jour.png",
+   "titre": "Répartition des 30 nouveaux cas par province"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -130,11 +150,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 2 décembre 2026"
+   "titre": "Situation des alertes au 24 décembre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 2 alertes"
+   "titre": "Sources des alertes du jour, 1 420 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
@@ -158,7 +178,7 @@
   },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts, SitRep n° 221 du 21 décembre 2026"
+   "titre": "Situation du suivi des contacts, SitRep n° 223 du 23 décembre 2026"
   },
   "12_contacts_tendance": {
    "fichier": "12_contacts_tendance.png",
@@ -178,7 +198,7 @@
   },
   "15_indicateurs_labo": {
    "fichier": "15_indicateurs_labo.png",
-   "titre": "Laboratoire, 7 jours au 2 décembre 2026"
+   "titre": "Laboratoire, 7 jours au 24 décembre 2026"
   },
   "16_labo_resultats": {
    "fichier": "16_labo_resultats.png",
