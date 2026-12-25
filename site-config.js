@@ -1,1 +1,1 @@
-window.HUB_STATIC = {"periodes": [], "version": "202612231905"};
+window.HUB_STATIC = {"periodes": [], "version": "202612251545"};
