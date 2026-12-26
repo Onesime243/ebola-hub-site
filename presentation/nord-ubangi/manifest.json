@@ -3,9 +3,9 @@
  "niveau": "province",
  "nom": "Province : Nord Ubangi",
  "court": "Nord Ubangi",
- "date": "2026-12-24",
- "genere_le": "2026-12-26 09:02",
- "pptx": "Presentation_Reunion_Nord_Ubangi_20261224.pptx",
+ "date": "2026-12-26",
+ "genere_le": "2026-12-26 18:59",
+ "pptx": "Presentation_Reunion_Nord_Ubangi_20261226.pptx",
  "diapositives": 10,
  "slides": [
   {
@@ -50,7 +50,7 @@
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 24 décembre 2026, Province : Nord Ubangi"
+   "titre": "Situation de la MVE au 26 décembre 2026, Province : Nord Ubangi"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -70,7 +70,7 @@
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 24 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 26 décembre 2026"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
