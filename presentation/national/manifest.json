@@ -4,7 +4,7 @@
  "nom": "Niveau national : RDC",
  "court": "RDC",
  "date": "2026-12-24",
- "genere_le": "2026-12-26 07:06",
+ "genere_le": "2026-12-26 09:02",
  "pptx": "Presentation_Reunion_National_20261224.pptx",
  "diapositives": 22,
  "slides": [
@@ -154,7 +154,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 2 116 alertes"
+   "titre": "Sources des alertes du jour, 2 119 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
