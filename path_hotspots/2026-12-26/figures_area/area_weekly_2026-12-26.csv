@@ -1,0 +1,574 @@
+province_key,zone_key,area_key,cum_latest,cum_prev,cum_prev2,cum_base,last_case_date,cd_7d,cd_prev7d,new_21d,new_7d,new_prev7d,pct_chg,active,days_since,as_uid,province_name,zone_name,area_name,area_id,label
+bas uele,ango,dakwa,1,1,1,1,2026-10-08,0,0,0,0,0,0.0,False,79.0,ZP9qxPbvhiI,Bas-Uele,Ango,Dakwa,bas uele|ango|dakwa,Dakwa
+bas uele,buta,du congo,1,1,1,1,2026-08-13,0,0,0,0,0,0.0,False,135.0,QngE0JHO0hm,Bas-Uele,Buta,Du Congo,bas uele|buta|du congo,Du Congo
+bas uele,ganga,agri uele,1,1,1,1,2026-08-24,0,0,0,0,0,0.0,False,124.0,PmQL4SeDB6D,Bas-Uele,Ganga,Agri Uele,bas uele|ganga|agri uele,Agri Uele
+bas uele,ganga,bambesa,1,1,1,1,2026-10-09,0,0,0,0,0,0.0,False,78.0,aScUWDteVTz,Bas-Uele,Ganga,Bambesa,bas uele|ganga|bambesa,Bambesa
+bas uele,ganga,bambili,1,1,1,1,2026-09-10,0,0,0,0,0,0.0,False,107.0,Pq9JDrVjNpA,Bas-Uele,Ganga,Bambili,bas uele|ganga|bambili,Bambili
+bas uele,ganga,mabodho,1,1,1,1,2026-08-31,0,0,0,0,0,0.0,False,117.0,SrTMJlpfxPi,Bas-Uele,Ganga,Mabodho,bas uele|ganga|mabodho,Mabodho
+bas uele,ganga,sopi,1,1,1,1,2026-10-09,0,0,0,0,0,0.0,False,78.0,gnMUR74qRzi,Bas-Uele,Ganga,Sopi,bas uele|ganga|sopi,Sopi
+bas uele,viadana,limba,5,5,5,5,2026-09-28,0,0,0,0,0,0.0,False,89.0,ZXgmjj98sR7,Bas-Uele,Viadana,Limba,bas uele|viadana|limba,Limba
+bas uele,viadana,vungba,1,1,1,1,2026-08-13,0,0,0,0,0,0.0,False,135.0,SLa9K8ituvc,Bas-Uele,Viadana,Vungba,bas uele|viadana|vungba,Vungba
+haut uele,boma mangbetu,badamoni,1,1,1,1,2026-09-14,0,0,0,0,0,0.0,False,103.0,itPOUJeLZyL,Haut-Uele,Boma Mangbetu,Badamoni,haut uele|boma mangbetu|badamoni,Badamoni
+haut uele,boma mangbetu,bafwabaka,1,1,1,1,2026-08-01,0,0,0,0,0,0.0,False,147.0,fy4oG1W5IQU,Haut-Uele,Boma Mangbetu,Bafwabaka,haut uele|boma mangbetu|bafwabaka,Bafwabaka
+haut uele,boma mangbetu,bakangi,2,2,2,1,2026-11-16,0,0,0,0,0,0.0,True,40.0,lffcBsXS3xP,Haut-Uele,Boma Mangbetu,Bakangi,haut uele|boma mangbetu|bakangi,Bakangi
+haut uele,boma mangbetu,bavamasia,8,8,8,8,2026-11-11,0,0,0,0,0,0.0,False,45.0,IFXhFknRo4Z,Haut-Uele,Boma Mangbetu,Bavamasia,haut uele|boma mangbetu|bavamasia,Bavamasia
+haut uele,boma mangbetu,bevesieni,1,1,1,1,2026-08-24,0,0,0,0,0,0.0,False,124.0,dLCog4Y0KpX,Haut-Uele,Boma Mangbetu,Bevesieni,haut uele|boma mangbetu|bevesieni,Bevesieni
+haut uele,boma mangbetu,boma mangbetu,46,46,46,42,2026-11-28,0,0,0,0,0,0.0,True,28.0,I1iKszoXUys,Haut-Uele,Boma Mangbetu,Boma Mangbetu,haut uele|boma mangbetu|boma mangbetu,Boma Mangbetu
+haut uele,boma mangbetu,gombe,3,3,3,1,2026-11-29,0,0,0,0,0,0.0,True,27.0,Gn5pf2x2j0K,Haut-Uele,Boma Mangbetu,Gombe,haut uele|boma mangbetu|gombe,Gombe
+haut uele,boma mangbetu,legu,2,2,2,2,2026-11-13,0,0,0,0,0,0.0,False,43.0,v09uVUyQmTR,Haut-Uele,Boma Mangbetu,Legu,haut uele|boma mangbetu|legu,Legu
+haut uele,boma mangbetu,nambose,8,8,8,6,2026-11-19,0,0,0,0,0,0.0,True,37.0,lrqwIkzLFjn,Haut-Uele,Boma Mangbetu,Nambose,haut uele|boma mangbetu|nambose,Nambose
+haut uele,boma mangbetu,obongoni,4,4,4,4,2026-10-10,0,0,0,0,0,0.0,False,77.0,qq336z9kx0g,Haut-Uele,Boma Mangbetu,Obongoni,haut uele|boma mangbetu|obongoni,Obongoni
+haut uele,dungu,kosa,1,1,1,1,2026-09-18,0,0,0,0,0,0.0,False,99.0,K77yrNXKH9P,Haut-Uele,Dungu,Kosa,haut uele|dungu|kosa,Kosa
+haut uele,gombari,tangi,2,2,2,2,2026-08-21,0,0,0,0,0,0.0,False,127.0,Vu1FgDqr884,Haut-Uele,Gombari,Tangi,haut uele|gombari|tangi,Tangi
+haut uele,isiro,gamba,1,1,1,1,2026-08-24,0,0,0,0,0,0.0,False,124.0,zO5guyGfjDW,Haut-Uele,Isiro,Gamba,haut uele|isiro|gamba,Gamba
+haut uele,isiro,gossamu,2,2,2,2,2026-11-01,0,0,0,0,0,0.0,False,55.0,JUvkgKQzhn3,Haut-Uele,Isiro,Gossamu,haut uele|isiro|gossamu,Gossamu
+haut uele,isiro,mayogo,26,26,26,26,2026-11-09,0,0,0,0,0,0.0,False,47.0,r5RbllQQkoF,Haut-Uele,Isiro,Mayogo,haut uele|isiro|mayogo,Mayogo
+haut uele,isiro,n sele,30,30,30,30,2026-11-09,0,0,0,0,0,0.0,False,47.0,R43HzU2kYJE,Haut-Uele,Isiro,N'Sele,haut uele|isiro|n sele,N'Sele
+haut uele,isiro,nduka,2,2,2,2,2026-08-26,0,0,0,0,0,0.0,False,122.0,bRyxLMlTx5m,Haut-Uele,Isiro,Nduka,haut uele|isiro|nduka,Nduka
+haut uele,isiro,neisu,8,8,8,8,2026-09-14,0,0,0,0,0,0.0,False,103.0,N5INbLB5cvZ,Haut-Uele,Isiro,Neisu,haut uele|isiro|neisu,Neisu
+haut uele,isiro,telalingbi,1,1,1,1,2026-10-18,0,0,0,0,0,0.0,False,69.0,wfz0E2GIcKt,Haut-Uele,Isiro,Telalingbi,haut uele|isiro|telalingbi,Telalingbi
+haut uele,isiro,tely,34,34,34,32,2026-11-25,0,0,0,0,0,0.0,True,31.0,Ihkzyx4G6wK,Haut-Uele,Isiro,Tely,haut uele|isiro|tely,Tely
+haut uele,isiro,tuluba,25,23,23,21,2026-12-23,1,0,3,2,0,8.695652173913043,True,3.0,EoxzDhFeUZX,Haut-Uele,Isiro,Tuluba,haut uele|isiro|tuluba,Tuluba
+haut uele,pawa,abiangama,7,7,7,5,2026-12-03,0,0,0,0,0,0.0,True,23.0,dTeYMqp9HkX,Haut-Uele,Pawa,Abiangama,haut uele|pawa|abiangama,Abiangama
+haut uele,pawa,babia,2,2,2,2,2026-11-13,0,0,0,0,0,0.0,False,43.0,GcllHWos7dy,Haut-Uele,Pawa,Babia,haut uele|pawa|babia,Babia
+haut uele,pawa,babonde,36,36,36,29,2026-11-27,0,0,0,0,0,0.0,True,29.0,GoGi30taKko,Haut-Uele,Pawa,Babonde,haut uele|pawa|babonde,Babonde
+haut uele,pawa,bamoka,2,2,2,0,2026-11-17,0,0,0,0,0,0.0,True,39.0,mFy6uV9gCJ5,Haut-Uele,Pawa,Bamoka,haut uele|pawa|bamoka,Bamoka
+haut uele,pawa,digi,2,2,2,2,2026-09-22,0,0,0,0,0,0.0,False,95.0,pjWLoyqh6fy,Haut-Uele,Pawa,Digi,haut uele|pawa|digi,Digi
+haut uele,pawa,etakamukongo,5,5,5,5,2026-09-13,0,0,0,0,0,0.0,False,104.0,BRltg0buVAk,Haut-Uele,Pawa,Etakamukongo,haut uele|pawa|etakamukongo,Etakamukongo
+haut uele,pawa,fungula,16,16,16,16,2026-10-12,0,0,0,0,0,0.0,False,75.0,MLnCif19spR,Haut-Uele,Pawa,Fungula,haut uele|pawa|fungula,Fungula
+haut uele,pawa,gatoa,18,18,18,16,2026-11-15,0,0,0,0,0,0.0,True,41.0,yx2mLaMx4I9,Haut-Uele,Pawa,Gatoa,haut uele|pawa|gatoa,Gatoa
+haut uele,pawa,gbonzunzu,3,3,3,3,2026-09-09,0,0,0,0,0,0.0,False,108.0,Vgbs4crHwNs,Haut-Uele,Pawa,Gbonzunzu,haut uele|pawa|gbonzunzu,Gbonzunzu
+haut uele,pawa,ibambi cecca 16,2,2,2,1,2026-11-25,0,0,0,0,0,0.0,True,31.0,ZAuCi4wX2pg,Haut-Uele,Pawa,Ibambi Cecca 16,haut uele|pawa|ibambi cecca 16,Ibambi Cecca 16
+haut uele,pawa,ibambi etat,24,24,24,19,2026-12-01,0,0,0,0,0,0.0,True,25.0,CtiZvifaghY,Haut-Uele,Pawa,Ibambi Etat,haut uele|pawa|ibambi etat,Ibambi Etat
+haut uele,pawa,nebobongo,4,4,4,4,2026-11-12,0,0,0,0,0,0.0,False,44.0,feYUfEowfBC,Haut-Uele,Pawa,Nebobongo,haut uele|pawa|nebobongo,Nebobongo
+haut uele,pawa,pawa,44,44,43,34,2026-12-14,0,0,1,0,1,0.0,True,12.0,nEuIp1dpEgC,Haut-Uele,Pawa,Pawa,haut uele|pawa|pawa,Pawa
+haut uele,rungu,bala,1,1,1,1,2026-10-20,0,0,0,0,0,0.0,False,67.0,VRbNewN4FxN,Haut-Uele,Rungu,Bala,haut uele|rungu|bala,Bala
+haut uele,rungu,mambunga,5,5,5,4,2026-11-25,0,0,0,0,0,0.0,True,31.0,NvdQ4h0V11z,Haut-Uele,Rungu,Mambunga,haut uele|rungu|mambunga,Mambunga
+haut uele,rungu,nangazizi,2,2,2,2,2026-11-11,0,0,0,0,0,0.0,False,45.0,IJgcHQ47gES,Haut-Uele,Rungu,Nangazizi,haut uele|rungu|nangazizi,Nangazizi
+haut uele,rungu,ngabi,3,3,3,3,2026-10-03,0,0,0,0,0,0.0,False,84.0,xJ2jhtMEbTu,Haut-Uele,Rungu,Ngabi,haut uele|rungu|ngabi,Ngabi
+haut uele,rungu,rungu,1,1,1,1,2026-11-11,0,0,0,0,0,0.0,False,45.0,i8i2puE8kIj,Haut-Uele,Rungu,Rungu,haut uele|rungu|rungu,Rungu
+haut uele,rungu,vube,1,1,1,1,2026-10-11,0,0,0,0,0,0.0,False,76.0,w6iHgePtRhO,Haut-Uele,Rungu,Vube,haut uele|rungu|vube,Vube
+haut uele,wamba,abanagomu,34,34,34,34,2026-11-07,0,0,0,0,0,0.0,False,49.0,qudewnxIaXO,Haut-Uele,Wamba,Abanagomu,haut uele|wamba|abanagomu,Abanagomu
+haut uele,wamba,abiba,1,1,1,1,2026-07-29,0,0,0,0,0,0.0,False,150.0,q91cFVykqH3,Haut-Uele,Wamba,Abiba,haut uele|wamba|abiba,Abiba
+haut uele,wamba,bakandja,31,31,31,24,2026-11-24,0,0,0,0,0,0.0,True,32.0,upklC0lsDIy,Haut-Uele,Wamba,Bakandja,haut uele|wamba|bakandja,Bakandja
+haut uele,wamba,bavemo,4,4,4,4,2026-09-26,0,0,0,0,0,0.0,False,91.0,QQmbhPhdcxw,Haut-Uele,Wamba,Bavemo,haut uele|wamba|bavemo,Bavemo
+haut uele,wamba,bayenga,5,5,5,5,2026-10-07,0,0,0,0,0,0.0,False,80.0,kA4lU2Q9cL1,Haut-Uele,Wamba,Bayenga,haut uele|wamba|bayenga,Bayenga
+haut uele,wamba,bolebole,57,56,55,45,2026-12-21,0,0,4,1,1,1.7857142857142858,True,5.0,Unt01gQdJEz,Haut-Uele,Wamba,Bolebole,haut uele|wamba|bolebole,Bolebole
+haut uele,wamba,bomana,1,1,1,1,2026-08-15,0,0,0,0,0,0.0,False,133.0,YsypRfSyI3j,Haut-Uele,Wamba,Bomana,haut uele|wamba|bomana,Bomana
+haut uele,wamba,cecca 16,15,15,15,15,2026-10-12,0,0,0,0,0,0.0,False,75.0,nFilNGkoyGu,Haut-Uele,Wamba,Cecca 16,haut uele|wamba|cecca 16,Cecca 16
+haut uele,wamba,maboma,1,1,1,1,2026-09-22,0,0,0,0,0,0.0,False,95.0,SQhASFR5Uim,Haut-Uele,Wamba,Maboma,haut uele|wamba|maboma,Maboma
+haut uele,wamba,maman kayenga,38,38,38,38,2026-10-19,0,0,0,0,0,0.0,False,68.0,BfDjN01EEFD,Haut-Uele,Wamba,Maman Kayenga,haut uele|wamba|maman kayenga,Maman Kayenga
+haut uele,wamba,mambati,16,16,16,9,2026-12-10,0,0,2,0,0,0.0,True,16.0,ccmmlW54QRg,Haut-Uele,Wamba,Mambati,haut uele|wamba|mambati,Mambati
+haut uele,wamba,tshaka tshaka,2,2,2,2,2026-08-08,0,0,0,0,0,0.0,False,140.0,qVqQP5RXAdZ,Haut-Uele,Wamba,Tshaka Tshaka,haut uele|wamba|tshaka tshaka,Tshaka Tshaka
+haut uele,watsa,bethanie,15,15,14,8,2026-12-13,0,0,1,0,1,0.0,True,13.0,QS1VgIq2Ttq,Haut-Uele,Watsa,Bethanie,haut uele|watsa|bethanie,Bethanie
+haut uele,watsa,dilolo,2,2,2,0,2026-12-10,0,0,2,0,0,0.0,True,16.0,K6mjQPsPbfQ,Haut-Uele,Watsa,Dilolo,haut uele|watsa|dilolo,Dilolo
+haut uele,watsa,doko,6,6,6,0,2026-12-12,0,0,2,0,0,0.0,True,14.0,DLb7shqewwR,Haut-Uele,Watsa,Doko,haut uele|watsa|doko,Doko
+haut uele,watsa,durba,4,4,2,1,2026-12-15,0,1,2,0,2,0.0,True,11.0,XUd4spW9TXy,Haut-Uele,Watsa,Durba,haut uele|watsa|durba,Durba
+haut uele,watsa,toyota,18,15,12,0,2026-12-23,0,0,8,3,3,20.0,True,3.0,ErxzeTQch4p,Haut-Uele,Watsa,Toyota,haut uele|watsa|toyota,Toyota
+ituri,adja,nono,11,11,11,11,2026-07-20,0,0,0,0,0,0.0,False,159.0,MA28pKCymGr,Ituri,Adja,Nono,ituri|adja|nono,Nono
+ituri,ariwara,ariwara,2,2,2,2,2026-08-17,0,0,0,0,0,0.0,False,131.0,gf46irsbPMb,Ituri,Ariwara,Ariwara,ituri|ariwara|ariwara,Ariwara
+ituri,ariwara,dema,8,8,8,5,2026-11-23,0,0,0,0,0,0.0,True,33.0,NUOicnxxyoB,Ituri,Ariwara,Dema,ituri|ariwara|dema,Dema
+ituri,ariwara,ombayi,1,1,0,0,2026-12-18,0,0,1,0,1,0.0,True,8.0,vpUPoHxYuhB,Ituri,Ariwara,Ombayi,ituri|ariwara|ombayi,Ombayi
+ituri,ariwara,ovutsiri,4,4,4,4,2026-07-20,0,0,0,0,0,0.0,False,159.0,WEoIxSKiyTm,Ituri,Ariwara,Ovutsiri,ituri|ariwara|ovutsiri,Ovutsiri
+ituri,aru,ania,11,11,11,11,2026-10-23,0,0,0,0,0,0.0,False,64.0,SGZeNoZJJnp,Ituri,Aru,Ania,ituri|aru|ania,Ania
+ituri,aru,aru cite,3,3,3,2,2026-11-15,0,0,0,0,0,0.0,True,41.0,xflhsRMCwVi,Ituri,Aru,Aru Cité,ituri|aru|aru cite,Aru Cité
+ituri,aru,bakhita,8,8,8,7,2026-11-18,0,0,0,0,0,0.0,True,38.0,LXJFaPayWk1,Ituri,Aru,Bakhita,ituri|aru|bakhita,Bakhita
+ituri,aru,buta,1,1,1,1,2026-10-27,0,0,0,0,0,0.0,False,60.0,AWZWafPTW8X,Ituri,Aru,Buta,ituri|aru|buta,Buta
+ituri,aru,katanga,2,2,2,1,2026-11-26,0,0,0,0,0,0.0,True,30.0,x6474pOWnSW,Ituri,Aru,Katanga,ituri|aru|katanga,Katanga
+ituri,aru,ondolea,2,2,2,2,2026-10-23,0,0,0,0,0,0.0,False,64.0,cf7iJ9jtwSc,Ituri,Aru,Ondolea,ituri|aru|ondolea,Ondolea
+ituri,aru,yuku,1,1,1,1,2026-10-24,0,0,0,0,0,0.0,False,63.0,NrIVuliuO2V,Ituri,Aru,Yuku,ituri|aru|yuku,Yuku
+ituri,aungba,ahologo,1,1,1,1,2026-08-20,0,0,0,0,0,0.0,False,128.0,G9zHyBG7V70,Ituri,Aungba,Ahologo,ituri|aungba|ahologo,Ahologo
+ituri,aungba,audha,1,1,1,1,2026-07-28,0,0,0,0,0,0.0,False,151.0,eyopo78Z1AY,Ituri,Aungba,Audha,ituri|aungba|audha,Audha
+ituri,aungba,djalasiga,7,7,7,7,2026-08-14,0,0,0,0,0,0.0,False,134.0,z70lfcFnnNv,Ituri,Aungba,Djalasiga,ituri|aungba|djalasiga,Djalasiga
+ituri,aungba,kepira,1,1,1,1,2026-07-31,0,0,0,0,0,0.0,False,148.0,HtolvTkP04g,Ituri,Aungba,Kepira,ituri|aungba|kepira,Kepira
+ituri,aungba,luma,2,2,2,2,2026-07-26,0,0,0,0,0,0.0,False,153.0,yDjo6JpMWWD,Ituri,Aungba,Luma,ituri|aungba|luma,Luma
+ituri,bambu,bambu,74,74,74,71,2026-12-12,0,0,2,0,0,0.0,True,14.0,eshnPRGBvyD,Ituri,Bambu,Bambu,ituri|bambu|bambu,Bambu
+ituri,bambu,banana,22,22,22,22,2026-10-15,0,0,0,0,0,0.0,False,72.0,BMG9ZznlBlI,Ituri,Bambu,Banana,ituri|bambu|banana,Banana
+ituri,bambu,dala,56,56,56,56,2026-10-15,0,0,0,0,0,0.0,False,72.0,H1RSFX4MSBT,Ituri,Bambu,Dala,ituri|bambu|dala,Dala
+ituri,bambu,dhungo,2,2,2,2,2026-08-13,0,0,0,0,0,0.0,False,135.0,DDLMef1qtz3,Ituri,Bambu,Dhungo,ituri|bambu|dhungo,Dhungo
+ituri,bambu,kobu,7,7,7,7,2026-11-09,0,0,0,0,0,0.0,False,47.0,RrP0rBWdIL2,Ituri,Bambu,Kobu,ituri|bambu|kobu,Kobu
+ituri,bambu,lalo,36,36,36,34,2026-11-22,0,0,0,0,0,0.0,True,34.0,OfJfIESfeDN,Ituri,Bambu,Lalo,ituri|bambu|lalo,Lalo
+ituri,bambu,mangambo,7,7,7,7,2026-08-24,0,0,0,0,0,0.0,False,124.0,OdfrLBy9OEr,Ituri,Bambu,Mangambo,ituri|bambu|mangambo,Mangambo
+ituri,bambu,ngabulo,12,12,12,12,2026-08-24,0,0,0,0,0,0.0,False,124.0,FkM1OJQgIDw,Ituri,Bambu,Ngabulo,ituri|bambu|ngabulo,Ngabulo
+ituri,bambu,nyangaray,1,1,1,1,2026-06-16,0,0,0,0,0,0.0,False,193.0,NqSsL85KRuc,Ituri,Bambu,Nyangaray,ituri|bambu|nyangaray,Nyangaray
+ituri,bambu,nyarada,1,1,1,1,2026-08-25,0,0,0,0,0,0.0,False,123.0,bstw5Id0Wgg,Ituri,Bambu,Nyarada,ituri|bambu|nyarada,Nyarada
+ituri,bambu,petsi,3,3,3,3,2026-07-01,0,0,0,0,0,0.0,False,178.0,v7Jjfk0lHhO,Ituri,Bambu,Petsi,ituri|bambu|petsi,Petsi
+ituri,bambu,tchudja,2,2,2,2,2026-09-16,0,0,0,0,0,0.0,False,101.0,KOUwBamCQNo,Ituri,Bambu,Tchudja,ituri|bambu|tchudja,Tchudja
+ituri,bambu,zengo,35,35,35,35,2026-10-25,0,0,0,0,0,0.0,False,62.0,AtBmxzG9dmU,Ituri,Bambu,Zengo,ituri|bambu|zengo,Zengo
+ituri,boga,rubingo,2,2,2,2,2026-08-21,0,0,0,0,0,0.0,False,127.0,PU8sjcHKGyG,Ituri,Boga,Rubingo,ituri|boga|rubingo,Rubingo
+ituri,boga,tondoli,1,1,1,1,2026-08-29,0,0,0,0,0,0.0,False,119.0,YQ7HhhTW4Mu,Ituri,Boga,Tondoli,ituri|boga|tondoli,Tondoli
+ituri,bunia,adventiste,35,35,34,33,2026-12-17,0,1,1,0,1,0.0,True,9.0,ZybunM2dqpv,Ituri,Bunia,Adventiste,ituri|bunia|adventiste,Adventiste
+ituri,bunia,aero,518,518,518,517,2026-11-24,0,0,0,0,0,0.0,True,32.0,tasoiKvzUwx,Ituri,Bunia,Aero,ituri|bunia|aero,Aero
+ituri,bunia,aero it karibuni wa mama clinique,3,3,3,3,2026-09-02,0,0,0,0,0,0.0,False,115.0,,Ituri,Bunia,Aero It Karibuni Wa Mama Clinique,ituri|bunia|aero it karibuni wa mama clinique,Aero It Karibuni Wa Mama Clinique
+ituri,bunia,bankoko,40,40,40,37,2026-12-02,0,0,0,0,0,0.0,True,24.0,UWqDMK2gLt0,Ituri,Bunia,Bankoko,ituri|bunia|bankoko,Bankoko
+ituri,bunia,betokomba,31,31,31,24,2026-12-12,0,0,1,0,0,0.0,True,14.0,,Ituri,Bunia,Betokomba,ituri|bunia|betokomba,Betokomba
+ituri,bunia,betokomba it bembey village,3,3,1,0,2026-12-15,0,0,2,0,2,0.0,True,11.0,,Ituri,Bunia,Betokomba It Bembey Village,ituri|bunia|betokomba it bembey village,Betokomba It Bembey Village
+ituri,bunia,bigo,470,465,461,433,2026-12-23,0,0,18,5,4,1.075268817204301,True,3.0,CkJZbPuWQaO,Ituri,Bunia,Bigo,ituri|bunia|bigo,Bigo
+ituri,bunia,bora uzima,156,151,141,80,2026-12-23,0,0,33,5,10,3.3112582781456954,True,3.0,vkiRMf2Lsz8,Ituri,Bunia,Bora Uzima,ituri|bunia|bora uzima,Bora Uzima
+ituri,bunia,bunia cite,74,74,73,72,2026-12-16,0,0,2,0,1,0.0,True,10.0,M2p7XCn6Aal,Ituri,Bunia,Bunia Cité,ituri|bunia|bunia cite,Bunia Cité
+ituri,bunia,central,25,22,22,18,2026-12-25,1,0,3,3,0,13.636363636363637,True,1.0,MIEKAhlyxbD,Ituri,Bunia,Central,ituri|bunia|central,Central
+ituri,bunia,cnca saio,38,38,38,32,2026-12-01,0,0,0,0,0,0.0,True,25.0,ulOgWQfXorW,Ituri,Bunia,Cnca Saio,ituri|bunia|cnca saio,Cnca Saio
+ituri,bunia,kindia,9,9,9,8,2026-12-10,0,0,1,0,0,0.0,True,16.0,U5asDtCtj6E,Ituri,Bunia,Kindia,ituri|bunia|kindia,Kindia
+ituri,bunia,lembabo,26,26,26,26,2026-11-03,0,0,0,0,0,0.0,False,53.0,mtW3yF6YmQs,Ituri,Bunia,Lembabo,ituri|bunia|lembabo,Lembabo
+ituri,bunia,mudzi maria,205,204,197,183,2026-12-20,0,0,9,1,7,0.49019607843137253,True,6.0,T0TxAMJYzY3,Ituri,Bunia,Mudzi Maria,ituri|bunia|mudzi maria,Mudzi Maria
+ituri,bunia,muhito,44,44,41,32,2026-12-13,0,1,4,0,3,0.0,True,13.0,NtSVmDYDEyO,Ituri,Bunia,Muhito,ituri|bunia|muhito,Muhito
+ituri,bunia,ndibakodu,87,87,85,73,2026-12-15,0,0,4,0,2,0.0,True,11.0,VLkoOhwbJP7,Ituri,Bunia,Ndibakodu,ituri|bunia|ndibakodu,Ndibakodu
+ituri,bunia,ndibakodu it baboa bokoe village,1,1,1,0,2026-12-12,0,0,1,0,0,0.0,True,14.0,,Ituri,Bunia,Ndibakodu It Baboa Bokoe Village,ituri|bunia|ndibakodu it baboa bokoe village,Ndibakodu It Baboa Bokoe Village
+ituri,bunia,ndibakodu it maniema village,2,2,2,0,2026-11-19,0,0,0,0,0,0.0,True,37.0,,Ituri,Bunia,Ndibakodu It Maniema Village,ituri|bunia|ndibakodu it maniema village,Ndibakodu It Maniema Village
+ituri,bunia,ndibakodu it ngezi village,1,1,1,0,2026-12-10,0,0,1,0,0,0.0,True,16.0,,Ituri,Bunia,Ndibakodu It Ngezi Village,ituri|bunia|ndibakodu it ngezi village,Ndibakodu It Ngezi Village
+ituri,bunia,ndibakodu it pentecote village,1,1,1,1,2026-10-31,0,0,0,0,0,0.0,False,56.0,,Ituri,Bunia,Ndibakodu It Pentecote Village,ituri|bunia|ndibakodu it pentecote village,Ndibakodu It Pentecote Village
+ituri,bunia,ndibakodu it pont soderu village,1,1,1,0,2026-11-25,0,0,0,0,0,0.0,True,31.0,,Ituri,Bunia,Ndibakodu It Pont Soderu Village,ituri|bunia|ndibakodu it pont soderu village,Ndibakodu It Pont Soderu Village
+ituri,bunia,ngezi,35,35,35,32,2026-11-16,0,0,0,0,0,0.0,True,40.0,D39YZ3hwr3e,Ituri,Bunia,Ngezi,ituri|bunia|ngezi,Ngezi
+ituri,bunia,nyakasanza,23,22,21,20,2026-12-21,0,0,2,1,1,4.545454545454546,True,5.0,FqHxgAA3ehd,Ituri,Bunia,Nyakasanza,ituri|bunia|nyakasanza,Nyakasanza
+ituri,bunia,nzere,133,133,125,112,2026-12-19,0,0,12,0,8,0.0,True,7.0,tKa78aQdNGD,Ituri,Bunia,Nzere,ituri|bunia|nzere,Nzere
+ituri,bunia,nzere it mudzibala poc,17,17,16,15,2026-12-18,0,0,1,0,1,0.0,True,8.0,,Ituri,Bunia,Nzere It Mudzibala Poc,ituri|bunia|nzere it mudzibala poc,Nzere It Mudzibala Poc
+ituri,bunia,opas,22,22,22,19,2026-12-08,0,0,1,0,0,0.0,True,18.0,W6dkQiVKnF3,Ituri,Bunia,Opas,ituri|bunia|opas,Opas
+ituri,bunia,rwambuzi,147,146,146,136,2026-12-24,0,0,1,1,0,0.684931506849315,True,2.0,IIhtCJgyKhV,Ituri,Bunia,Rwambuzi,ituri|bunia|rwambuzi,Rwambuzi
+ituri,bunia,rwambuzi it aketi village,1,1,1,1,2026-11-05,0,0,0,0,0,0.0,False,51.0,,Ituri,Bunia,Rwambuzi It Aketi Village,ituri|bunia|rwambuzi it aketi village,Rwambuzi It Aketi Village
+ituri,bunia,rwambuzi it bakayolo village,2,2,2,1,2026-11-22,0,0,0,0,0,0.0,True,34.0,,Ituri,Bunia,Rwambuzi It Bakayolo Village,ituri|bunia|rwambuzi it bakayolo village,Rwambuzi It Bakayolo Village
+ituri,bunia,rwambuzi it fichama village,1,1,1,1,2026-11-10,0,0,0,0,0,0.0,False,46.0,,Ituri,Bunia,Rwambuzi It Fichama Village,ituri|bunia|rwambuzi it fichama village,Rwambuzi It Fichama Village
+ituri,bunia,rwambuzi it kazunga village,3,3,3,3,2026-11-10,0,0,0,0,0,0.0,False,46.0,,Ituri,Bunia,Rwambuzi It Kazunga Village,ituri|bunia|rwambuzi it kazunga village,Rwambuzi It Kazunga Village
+ituri,bunia,rwambuzi it ntembo village,1,1,1,1,2026-11-10,0,0,0,0,0,0.0,False,46.0,,Ituri,Bunia,Rwambuzi It Ntembo Village,ituri|bunia|rwambuzi it ntembo village,Rwambuzi It Ntembo Village
+ituri,bunia,simbiliabo,49,49,48,42,2026-12-17,0,0,2,0,1,0.0,True,9.0,cd20n1Lgnzx,Ituri,Bunia,Simbiliabo,ituri|bunia|simbiliabo,Simbiliabo
+ituri,bunia,soleniama,7,7,7,6,2026-12-12,0,0,1,0,0,0.0,True,14.0,KE7AC6P8P9B,Ituri,Bunia,Soleniama,ituri|bunia|soleniama,Soleniama
+ituri,damas,akwe,22,22,21,21,2026-12-16,0,0,1,0,1,0.0,True,10.0,Ijr9fJhYACC,Ituri,Damas,Akwe,ituri|damas|akwe,Akwe
+ituri,damas,dhego,5,5,5,5,2026-10-05,0,0,0,0,0,0.0,False,82.0,KKoW7elj3zK,Ituri,Damas,Dhego,ituri|damas|dhego,Dhego
+ituri,damas,drugesi,3,3,3,3,2026-08-15,0,0,0,0,0,0.0,False,133.0,NlNne8wd4hW,Ituri,Damas,Drugesi,ituri|damas|drugesi,Drugesi
+ituri,damas,masikini,9,9,9,9,2026-11-04,0,0,0,0,0,0.0,False,52.0,XL4L66WcWme,Ituri,Damas,Masikini,ituri|damas|masikini,Masikini
+ituri,damas,mbidjo,4,4,4,4,2026-10-19,0,0,0,0,0,0.0,False,68.0,W7a20gOuDYs,Ituri,Damas,Mbidjo,ituri|damas|mbidjo,Mbidjo
+ituri,drodro,blukwa etat,1,1,1,0,2026-11-27,0,0,0,0,0,0.0,True,29.0,Gne22xrQ2KB,Ituri,Drodro,Blukwa Etat,ituri|drodro|blukwa etat,Blukwa Etat
+ituri,drodro,dhedja,1,1,1,1,2026-11-06,0,0,0,0,0,0.0,False,50.0,NDfKF4vZIsM,Ituri,Drodro,Dhedja,ituri|drodro|dhedja,Dhedja
+ituri,drodro,drodro,15,15,15,13,2026-12-01,0,0,0,0,0,0.0,True,25.0,PjRvxwAJRSu,Ituri,Drodro,Drodro,ituri|drodro|drodro,Drodro
+ituri,drodro,kpalo,2,2,2,2,2026-07-30,0,0,0,0,0,0.0,False,149.0,RW08zkcg8IZ,Ituri,Drodro,Kpalo,ituri|drodro|kpalo,Kpalo
+ituri,drodro,kpanga,1,1,1,1,2026-06-13,0,0,0,0,0,0.0,False,196.0,risQ2EMaoc2,Ituri,Drodro,Kpanga,ituri|drodro|kpanga,Kpanga
+ituri,drodro,nyaudii,1,1,1,1,2026-08-06,0,0,0,0,0,0.0,False,142.0,TMPb4xFOChb,Ituri,Drodro,Nyaudii,ituri|drodro|nyaudii,Nyaudii
+ituri,drodro,saliboko,1,1,1,1,2026-07-03,0,0,0,0,0,0.0,False,176.0,rzKs1cp7PWJ,Ituri,Drodro,Saliboko,ituri|drodro|saliboko,Saliboko
+ituri,drodro,utcha,1,1,1,1,2026-09-04,0,0,0,0,0,0.0,False,113.0,jXe67fx0ZBy,Ituri,Drodro,Utcha,ituri|drodro|utcha,Utcha
+ituri,fataki,bule,5,5,5,5,2026-09-27,0,0,0,0,0,0.0,False,90.0,k2sKrwT4XPe,Ituri,Fataki,Bule,ituri|fataki|bule,Bule
+ituri,fataki,djugu,6,6,6,1,2026-11-28,0,0,0,0,0,0.0,True,28.0,h3SdQzcD0b8,Ituri,Fataki,Djugu,ituri|fataki|djugu,Djugu
+ituri,fataki,fataki,26,26,24,15,2026-12-19,0,0,5,0,2,0.0,True,7.0,uwsW1PoChwK,Ituri,Fataki,Fataki,ituri|fataki|fataki,Fataki
+ituri,fataki,jina,53,53,53,51,2026-12-02,0,0,0,0,0,0.0,True,24.0,g7GfqZpyly0,Ituri,Fataki,Jina,ituri|fataki|jina,Jina
+ituri,fataki,lenga,1,1,0,0,2026-12-18,0,0,1,0,1,0.0,True,8.0,DrK5cxm5AYN,Ituri,Fataki,Lenga,ituri|fataki|lenga,Lenga
+ituri,fataki,ngolo,1,1,1,1,2026-10-25,0,0,0,0,0,0.0,False,62.0,UL0Wiaue1po,Ituri,Fataki,Ngolo,ituri|fataki|ngolo,Ngolo
+ituri,fataki,salama,3,3,3,3,2026-09-30,0,0,0,0,0,0.0,False,87.0,zkozEjjy9wO,Ituri,Fataki,Salama,ituri|fataki|salama,Salama
+ituri,gety,bilima,2,2,2,2,2026-10-08,0,0,0,0,0,0.0,False,79.0,IO3pZbZ0TyP,Ituri,Gety,Bilima,ituri|gety|bilima,Bilima
+ituri,gety,gety,4,4,4,4,2026-10-11,0,0,0,0,0,0.0,False,76.0,WyPQ7LL3X6j,Ituri,Gety,Gety,ituri|gety|gety,Gety
+ituri,gety,isura,1,1,1,1,2026-08-14,0,0,0,0,0,0.0,False,134.0,qDXJg3gpBin,Ituri,Gety,Isura,ituri|gety|isura,Isura
+ituri,gety,olongba,2,2,2,2,2026-10-04,0,0,0,0,0,0.0,False,83.0,hncNkExGumm,Ituri,Gety,Olongba,ituri|gety|olongba,Olongba
+ituri,gety,songolo,2,2,2,2,2026-09-02,0,0,0,0,0,0.0,False,115.0,U0Ck1uATET8,Ituri,Gety,Songolo,ituri|gety|songolo,Songolo
+ituri,kambala,kambala,1,1,1,0,2026-11-26,0,0,0,0,0,0.0,True,30.0,oTrj6OGqpIw,Ituri,Kambala,Kambala,ituri|kambala|kambala,Kambala
+ituri,kambala,nioka,1,1,1,1,2026-07-07,0,0,0,0,0,0.0,False,172.0,Z3iVcP0ENnj,Ituri,Kambala,Nioka,ituri|kambala|nioka,Nioka
+ituri,kambala,rabu,2,2,2,1,2026-11-21,0,0,0,0,0,0.0,True,35.0,irY9Q5VQNO6,Ituri,Kambala,Rabu,ituri|kambala|rabu,Rabu
+ituri,kambala,simbi,2,2,2,2,2026-09-19,0,0,0,0,0,0.0,False,98.0,jsz2ftPmGi1,Ituri,Kambala,Simbi,ituri|kambala|simbi,Simbi
+ituri,kilo,amema,9,9,9,8,2026-11-15,0,0,0,0,0,0.0,True,41.0,wdmXfNoc4Lo,Ituri,Kilo,Amema,ituri|kilo|amema,Amema
+ituri,kilo,bakonde,5,5,5,5,2026-10-20,0,0,0,0,0,0.0,False,67.0,csjHr0SsmRp,Ituri,Kilo,Bakonde,ituri|kilo|bakonde,Bakonde
+ituri,kilo,bunzenzele,2,2,2,2,2026-07-08,0,0,0,0,0,0.0,False,171.0,eAdpMGn8Sfm,Ituri,Kilo,Bunzenzele,ituri|kilo|bunzenzele,Bunzenzele
+ituri,kilo,itendey,8,8,8,7,2026-12-12,0,0,1,0,0,0.0,True,14.0,fIiVjJYTY5h,Ituri,Kilo,Itendey,ituri|kilo|itendey,Itendey
+ituri,kilo,kabakaba,1,1,1,0,2026-12-10,0,0,1,0,0,0.0,True,16.0,ckWSzia85fL,Ituri,Kilo,Kabakaba,ituri|kilo|kabakaba,Kabakaba
+ituri,kilo,kilo etat,15,15,15,15,2026-11-08,0,0,0,0,0,0.0,False,48.0,ovqQrPSxuDt,Ituri,Kilo,Kilo Etat,ituri|kilo|kilo etat,Kilo Etat
+ituri,kilo,kilo mission,6,6,6,3,2026-12-10,0,0,1,0,0,0.0,True,16.0,lCjt0CTP4OF,Ituri,Kilo,Kilo Mission,ituri|kilo|kilo mission,Kilo Mission
+ituri,kilo,lisey,1,1,1,1,2026-11-10,0,0,0,0,0,0.0,False,46.0,olJ8lRLRBcj,Ituri,Kilo,Lisey,ituri|kilo|lisey,Lisey
+ituri,komanda,bamande,57,57,56,56,2026-12-17,0,0,1,0,1,0.0,True,9.0,IZDmxBK9Kx8,Ituri,Komanda,Bamande,ituri|komanda|bamande,Bamande
+ituri,komanda,bandiboli,20,20,20,20,2026-10-19,0,0,0,0,0,0.0,False,68.0,CCYEtJ4BSy0,Ituri,Komanda,Bandiboli,ituri|komanda|bandiboli,Bandiboli
+ituri,komanda,beyi,53,52,52,51,2026-12-21,0,0,2,1,0,1.9230769230769231,True,5.0,LXZg0WgcDNU,Ituri,Komanda,Beyi,ituri|komanda|beyi,Beyi
+ituri,komanda,bwanasura,2,2,2,2,2026-11-11,0,0,0,0,0,0.0,False,45.0,orS2mf9g0Gn,Ituri,Komanda,Bwanasura,ituri|komanda|bwanasura,Bwanasura
+ituri,komanda,komanda,43,43,43,40,2026-12-08,0,0,2,0,0,0.0,True,18.0,Rb1Xdzc7yCz,Ituri,Komanda,Komanda,ituri|komanda|komanda,Komanda
+ituri,komanda,makayanga,4,4,4,4,2026-09-21,0,0,0,0,0,0.0,False,96.0,zrkrdMOaqol,Ituri,Komanda,Makayanga,ituri|komanda|makayanga,Makayanga
+ituri,komanda,mandibe,5,5,5,5,2026-09-13,0,0,0,0,0,0.0,False,104.0,Nq79kRyMLq7,Ituri,Komanda,Mandibe,ituri|komanda|mandibe,Mandibe
+ituri,komanda,mangiva,5,5,5,5,2026-08-08,0,0,0,0,0,0.0,False,140.0,uV1M5csfLWe,Ituri,Komanda,Mangiva,ituri|komanda|mangiva,Mangiva
+ituri,komanda,mangusu,9,9,9,9,2026-10-02,0,0,0,0,0,0.0,False,85.0,xRbOiHzCkNF,Ituri,Komanda,Mangusu,ituri|komanda|mangusu,Mangusu
+ituri,lita,bahwere,124,123,122,115,2026-12-21,0,0,4,1,1,0.8130081300813008,True,5.0,qm5fhaHkXqI,Ituri,Lita,Bahwere,ituri|lita|bahwere,Bahwere
+ituri,lita,d idjo,17,17,17,15,2026-12-09,0,0,1,0,0,0.0,True,17.0,r1IKi1iqwTc,Ituri,Lita,D'idjo,ituri|lita|d idjo,D'idjo
+ituri,lita,katoto,73,72,72,56,2026-12-22,0,0,4,1,0,1.3888888888888888,True,4.0,PBeWmhazyRp,Ituri,Lita,Katoto,ituri|lita|katoto,Katoto
+ituri,lita,kparnganza,1,1,1,1,2026-08-17,0,0,0,0,0,0.0,False,131.0,JmvD9pYY09h,Ituri,Lita,Kparnganza,ituri|lita|kparnganza,Kparnganza
+ituri,lita,lita,86,82,79,68,2026-12-24,1,0,8,4,3,4.878048780487805,True,2.0,jZTEtvJIiCa,Ituri,Lita,Lita,ituri|lita|lita,Lita
+ituri,lita,lita it lita village,1,1,1,0,2026-12-12,0,0,1,0,0,0.0,True,14.0,,Ituri,Lita,Lita It Lita Village,ituri|lita|lita it lita village,Lita It Lita Village
+ituri,lita,loga,1,1,1,1,2026-06-06,0,0,0,0,0,0.0,False,203.0,MtigcPVN4bk,Ituri,Lita,Loga,ituri|lita|loga,Loga
+ituri,lita,lonyo,10,10,10,8,2026-12-04,0,0,0,0,0,0.0,True,22.0,JFwnHMsjuMs,Ituri,Lita,Lonyo,ituri|lita|lonyo,Lonyo
+ituri,lita,mandro,38,37,35,30,2026-12-24,0,1,4,1,2,2.7027027027027026,True,2.0,Bk9LI9p8A89,Ituri,Lita,Mandro,ituri|lita|mandro,Mandro
+ituri,lita,mutumbi,33,33,33,32,2026-12-04,0,0,0,0,0,0.0,True,22.0,oRdVZaEpw8s,Ituri,Lita,Mutumbi,ituri|lita|mutumbi,Mutumbi
+ituri,logo,ajagi,1,1,1,1,2026-06-21,0,0,0,0,0,0.0,False,188.0,JI3SxdyR4XW,Ituri,Logo,Ajagi,ituri|logo|ajagi,Ajagi
+ituri,logo,alagi,1,1,1,1,2026-10-05,0,0,0,0,0,0.0,False,82.0,fY0atMXE2rk,Ituri,Logo,Alagi,ituri|logo|alagi,Alagi
+ituri,logo,lenge,1,1,1,1,2026-09-03,0,0,0,0,0,0.0,False,114.0,DGtcnBVW79i,Ituri,Logo,Lenge,ituri|logo|lenge,Lenge
+ituri,logo,ndrele,1,1,1,1,2026-08-08,0,0,0,0,0,0.0,False,140.0,tYEktXzTLvz,Ituri,Logo,Ndrele,ituri|logo|ndrele,Ndrele
+ituri,logo,nyaa,1,1,1,1,2026-06-04,0,0,0,0,0,0.0,False,205.0,VHqgDfUpPrM,Ituri,Logo,Nyaa,ituri|logo|nyaa,Nyaa
+ituri,logo,thedeja,1,1,1,1,2026-06-04,0,0,0,0,0,0.0,False,205.0,pHwwwr4KZwS,Ituri,Logo,Thedeja,ituri|logo|thedeja,Thedeja
+ituri,logo,ukebu ngali,10,10,10,10,2026-09-04,0,0,0,0,0,0.0,False,113.0,UnU6yCO2Yce,Ituri,Logo,Ukebu Ngali,ituri|logo|ukebu ngali,Ukebu Ngali
+ituri,lolwa,bahaha,1,1,0,0,2026-12-15,0,0,1,0,1,0.0,True,11.0,nOpKjG5I8uX,Ituri,Lolwa,Bahaha,ituri|lolwa|bahaha,Bahaha
+ituri,lolwa,lolwa,29,29,28,27,2026-12-13,0,0,2,0,1,0.0,True,13.0,IGXFZTPGjsw,Ituri,Lolwa,Lolwa,ituri|lolwa|lolwa,Lolwa
+ituri,lolwa,mabangifo,3,3,3,3,2026-09-04,0,0,0,0,0,0.0,False,113.0,RzapWMHdgWT,Ituri,Lolwa,Mabangifo,ituri|lolwa|mabangifo,Mabangifo
+ituri,lolwa,mabitane,5,4,3,3,2026-12-21,0,0,2,1,1,25.0,True,5.0,,Ituri,Lolwa,Mabitane,ituri|lolwa|mabitane,Mabitane
+ituri,lolwa,mabukulu,1,1,1,1,2026-10-21,0,0,0,0,0,0.0,False,66.0,Or6joL76oA3,Ituri,Lolwa,Mabukulu,ituri|lolwa|mabukulu,Mabukulu
+ituri,lolwa,manya,1,1,1,1,2026-08-25,0,0,0,0,0,0.0,False,123.0,woRyuXqOaas,Ituri,Lolwa,Manya,ituri|lolwa|manya,Manya
+ituri,lolwa,pekele,21,18,16,7,2026-12-24,0,1,14,3,2,16.666666666666668,True,2.0,tIJ9QPAZ6px,Ituri,Lolwa,Pekele,ituri|lolwa|pekele,Pekele
+ituri,mahagi,kabasa,1,1,1,1,2026-11-04,0,0,0,0,0,0.0,False,52.0,Jd0ZnchmSum,Ituri,Mahagi,Kabasa,ituri|mahagi|kabasa,Kabasa
+ituri,mahagi,mahagi anglican,2,2,2,1,2026-12-01,0,0,0,0,0,0.0,True,25.0,flyNUAoEY0W,Ituri,Mahagi,Mahagi Anglican,ituri|mahagi|mahagi anglican,Mahagi Anglican
+ituri,mahagi,mahagi etat,3,3,3,3,2026-07-28,0,0,0,0,0,0.0,False,151.0,CtJkvUa1svA,Ituri,Mahagi,Mahagi Etat,ituri|mahagi|mahagi etat,Mahagi Etat
+ituri,mambasa,binase,40,38,36,27,2026-12-20,0,0,4,2,2,5.2631578947368425,True,6.0,gDDy0f99Ust,Ituri,Mambasa,Binase,ituri|mambasa|binase,Binase
+ituri,mambasa,makoko 2,3,3,2,0,2026-12-19,0,0,2,0,1,0.0,True,7.0,sD3eBhXYhOA,Ituri,Mambasa,Makoko 2,ituri|mambasa|makoko 2,Makoko 2
+ituri,mambasa,mambasa,92,86,79,55,2026-12-24,2,0,20,6,7,6.976744186046512,True,2.0,gFbLmeZHR1Z,Ituri,Mambasa,Mambasa,ituri|mambasa|mambasa,Mambasa
+ituri,mambasa,mputu,58,56,54,37,2026-12-25,0,1,9,2,2,3.5714285714285716,True,1.0,vG7PXF3HjBQ,Ituri,Mambasa,Mputu,ituri|mambasa|mputu,Mputu
+ituri,mambasa,salama,38,37,33,24,2026-12-22,0,3,9,1,4,2.7027027027027026,True,4.0,WkFrmOhp9tn,Ituri,Mambasa,Salama,ituri|mambasa|salama,Salama
+ituri,mambasa,tobola,1,1,1,1,2026-11-11,0,0,0,0,0,0.0,False,45.0,rPIaSSRkQRN,Ituri,Mambasa,Tobola,ituri|mambasa|tobola,Tobola
+ituri,mandima,alima,6,5,4,3,2026-12-20,1,0,2,1,1,20.0,True,6.0,nmpEtQKD85h,Ituri,Mandima,Alima,ituri|mandima|alima,Alima
+ituri,mandima,babombi,247,246,245,129,2026-12-23,0,0,12,1,1,0.4065040650406504,True,3.0,PlGAzJ9QT3Z,Ituri,Mandima,Babombi,ituri|mandima|babombi,Babombi
+ituri,mandima,baiti,3,3,2,2,2026-12-15,0,0,1,0,1,0.0,True,11.0,ql3PDdFiawP,Ituri,Mandima,Baiti,ituri|mandima|baiti,Baiti
+ituri,mandima,bakaeku kenya,6,6,6,2,2026-11-18,0,0,0,0,0,0.0,True,38.0,cCYbmPOoN2z,Ituri,Mandima,Bakaeku Kenya,ituri|mandima|bakaeku kenya,Bakaeku Kenya
+ituri,mandima,bella,13,12,11,2,2026-12-20,0,0,3,1,1,8.333333333333334,True,6.0,UQBZ0vScz4X,Ituri,Mandima,Bella,ituri|mandima|bella,Bella
+ituri,mandima,biakato may,12,12,12,8,2026-12-09,0,0,1,0,0,0.0,True,17.0,QWWrM2LvEmk,Ituri,Mandima,Biakato May,ituri|mandima|biakato may,Biakato May
+ituri,mandima,biakato mines,271,267,264,168,2026-12-23,0,0,10,4,3,1.4981273408239701,True,3.0,FEMhIO97DJs,Ituri,Mandima,Biakato Mines,ituri|mandima|biakato mines,Biakato Mines
+ituri,mandima,katanga,99,97,96,44,2026-12-23,1,0,6,2,1,2.0618556701030926,True,3.0,Lw09sFc4zHt,Ituri,Mandima,Katanga,ituri|mandima|katanga,Katanga
+ituri,mandima,lukaya,22,22,22,2,2026-12-12,0,0,3,0,0,0.0,True,14.0,QASewYPNgwk,Ituri,Mandima,Lukaya,ituri|mandima|lukaya,Lukaya
+ituri,mandima,lwemba,19,19,19,2,2026-12-05,0,0,0,0,0,0.0,True,21.0,rkWnKQ5ZSWJ,Ituri,Mandima,Lwemba,ituri|mandima|lwemba,Lwemba
+ituri,mandima,mahu,1,1,1,0,2026-11-17,0,0,0,0,0,0.0,True,39.0,usnwACny5Aw,Ituri,Mandima,Mahu,ituri|mandima|mahu,Mahu
+ituri,mandima,makeke,18,17,15,5,2026-12-20,0,0,6,1,2,5.882352941176471,True,6.0,AzhemwVHJz9,Ituri,Mandima,Makeke,ituri|mandima|makeke,Makeke
+ituri,mandima,makeke it makeke poc,1,1,1,0,2026-11-18,0,0,0,0,0,0.0,True,38.0,,Ituri,Mandima,Makeke It Makeke Poc,ituri|mandima|makeke it makeke poc,Makeke It Makeke Poc
+ituri,mandima,mandima,67,67,63,40,2026-12-16,0,0,16,0,4,0.0,True,10.0,mByVxma5RY4,Ituri,Mandima,Mandima,ituri|mandima|mandima,Mandima
+ituri,mandima,mayuano,15,15,15,9,2026-12-12,0,0,3,0,0,0.0,True,14.0,qmONhXyf76z,Ituri,Mandima,Mayuano,ituri|mandima|mayuano,Mayuano
+ituri,mandima,ngubo,2,2,2,2,2026-10-30,0,0,0,0,0,0.0,False,57.0,LKxxwlzwHMT,Ituri,Mandima,Ngubo,ituri|mandima|ngubo,Ngubo
+ituri,mandima,some,7,7,5,1,2026-12-18,0,0,5,0,2,0.0,True,8.0,QoVGk0ep9KD,Ituri,Mandima,Some,ituri|mandima|some,Some
+ituri,mandima,teturi,25,24,18,7,2026-12-20,0,0,10,1,6,4.166666666666667,True,6.0,RvB66Wawfvw,Ituri,Mandima,Teturi,ituri|mandima|teturi,Teturi
+ituri,mangala,bbaya,76,76,72,61,2026-12-19,0,3,5,0,4,0.0,True,7.0,G7OvXAqgldR,Ituri,Mangala,Bbaya,ituri|mangala|bbaya,Bbaya
+ituri,mangala,kpau,1,1,1,1,2026-07-09,0,0,0,0,0,0.0,False,170.0,KbXWtgtjS2w,Ituri,Mangala,Kpau,ituri|mangala|kpau,Kpau
+ituri,mangala,mandje,202,202,201,155,2026-12-15,0,1,2,0,1,0.0,True,11.0,lT0sWTDmvJN,Ituri,Mangala,Mandje,ituri|mangala|mandje,Mandje
+ituri,mangala,ndjubu,30,30,29,29,2026-12-16,0,0,1,0,1,0.0,True,10.0,npjdxhpUG2P,Ituri,Mangala,Ndjubu,ituri|mangala|ndjubu,Ndjubu
+ituri,mangala,passion,88,88,85,82,2026-12-18,0,0,3,0,3,0.0,True,8.0,wr6Z1VztQmd,Ituri,Mangala,Passion,ituri|mangala|passion,Passion
+ituri,mangala,paty,61,61,60,59,2026-12-15,0,0,1,0,1,0.0,True,11.0,F9o7l3Bantn,Ituri,Mangala,Paty,ituri|mangala|paty,Paty
+ituri,mangala,tchele,114,114,114,114,2026-10-28,0,0,0,0,0,0.0,False,59.0,ovyX0mH6Nlv,Ituri,Mangala,Tchele,ituri|mangala|tchele,Tchele
+ituri,mongbwalu,abelkozo,18,18,18,18,2026-09-16,0,0,0,0,0,0.0,False,101.0,lpgvX5KE47S,Ituri,Mongbwalu,Abelkozo,ituri|mongbwalu|abelkozo,Abelkozo
+ituri,mongbwalu,andisa,2,2,2,2,2026-08-08,0,0,0,0,0,0.0,False,140.0,UOLuVQCX4Kb,Ituri,Mongbwalu,Andisa,ituri|mongbwalu|andisa,Andisa
+ituri,mongbwalu,ceca 20,177,177,176,175,2026-12-14,0,0,1,0,1,0.0,True,12.0,O8oiw6IBLkO,Ituri,Mongbwalu,CECA 20,ituri|mongbwalu|ceca 20,CECA 20
+ituri,mongbwalu,ituri,2,2,2,2,2026-08-17,0,0,0,0,0,0.0,False,131.0,lS4LcUes52W,Ituri,Mongbwalu,Ituri,ituri|mongbwalu|ituri,Ituri
+ituri,mongbwalu,lodjo,24,24,24,22,2026-12-08,0,0,1,0,0,0.0,True,18.0,NjL2jieGKDo,Ituri,Mongbwalu,Lodjo,ituri|mongbwalu|lodjo,Lodjo
+ituri,mongbwalu,mongbwalu,179,179,179,170,2026-12-01,0,0,0,0,0,0.0,True,25.0,Rn5AO6lq0Ha,Ituri,Mongbwalu,Mongbwalu,ituri|mongbwalu|mongbwalu,Mongbwalu
+ituri,mongbwalu,ndcm,72,72,72,69,2026-12-12,0,0,2,0,0,0.0,True,14.0,bkq8hd5eMCx,Ituri,Mongbwalu,NDCM,ituri|mongbwalu|ndcm,NDCM
+ituri,mongbwalu,pilipili,31,31,31,31,2026-09-09,0,0,0,0,0,0.0,False,108.0,nHZAKbuao5A,Ituri,Mongbwalu,Pilipili,ituri|mongbwalu|pilipili,Pilipili
+ituri,mongbwalu,pluto,109,109,107,106,2026-12-18,0,0,2,0,2,0.0,True,8.0,jYINiO9jrBv,Ituri,Mongbwalu,Pluto,ituri|mongbwalu|pluto,Pluto
+ituri,mongbwalu,saio,133,132,127,115,2026-12-23,0,5,9,1,5,0.7575757575757576,True,3.0,ZTbVE71QA8Z,Ituri,Mongbwalu,Saïo,ituri|mongbwalu|saio,Saïo
+ituri,mongbwalu,yedi,3,3,3,2,2026-12-06,0,0,1,0,0,0.0,True,20.0,IitNkeoi8K8,Ituri,Mongbwalu,Yedi,ituri|mongbwalu|yedi,Yedi
+ituri,nia nia,afia ya wagonjwa,14,14,14,13,2026-12-01,0,0,0,0,0,0.0,True,25.0,U1XhYw7EAK5,Ituri,Nia Nia,Afia Ya Wagonjwa,ituri|nia nia|afia ya wagonjwa,Afia Ya Wagonjwa
+ituri,nia nia,alimasi,39,39,39,39,2026-10-30,0,0,0,0,0,0.0,False,57.0,Y8H8gkDttE2,Ituri,Nia Nia,Alimasi,ituri|nia nia|alimasi,Alimasi
+ituri,nia nia,badengaido,3,3,3,1,2026-12-03,0,0,0,0,0,0.0,True,23.0,kHPT1POHooo,Ituri,Nia Nia,Badengaido,ituri|nia nia|badengaido,Badengaido
+ituri,nia nia,bafwabango,85,85,85,83,2026-11-29,0,0,0,0,0,0.0,True,27.0,PLGslQzz2ck,Ituri,Nia Nia,Bafwabango,ituri|nia nia|bafwabango,Bafwabango
+ituri,nia nia,bafwakoa,4,4,4,4,2026-09-16,0,0,0,0,0,0.0,False,101.0,oFc2sg6ieMw,Ituri,Nia Nia,Bafwakoa,ituri|nia nia|bafwakoa,Bafwakoa
+ituri,nia nia,bafwambaya,64,64,64,63,2026-11-16,0,0,0,0,0,0.0,True,40.0,cTaKWH9vYtt,Ituri,Nia Nia,Bafwambaya,ituri|nia nia|bafwambaya,Bafwambaya
+ituri,nia nia,bafwanekengele,12,12,12,12,2026-10-02,0,0,0,0,0,0.0,False,85.0,zLVhLhTfWBJ,Ituri,Nia Nia,Bafwanekengele,ituri|nia nia|bafwanekengele,Bafwanekengele
+ituri,nia nia,cecca 16,44,43,43,43,2026-12-20,0,0,1,1,0,2.3255813953488373,True,6.0,RF3Ek0LFl6B,Ituri,Nia Nia,CECCA 16,ituri|nia nia|cecca 16,CECCA 16
+ituri,nia nia,juhudi,116,116,116,116,2026-10-25,0,0,0,0,0,0.0,False,62.0,a3EpEUIVfat,Ituri,Nia Nia,Juhudi,ituri|nia nia|juhudi,Juhudi
+ituri,nia nia,sadiki,1,1,1,1,2026-07-18,0,0,0,0,0,0.0,False,161.0,,Ituri,Nia Nia,Sadiki,ituri|nia nia|sadiki,Sadiki
+ituri,nizi,baimani,19,19,19,12,2026-11-26,0,0,0,0,0,0.0,True,30.0,dT97uSv3Drs,Ituri,Nizi,Baimani,ituri|nizi|baimani,Baimani
+ituri,nizi,ce 39 iga barriere,52,52,52,49,2026-12-09,0,0,1,0,0,0.0,True,17.0,IIQpx0B0r9m,Ituri,Nizi,CE 39 Iga Barrière,ituri|nizi|ce 39 iga barriere,CE 39 Iga Barrière
+ituri,nizi,heritage,347,341,339,322,2026-12-23,0,0,9,6,2,1.7595307917888563,True,3.0,iMMbK4RMw2v,Ituri,Nizi,Heritage,ituri|nizi|heritage,Heritage
+ituri,nizi,kambe,3,3,3,3,2026-10-05,0,0,0,0,0,0.0,False,82.0,XX1amR064dY,Ituri,Nizi,Kambe,ituri|nizi|kambe,Kambe
+ituri,nizi,lingo,60,60,59,57,2026-12-13,0,0,3,0,1,0.0,True,13.0,WlGv1GVwUM1,Ituri,Nizi,Lingo,ituri|nizi|lingo,Lingo
+ituri,nizi,lopa,176,171,169,140,2026-12-23,1,0,13,5,2,2.9239766081871346,True,3.0,J6dlmsJzHrM,Ituri,Nizi,Lopa,ituri|nizi|lopa,Lopa
+ituri,nizi,luchay,33,32,31,23,2026-12-22,0,0,4,1,1,3.125,True,4.0,SKinqjONY0V,Ituri,Nizi,Luchay,ituri|nizi|luchay,Luchay
+ituri,nizi,mbau it iga barriere poc,1,1,1,0,2026-11-26,0,0,0,0,0,0.0,True,30.0,,Ituri,Nizi,Mbau It Iga Barriere Poc,ituri|nizi|mbau it iga barriere poc,Mbau It Iga Barriere Poc
+ituri,nizi,ndjanga,40,38,38,33,2026-12-24,0,0,2,2,0,5.2631578947368425,True,2.0,oBgiUBZvj5G,Ituri,Nizi,Ndjanga,ituri|nizi|ndjanga,Ndjanga
+ituri,nizi,nizi,294,289,286,264,2026-12-24,0,1,13,5,3,1.7301038062283738,True,2.0,hxgdq2xhuuR,Ituri,Nizi,Nizi,ituri|nizi|nizi,Nizi
+ituri,nizi,risasi,2,2,2,2,2026-10-01,0,0,0,0,0,0.0,False,86.0,oLeroqrqj0C,Ituri,Nizi,Risasi,ituri|nizi|risasi,Risasi
+ituri,nyankunde,badiya,2,2,2,2,2026-08-13,0,0,0,0,0,0.0,False,135.0,Dlw0YzoPsbL,Ituri,Nyankunde,Badiya,ituri|nyankunde|badiya,Badiya
+ituri,nyankunde,birinyama,4,4,4,4,2026-10-14,0,0,0,0,0,0.0,False,73.0,pWIaHWv562z,Ituri,Nyankunde,Birinyama,ituri|nyankunde|birinyama,Birinyama
+ituri,nyankunde,irumu,5,5,5,4,2026-11-20,0,0,0,0,0,0.0,True,36.0,VSvrO6Jl0xq,Ituri,Nyankunde,Irumu,ituri|nyankunde|irumu,Irumu
+ituri,nyankunde,kombokabo,3,3,3,3,2026-11-02,0,0,0,0,0,0.0,False,54.0,dDyOe03YxEW,Ituri,Nyankunde,Kombokabo,ituri|nyankunde|kombokabo,Kombokabo
+ituri,nyankunde,marabo,12,12,12,12,2026-08-17,0,0,0,0,0,0.0,False,131.0,JEOMpe2wXFX,Ituri,Nyankunde,Marabo,ituri|nyankunde|marabo,Marabo
+ituri,nyankunde,nyankunde,283,283,276,222,2026-12-18,0,0,25,0,7,0.0,True,8.0,oVkA4Zs5sPl,Ituri,Nyankunde,Nyankunde,ituri|nyankunde|nyankunde,Nyankunde
+ituri,nyankunde,sezabo,2,2,2,2,2026-08-07,0,0,0,0,0,0.0,False,141.0,jtYBgcBPgf2,Ituri,Nyankunde,Sezabo,ituri|nyankunde|sezabo,Sezabo
+ituri,nyankunde,sota,48,48,48,48,2026-10-02,0,0,0,0,0,0.0,False,85.0,K4uJhY7qqfm,Ituri,Nyankunde,Sota,ituri|nyankunde|sota,Sota
+ituri,nyankunde,tumbiabo,1,1,1,1,2026-05-29,0,0,0,0,0,0.0,False,211.0,GOUkO5WxnDp,Ituri,Nyankunde,Tumbiabo,ituri|nyankunde|tumbiabo,Tumbiabo
+ituri,rimba,amee,1,1,1,1,2026-09-01,0,0,0,0,0,0.0,False,116.0,XvGvmOSgyTm,Ituri,Rimba,Amee,ituri|rimba|amee,Amee
+ituri,rimba,avu,4,4,4,1,2026-12-02,0,0,0,0,0,0.0,True,24.0,K2DtutEOebK,Ituri,Rimba,Avu,ituri|rimba|avu,Avu
+ituri,rimba,awu,3,3,3,3,2026-10-09,0,0,0,0,0,0.0,False,78.0,tVW0mLVFQo1,Ituri,Rimba,Awu,ituri|rimba|awu,Awu
+ituri,rimba,gamba,1,1,1,1,2026-06-02,0,0,0,0,0,0.0,False,207.0,WU9zkA6RA1L,Ituri,Rimba,Gamba,ituri|rimba|gamba,Gamba
+ituri,rimba,ngote,14,14,14,14,2026-10-31,0,0,0,0,0,0.0,False,56.0,LYFc37l6A6U,Ituri,Rimba,Ngote,ituri|rimba|ngote,Ngote
+ituri,rimba,panyabio,2,2,2,2,2026-11-04,0,0,0,0,0,0.0,False,52.0,mZvpwfKiAlE,Ituri,Rimba,Panyabio,ituri|rimba|panyabio,Panyabio
+ituri,rimba,rimba,7,7,7,7,2026-11-06,0,0,0,0,0,0.0,False,50.0,EjaDPWlpLl5,Ituri,Rimba,Rimba,ituri|rimba|rimba,Rimba
+ituri,rimba,ter ususa,1,1,1,1,2026-07-30,0,0,0,0,0,0.0,False,149.0,cqD5C5jVLIo,Ituri,Rimba,Ter Ususa,ituri|rimba|ter ususa,Ter Ususa
+ituri,rimba,unyebo,1,1,1,1,2026-10-16,0,0,0,0,0,0.0,False,71.0,aUZMBQY7cEd,Ituri,Rimba,Unyebo,ituri|rimba|unyebo,Unyebo
+ituri,rimba,zavi,1,1,1,1,2026-09-17,0,0,0,0,0,0.0,False,100.0,RVoqQ4Zk5RV,Ituri,Rimba,Zavi,ituri|rimba|zavi,Zavi
+ituri,rwampara,balazana,3,3,3,2,2026-12-07,0,0,1,0,0,0.0,True,19.0,qdAGUth5UcF,Ituri,Rwampara,Balazana,ituri|rwampara|balazana,Balazana
+ituri,rwampara,bayhana,2,2,1,1,2026-12-16,0,0,1,0,1,0.0,True,10.0,s3eOdlaH3Z4,Ituri,Rwampara,Bayhana,ituri|rwampara|bayhana,Bayhana
+ituri,rwampara,bogoro,3,3,3,3,2026-08-05,0,0,0,0,0,0.0,False,143.0,Lt0EIyYXuEY,Ituri,Rwampara,Bogoro,ituri|rwampara|bogoro,Bogoro
+ituri,rwampara,dele,13,12,12,12,2026-12-21,0,0,1,1,0,8.333333333333334,True,5.0,t5HwkZcc3hZ,Ituri,Rwampara,Dele,ituri|rwampara|dele,Dele
+ituri,rwampara,dele it barriere dele poc,1,1,1,1,2026-07-14,0,0,0,0,0,0.0,False,165.0,,Ituri,Rwampara,Dele It Barriere Dele Poc,ituri|rwampara|dele it barriere dele poc,Dele It Barriere Dele Poc
+ituri,rwampara,dele it ferme dele 3 village,1,0,0,0,2026-12-20,0,0,1,1,0,,True,6.0,,Ituri,Rwampara,Dele It Ferme Dele 3 Village,ituri|rwampara|dele it ferme dele 3 village,Dele It Ferme Dele 3 Village
+ituri,rwampara,hoho,251,251,251,250,2026-11-20,0,0,0,0,0,0.0,True,36.0,KMoYoWj0xXh,Ituri,Rwampara,Hoho,ituri|rwampara|hoho,Hoho
+ituri,rwampara,kabarole,4,4,4,4,2026-09-06,0,0,0,0,0,0.0,False,111.0,Ji6KbLRfKwQ,Ituri,Rwampara,Kabarole,ituri|rwampara|kabarole,Kabarole
+ituri,rwampara,kunda,11,11,10,9,2026-12-14,0,1,2,0,1,0.0,True,12.0,gb2MLTIrXlm,Ituri,Rwampara,Kunda,ituri|rwampara|kunda,Kunda
+ituri,rwampara,lengabo,22,21,20,18,2026-12-23,0,0,3,1,1,4.761904761904762,True,3.0,kuZPZrmN2Kb,Ituri,Rwampara,Lengabo,ituri|rwampara|lengabo,Lengabo
+ituri,rwampara,mwanga,19,19,19,14,2026-12-10,0,0,1,0,0,0.0,True,16.0,PnXhNBXlxBU,Ituri,Rwampara,Mwanga,ituri|rwampara|mwanga,Mwanga
+ituri,rwampara,mwanga it kasongo village,1,1,1,0,2026-12-10,0,0,1,0,0,0.0,True,16.0,,Ituri,Rwampara,Mwanga It Kasongo Village,ituri|rwampara|mwanga it kasongo village,Mwanga It Kasongo Village
+ituri,rwampara,ntoma,7,7,6,1,2026-12-14,0,0,2,0,1,0.0,True,12.0,lkLEhOqRO7Y,Ituri,Rwampara,Ntoma,ituri|rwampara|ntoma,Ntoma
+ituri,rwampara,police de frontiere,337,337,337,335,2026-12-08,0,0,1,0,0,0.0,True,18.0,,Ituri,Rwampara,Police De Frontiere,ituri|rwampara|police de frontiere,Police De Frontiere
+ituri,rwampara,rwampara,379,377,376,359,2026-12-22,0,0,10,2,1,0.5305039787798409,True,4.0,Jls8Hs8TflQ,Ituri,Rwampara,Rwampara,ituri|rwampara|rwampara,Rwampara
+ituri,rwampara,shari,59,59,58,55,2026-12-16,0,1,1,0,1,0.0,True,10.0,xFjS84BKzLc,Ituri,Rwampara,Shari,ituri|rwampara|shari,Shari
+ituri,rwampara,tchunga,32,32,30,28,2026-12-19,0,0,2,0,2,0.0,True,7.0,,Ituri,Rwampara,Tchunga,ituri|rwampara|tchunga,Tchunga
+ituri,tchomia,kasenyi centre,25,25,25,25,2026-10-30,0,0,0,0,0,0.0,False,57.0,uW2fGlrNGBs,Ituri,Tchomia,Kasenyi Centre,ituri|tchomia|kasenyi centre,Kasenyi Centre
+ituri,tchomia,kasenyi cite,6,6,6,6,2026-10-19,0,0,0,0,0,0.0,False,68.0,xBQt3E87MTA,Ituri,Tchomia,Kasenyi Cité,ituri|tchomia|kasenyi cite,Kasenyi Cité
+ituri,tchomia,kikoga,2,2,2,2,2026-07-09,0,0,0,0,0,0.0,False,170.0,wLPzyijzUKV,Ituri,Tchomia,Kikoga,ituri|tchomia|kikoga,Kikoga
+ituri,tchomia,nana,3,3,3,3,2026-08-21,0,0,0,0,0,0.0,False,127.0,Dgut9Mgj2RN,Ituri,Tchomia,Nana,ituri|tchomia|nana,Nana
+ituri,tchomia,nyamamba,1,1,1,1,2026-07-18,0,0,0,0,0,0.0,False,161.0,YNxzwPeZQUP,Ituri,Tchomia,Nyamamba,ituri|tchomia|nyamamba,Nyamamba
+ituri,tchomia,nyamusasi,6,6,6,6,2026-08-30,0,0,0,0,0,0.0,False,118.0,CgmkI2N0EQc,Ituri,Tchomia,Nyamusasi,ituri|tchomia|nyamusasi,Nyamusasi
+ituri,tchomia,sabe,24,24,24,24,2026-09-29,0,0,0,0,0,0.0,False,88.0,VQMD7B3g1VH,Ituri,Tchomia,Sabe,ituri|tchomia|sabe,Sabe
+ituri,tchomia,tchomia,20,20,20,20,2026-09-23,0,0,0,0,0,0.0,False,94.0,HwOzMLU1oNN,Ituri,Tchomia,Tchomia,ituri|tchomia|tchomia,Tchomia
+nord kivu,alimbongo,alimbongo,4,4,4,4,2026-10-15,0,0,0,0,0,0.0,False,72.0,VEhPr9jYMda,Nord-Kivu,Alimbongo,Alimbongo,nord kivu|alimbongo|alimbongo,Alimbongo
+nord kivu,alimbongo,kalungu,2,2,2,2,2026-10-12,0,0,0,0,0,0.0,False,75.0,EH5ATseJJDk,Nord-Kivu,Alimbongo,Kalungu,nord kivu|alimbongo|kalungu,Kalungu
+nord kivu,alimbongo,kasingiri,1,1,1,0,2026-12-02,0,0,0,0,0,0.0,True,24.0,nLN3kqrfUmN,Nord-Kivu,Alimbongo,Kasingiri,nord kivu|alimbongo|kasingiri,Kasingiri
+nord kivu,alimbongo,kikyo,1,1,1,0,2026-11-30,0,0,0,0,0,0.0,True,26.0,lD2wj3QYOsR,Nord-Kivu,Alimbongo,Kikyo,nord kivu|alimbongo|kikyo,Kikyo
+nord kivu,alimbongo,kilonge,2,2,1,1,2026-12-15,0,1,1,0,1,0.0,True,11.0,NgR4pghHKxT,Nord-Kivu,Alimbongo,Kilonge,nord kivu|alimbongo|kilonge,Kilonge
+nord kivu,alimbongo,kitsombiro,3,3,3,2,2026-12-07,0,0,1,0,0,0.0,True,19.0,wtCZgDia2HC,Nord-Kivu,Alimbongo,Kitsombiro,nord kivu|alimbongo|kitsombiro,Kitsombiro
+nord kivu,alimbongo,luseke,1,1,1,1,2026-10-04,0,0,0,0,0,0.0,False,83.0,NfI88yUsYbC,Nord-Kivu,Alimbongo,Luseke,nord kivu|alimbongo|luseke,Luseke
+nord kivu,beni,benengule,92,82,79,55,2026-12-25,1,0,19,10,3,12.195121951219512,True,1.0,ponU82H93Aj,Nord-Kivu,Beni,Benengule,nord kivu|beni|benengule,Benengule
+nord kivu,beni,boikene,43,42,40,26,2026-12-23,0,1,9,1,2,2.380952380952381,True,3.0,p662MQwij46,Nord-Kivu,Beni,Boikene,nord kivu|beni|boikene,Boikene
+nord kivu,beni,bundji,133,131,130,99,2026-12-21,2,1,14,2,1,1.5267175572519085,True,5.0,SnUUdqi9SD9,Nord-Kivu,Beni,Bundji,nord kivu|beni|bundji,Bundji
+nord kivu,beni,butanuka,49,43,42,16,2026-12-24,1,0,14,6,1,13.953488372093023,True,2.0,CK3hRogAr1M,Nord-Kivu,Beni,Butanuka,nord kivu|beni|butanuka,Butanuka
+nord kivu,beni,butsili,112,104,97,74,2026-12-25,2,1,19,8,7,7.6923076923076925,True,1.0,CjfO7hXPxSU,Nord-Kivu,Beni,Butsili,nord kivu|beni|butsili,Butsili
+nord kivu,beni,kanzulinzuli,188,169,152,127,2026-12-25,2,3,40,19,17,11.242603550295858,True,1.0,y7auSo3s5In,Nord-Kivu,Beni,Kanzulinzuli,nord kivu|beni|kanzulinzuli,Kanzulinzuli
+nord kivu,beni,kasabinyole,69,63,56,34,2026-12-24,1,1,22,6,7,9.523809523809524,True,2.0,mvnKjUFPdZY,Nord-Kivu,Beni,Kasabinyole,nord kivu|beni|kasabinyole,Kasabinyole
+nord kivu,beni,kasanga,60,59,55,34,2026-12-25,0,0,14,1,4,1.694915254237288,True,1.0,gnCpzrlwxQm,Nord-Kivu,Beni,Kasanga,nord kivu|beni|kasanga,Kasanga
+nord kivu,beni,kuka,48,45,41,30,2026-12-23,0,0,8,3,4,6.666666666666667,True,3.0,EdjME8t2wgw,Nord-Kivu,Beni,Kuka,nord kivu|beni|kuka,Kuka
+nord kivu,beni,mabakanga,32,32,31,18,2026-12-16,0,0,5,0,1,0.0,True,10.0,ISScc6psNVq,Nord-Kivu,Beni,Mabakanga,nord kivu|beni|mabakanga,Mabakanga
+nord kivu,beni,mabolio,33,31,30,25,2026-12-25,1,0,4,2,1,6.451612903225806,True,1.0,yLYnpXVClma,Nord-Kivu,Beni,Mabolio,nord kivu|beni|mabolio,Mabolio
+nord kivu,beni,madrandele,68,64,63,27,2026-12-24,1,0,10,4,1,6.25,True,2.0,f8w2eoBB45P,Nord-Kivu,Beni,Madrandele,nord kivu|beni|madrandele,Madrandele
+nord kivu,beni,malepe,44,39,38,22,2026-12-21,3,0,9,5,1,12.820512820512821,True,5.0,Xrn6aLV0gpf,Nord-Kivu,Beni,Malepe,nord kivu|beni|malepe,Malepe
+nord kivu,beni,mangothe,157,138,134,91,2026-12-25,7,1,38,19,4,13.768115942028986,True,1.0,DG9AjZXNCa6,Nord-Kivu,Beni,Mangothe,nord kivu|beni|mangothe,Mangothe
+nord kivu,beni,mukulya,19,18,15,10,2026-12-21,0,1,6,1,3,5.555555555555555,True,5.0,Dh2LbTYnYop,Nord-Kivu,Beni,Mukulya,nord kivu|beni|mukulya,Mukulya
+nord kivu,beni,ndindi,72,63,62,41,2026-12-24,1,0,20,9,1,14.285714285714286,True,2.0,OPTqljWjf7d,Nord-Kivu,Beni,Ndindi,nord kivu|beni|ndindi,Ndindi
+nord kivu,beni,ngilinga,44,43,40,28,2026-12-20,0,0,5,1,3,2.3255813953488373,True,6.0,XNuBW8MwmNu,Nord-Kivu,Beni,Ngilinga,nord kivu|beni|ngilinga,Ngilinga
+nord kivu,beni,ngongolio,162,146,137,97,2026-12-24,2,3,31,16,9,10.95890410958904,True,2.0,A3gZeXx1ZZX,Nord-Kivu,Beni,Ngongolio,nord kivu|beni|ngongolio,Ngongolio
+nord kivu,beni,nzuma nk mavivi barriere poc,1,1,1,1,2026-11-05,0,0,0,0,0,0.0,False,51.0,,Nord Kivu,Beni,Nzuma Nk Mavivi Barriere Poc,nord kivu|beni|nzuma nk mavivi barriere poc,Nzuma Nk Mavivi Barriere Poc
+nord kivu,beni,paida,26,20,20,11,2026-12-23,1,0,10,6,0,30.0,True,3.0,QtONdrFJUdx,Nord-Kivu,Beni,Paida,nord kivu|beni|paida,Paida
+nord kivu,beni,rwangoma,53,45,44,19,2026-12-25,1,0,15,8,1,17.77777777777778,True,1.0,z2y0SSu49FG,Nord-Kivu,Beni,Rwangoma,nord kivu|beni|rwangoma,Rwangoma
+nord kivu,beni,sayo,1,1,1,0,2026-12-12,0,0,1,0,0,0.0,True,14.0,bZWsBME6iMy,Nord-Kivu,Beni,Sayo,nord kivu|beni|sayo,Sayo
+nord kivu,beni,supa,3,3,3,2,2026-12-02,0,0,0,0,0,0.0,True,24.0,D1jsXV66m3i,Nord-Kivu,Beni,Supa,nord kivu|beni|supa,Supa
+nord kivu,beni,tamende,76,73,71,45,2026-12-23,0,1,14,3,2,4.109589041095891,True,3.0,QH3IHCB30NU,Nord-Kivu,Beni,Tamende,nord kivu|beni|tamende,Tamende
+nord kivu,beni,tuungane,26,24,23,21,2026-12-22,0,1,4,2,1,8.333333333333334,True,4.0,H7EDOoTNPk1,Nord-Kivu,Beni,Tuungane,nord kivu|beni|tuungane,Tuungane
+nord kivu,biena,anuarite,8,8,8,6,2026-12-02,0,0,0,0,0,0.0,True,24.0,h6W2rf8lNdN,Nord-Kivu,Biena,Anuarite,nord kivu|biena|anuarite,Anuarite
+nord kivu,biena,biambwe,3,3,3,3,2026-11-11,0,0,0,0,0,0.0,False,45.0,GrDhv12arIq,Nord-Kivu,Biena,Biambwe,nord kivu|biena|biambwe,Biambwe
+nord kivu,biena,kiragho,2,2,2,1,2026-11-17,0,0,0,0,0,0.0,True,39.0,hJzlyGBSebt,Nord-Kivu,Biena,Kiragho,nord kivu|biena|kiragho,Kiragho
+nord kivu,biena,kirima,1,1,1,1,2026-09-25,0,0,0,0,0,0.0,False,92.0,OSNqTEMmClm,Nord-Kivu,Biena,Kirima,nord kivu|biena|kirima,Kirima
+nord kivu,biena,mambowa,11,11,11,9,2026-11-24,0,0,0,0,0,0.0,True,32.0,rGOrbxMbXhE,Nord-Kivu,Biena,Mambowa,nord kivu|biena|mambowa,Mambowa
+nord kivu,biena,somea,1,1,1,1,2026-11-06,0,0,0,0,0,0.0,False,50.0,wrxJdVJnioQ,Nord-Kivu,Biena,Somea,nord kivu|biena|somea,Somea
+nord kivu,butembo,katsya,36,36,35,31,2026-12-17,0,1,1,0,1,0.0,True,9.0,OoDLplNNgvA,Nord-Kivu,Butembo,Katsya,nord kivu|butembo|katsya,Katsya
+nord kivu,butembo,kyangike,101,101,96,88,2026-12-19,0,0,6,0,5,0.0,True,7.0,yfTb6ON2Suq,Nord-Kivu,Butembo,Kyangike,nord kivu|butembo|kyangike,Kyangike
+nord kivu,butembo,makasi,48,47,46,35,2026-12-21,0,0,8,1,1,2.127659574468085,True,5.0,T2CYe0dUasP,Nord-Kivu,Butembo,Makasi,nord kivu|butembo|makasi,Makasi
+nord kivu,butembo,malende,16,16,16,15,2026-11-17,0,0,0,0,0,0.0,True,39.0,zx4T6k2ZDU7,Nord-Kivu,Butembo,Malende,nord kivu|butembo|malende,Malende
+nord kivu,butembo,mama musayi,10,10,9,7,2026-12-15,0,0,1,0,1,0.0,True,11.0,iTHTvU2lW2x,Nord-Kivu,Butembo,Mama Musayi,nord kivu|butembo|mama musayi,Mama Musayi
+nord kivu,butembo,matanda,41,41,37,25,2026-12-19,0,0,6,0,4,0.0,True,7.0,wn5OSK5b7UQ,Nord-Kivu,Butembo,Matanda,nord kivu|butembo|matanda,Matanda
+nord kivu,butembo,mondo,16,16,16,14,2026-12-03,0,0,0,0,0,0.0,True,23.0,QqHuSRdy9Qd,Nord-Kivu,Butembo,Mondo,nord kivu|butembo|mondo,Mondo
+nord kivu,butembo,munzambaye,14,14,14,13,2026-12-09,0,0,1,0,0,0.0,True,17.0,OMfXuejcpQI,Nord-Kivu,Butembo,Munzambaye,nord kivu|butembo|munzambaye,Munzambaye
+nord kivu,butembo,vulamba,6,6,6,5,2026-12-01,0,0,0,0,0,0.0,True,25.0,A0oyLWQTWhc,Nord-Kivu,Butembo,Vulamba,nord kivu|butembo|vulamba,Vulamba
+nord kivu,butembo,vulindi,14,14,14,11,2026-12-04,0,0,0,0,0,0.0,True,22.0,SXLZJiU2ah4,Nord-Kivu,Butembo,Vulindi,nord kivu|butembo|vulindi,Vulindi
+nord kivu,butembo,vusenzera,87,86,82,71,2026-12-22,0,0,6,1,4,1.1627906976744187,True,4.0,rWJ3LzOnnnJ,Nord-Kivu,Butembo,Vusenzera,nord kivu|butembo|vusenzera,Vusenzera
+nord kivu,butembo,vutetse,12,12,12,12,2026-11-12,0,0,0,0,0,0.0,False,44.0,PjLlegeyqXB,Nord-Kivu,Butembo,Vutetse,nord kivu|butembo|vutetse,Vutetse
+nord kivu,butembo,vutike,18,18,18,14,2026-12-03,0,0,0,0,0,0.0,True,23.0,jnez4Vw2L3r,Nord-Kivu,Butembo,Vutike,nord kivu|butembo|vutike,Vutike
+nord kivu,butembo,vutsundo,14,14,14,12,2026-12-04,0,0,0,0,0,0.0,True,22.0,sA1baKVtSvB,Nord-Kivu,Butembo,Vutsundo,nord kivu|butembo|vutsundo,Vutsundo
+nord kivu,butembo,vuvatsi,6,5,5,5,2026-12-22,1,0,1,1,0,20.0,True,4.0,yN8b3QVwMdh,Nord-Kivu,Butembo,Vuvatsi,nord kivu|butembo|vuvatsi,Vuvatsi
+nord kivu,goma,heal africa,1,1,1,1,2026-05-22,0,0,0,0,0,0.0,False,218.0,fXBChtLlBH2,Nord-Kivu,Goma,Heal Africa,nord kivu|goma|heal africa,Heal Africa
+nord kivu,kalunguta,amani kisungu,4,4,4,4,2026-09-29,0,0,0,0,0,0.0,False,88.0,iO0cWKHv8Zi,Nord-Kivu,Kalunguta,Amani Kisungu,nord kivu|kalunguta|amani kisungu,Amani Kisungu
+nord kivu,kalunguta,butuhe,8,8,8,8,2026-09-21,0,0,0,0,0,0.0,False,96.0,Z2a2DWvy2AG,Nord-Kivu,Kalunguta,Butuhe,nord kivu|kalunguta|butuhe,Butuhe
+nord kivu,kalunguta,kabasha,14,10,10,4,2026-12-23,0,0,6,4,0,40.0,True,3.0,s6rgmmgNIs7,Nord-Kivu,Kalunguta,Kabasha,nord kivu|kalunguta|kabasha,Kabasha
+nord kivu,kalunguta,kahamba,15,8,8,8,2026-12-21,0,0,7,7,0,87.5,True,5.0,qGUhCFIUrHE,Nord-Kivu,Kalunguta,Kahamba,nord kivu|kalunguta|kahamba,Kahamba
+nord kivu,kalunguta,kalunguta,17,15,14,10,2026-12-22,0,0,4,2,1,13.333333333333334,True,4.0,vTwNxacx1W3,Nord-Kivu,Kalunguta,Kalunguta,nord kivu|kalunguta|kalunguta,Kalunguta
+nord kivu,kalunguta,kasebere,1,1,1,1,2026-10-29,0,0,0,0,0,0.0,False,58.0,VQA5whUmpHG,Nord-Kivu,Kalunguta,Kasebere,nord kivu|kalunguta|kasebere,Kasebere
+nord kivu,kalunguta,kavakubi,12,8,8,5,2026-12-23,0,0,4,4,0,50.0,True,3.0,qWbAq4MwFSz,Nord-Kivu,Kalunguta,Kavakubi,nord kivu|kalunguta|kavakubi,Kavakubi
+nord kivu,kalunguta,kivetya,3,3,3,2,2026-11-30,0,0,0,0,0,0.0,True,26.0,GkWQkr8VMHu,Nord-Kivu,Kalunguta,Kivetya,nord kivu|kalunguta|kivetya,Kivetya
+nord kivu,kalunguta,lisasa,1,1,1,1,2026-09-21,0,0,0,0,0,0.0,False,96.0,Lbfl1UMo5pP,Nord-Kivu,Kalunguta,Lisasa,nord kivu|kalunguta|lisasa,Lisasa
+nord kivu,kalunguta,maboya,24,24,24,21,2026-11-25,0,0,0,0,0,0.0,True,31.0,VtBeQWSy0bA,Nord-Kivu,Kalunguta,Maboya,nord kivu|kalunguta|maboya,Maboya
+nord kivu,kalunguta,maboya nk maboya poc,1,1,1,1,2026-10-20,0,0,0,0,0,0.0,False,67.0,,Nord Kivu,Kalunguta,Maboya Nk Maboya Poc,nord kivu|kalunguta|maboya nk maboya poc,Maboya Nk Maboya Poc
+nord kivu,kalunguta,mabuku,5,1,1,0,2026-12-23,0,0,5,4,0,400.0,True,3.0,TmyjhpU5UhL,Nord-Kivu,Kalunguta,Mabuku,nord kivu|kalunguta|mabuku,Mabuku
+nord kivu,kalunguta,mambingi,15,12,8,2,2026-12-22,0,0,7,3,4,25.0,True,4.0,EQehAg5EiZi,Nord-Kivu,Kalunguta,Mambingi,nord kivu|kalunguta|mambingi,Mambingi
+nord kivu,kalunguta,mataba,2,2,2,2,2026-10-31,0,0,0,0,0,0.0,False,56.0,wBeea682zc0,Nord-Kivu,Kalunguta,Mataba,nord kivu|kalunguta|mataba,Mataba
+nord kivu,kalunguta,vurondo,2,2,2,1,2026-12-02,0,0,0,0,0,0.0,True,24.0,TbTP3D0j7Dz,Nord-Kivu,Kalunguta,Vurondo,nord kivu|kalunguta|vurondo,Vurondo
+nord kivu,katwa,irangya,22,21,20,19,2026-12-21,0,0,2,1,1,4.761904761904762,True,5.0,txrozpeHjNU,Nord-Kivu,Katwa,Irangya,nord kivu|katwa|irangya,Irangya
+nord kivu,katwa,kambuli,4,4,4,3,2026-11-22,0,0,0,0,0,0.0,True,34.0,Z4tk92KpEPI,Nord-Kivu,Katwa,Kambuli,nord kivu|katwa|kambuli,Kambuli
+nord kivu,katwa,kihinga,8,7,7,7,2026-12-20,0,0,1,1,0,14.285714285714286,True,6.0,NZzADWTovv1,Nord-Kivu,Katwa,Kihinga,nord kivu|katwa|kihinga,Kihinga
+nord kivu,katwa,kivika,22,21,21,21,2026-12-23,0,0,1,1,0,4.761904761904762,True,3.0,ABS8Oeg19Mj,Nord-Kivu,Katwa,Kivika,nord kivu|katwa|kivika,Kivika
+nord kivu,katwa,kyaghala,79,79,79,68,2026-12-11,0,0,3,0,0,0.0,True,15.0,G8MOvvUhJZy,Nord-Kivu,Katwa,Kyaghala,nord kivu|katwa|kyaghala,Kyaghala
+nord kivu,katwa,makangala,33,33,31,28,2026-12-15,0,0,4,0,2,0.0,True,11.0,AuAnyiQfbRG,Nord-Kivu,Katwa,Makangala,nord kivu|katwa|makangala,Makangala
+nord kivu,katwa,makerere,16,16,16,13,2026-12-09,0,0,1,0,0,0.0,True,17.0,OQydyqakDGu,Nord-Kivu,Katwa,Makerere,nord kivu|katwa|makerere,Makerere
+nord kivu,katwa,masiki,24,24,24,24,2026-11-09,0,0,0,0,0,0.0,False,47.0,k2dFTwWFFOb,Nord-Kivu,Katwa,Masiki,nord kivu|katwa|masiki,Masiki
+nord kivu,katwa,masuli,155,150,145,123,2026-12-25,0,0,18,5,5,3.3333333333333335,True,1.0,U5O0LDXWZNo,Nord-Kivu,Katwa,Masuli,nord kivu|katwa|masuli,Masuli
+nord kivu,katwa,misebere,4,4,4,3,2026-12-02,0,0,0,0,0,0.0,True,24.0,lSGQ2CiB9B5,Nord-Kivu,Katwa,Misebere,nord kivu|katwa|misebere,Misebere
+nord kivu,katwa,mitoya,14,12,11,8,2026-12-21,0,0,4,2,1,16.666666666666668,True,5.0,p4H9ow0baDJ,Nord-Kivu,Katwa,Mitoya,nord kivu|katwa|mitoya,Mitoya
+nord kivu,katwa,muchanga,19,19,19,13,2026-12-12,0,0,2,0,0,0.0,True,14.0,YTRf7A6SmrY,Nord-Kivu,Katwa,Muchanga,nord kivu|katwa|muchanga,Muchanga
+nord kivu,katwa,mukuna,29,28,25,20,2026-12-25,0,0,6,1,3,3.5714285714285716,True,1.0,T6z6xgFZ0qp,Nord-Kivu,Katwa,Mukuna,nord kivu|katwa|mukuna,Mukuna
+nord kivu,katwa,muyisa,3,3,3,1,2026-12-09,0,0,1,0,0,0.0,True,17.0,GyXBSskHeXb,Nord-Kivu,Katwa,Muyisa,nord kivu|katwa|muyisa,Muyisa
+nord kivu,katwa,rughenda,28,28,27,24,2026-12-19,0,0,3,0,1,0.0,True,7.0,kHHoDPbSrK1,Nord-Kivu,Katwa,Rughenda,nord kivu|katwa|rughenda,Rughenda
+nord kivu,katwa,tulizeni,9,9,9,9,2026-10-24,0,0,0,0,0,0.0,False,63.0,HXAPLYl8C9T,Nord-Kivu,Katwa,Tulizeni,nord kivu|katwa|tulizeni,Tulizeni
+nord kivu,katwa,vighole,17,17,17,13,2026-11-24,0,0,0,0,0,0.0,True,32.0,kkpWMp8NazP,Nord-Kivu,Katwa,Vighole,nord kivu|katwa|vighole,Vighole
+nord kivu,katwa,vuhika,13,13,13,11,2026-12-10,0,0,1,0,0,0.0,True,16.0,eqY6K5tHNhG,Nord-Kivu,Katwa,Vuhika,nord kivu|katwa|vuhika,Vuhika
+nord kivu,katwa,vungi,265,264,249,226,2026-12-22,0,1,25,1,15,0.3787878787878788,True,4.0,rLNfXtuDNHK,Nord-Kivu,Katwa,Vungi,nord kivu|katwa|vungi,Vungi
+nord kivu,katwa,wanamahika,115,111,109,94,2026-12-24,0,0,12,4,2,3.6036036036036037,True,2.0,jqnV9FuDR45,Nord-Kivu,Katwa,Wanamahika,nord kivu|katwa|wanamahika,Wanamahika
+nord kivu,katwa,wayene,30,30,30,20,2026-12-12,0,0,1,0,0,0.0,True,14.0,MEjUzElOjFH,Nord-Kivu,Katwa,Wayene,nord kivu|katwa|wayene,Wayene
+nord kivu,kayna,bulinda,1,1,1,0,2026-12-05,0,0,0,0,0,0.0,True,21.0,teldpfXqm5o,Nord-Kivu,Kayna,Bulinda,nord kivu|kayna|bulinda,Bulinda
+nord kivu,kayna,itsu,4,4,4,2,2026-12-10,0,0,1,0,0,0.0,True,16.0,lOW1mVepUbe,Nord-Kivu,Kayna,Itsu,nord kivu|kayna|itsu,Itsu
+nord kivu,kayna,kanyabayonga,1,1,1,1,2026-09-30,0,0,0,0,0,0.0,False,87.0,mAp4SqScm6X,Nord-Kivu,Kayna,Kanyabayonga,nord kivu|kayna|kanyabayonga,Kanyabayonga
+nord kivu,kayna,kirumba,3,3,3,2,2026-11-18,0,0,0,0,0,0.0,True,38.0,jhTdSeRjMH2,Nord-Kivu,Kayna,Kirumba,nord kivu|kayna|kirumba,Kirumba
+nord kivu,kayna,nyamiindo,5,5,5,5,2026-10-15,0,0,0,0,0,0.0,False,72.0,woGDgx5yX2H,Nord-Kivu,Kayna,Nyamiindo,nord kivu|kayna|nyamiindo,Nyamiindo
+nord kivu,kayna,singamwambe,3,3,3,2,2026-12-03,0,0,0,0,0,0.0,True,23.0,ZpDB5NTh95a,Nord-Kivu,Kayna,Singamwambe,nord kivu|kayna|singamwambe,Singamwambe
+nord kivu,kyondo,burusi,2,2,2,1,2026-11-26,0,0,0,0,0,0.0,True,30.0,VtjiILsIgCQ,Nord-Kivu,Kyondo,Burusi,nord kivu|kyondo|burusi,Burusi
+nord kivu,kyondo,kalivuli,5,5,5,5,2026-10-14,0,0,0,0,0,0.0,False,73.0,zH80W2HZqJO,Nord-Kivu,Kyondo,Kalivuli,nord kivu|kyondo|kalivuli,Kalivuli
+nord kivu,kyondo,kasisi,1,1,1,1,2026-07-06,0,0,0,0,0,0.0,False,173.0,a2tOWZ6ixtY,Nord-Kivu,Kyondo,Kasisi,nord kivu|kyondo|kasisi,Kasisi
+nord kivu,kyondo,kirindera,1,1,0,0,2026-12-18,0,0,1,0,1,0.0,True,8.0,pL3asU4LumX,Nord-Kivu,Kyondo,Kirindera,nord kivu|kyondo|kirindera,Kirindera
+nord kivu,kyondo,kyalumba,2,2,2,2,2026-10-24,0,0,0,0,0,0.0,False,63.0,OGdnQzKhOgF,Nord-Kivu,Kyondo,Kyalumba,nord kivu|kyondo|kyalumba,Kyalumba
+nord kivu,kyondo,kyavinyonge,10,10,7,2,2026-12-17,0,0,3,0,3,0.0,True,9.0,LfLu8ShBlo3,Nord-Kivu,Kyondo,Kyavinyonge,nord kivu|kyondo|kyavinyonge,Kyavinyonge
+nord kivu,kyondo,kyondo,27,27,25,20,2026-12-19,0,0,4,0,2,0.0,True,7.0,z5wuUtR3ZQC,Nord-Kivu,Kyondo,Kyondo,nord kivu|kyondo|kyondo,Kyondo
+nord kivu,kyondo,museya,5,5,4,3,2026-12-15,0,0,2,0,1,0.0,True,11.0,p1OwmPtpolg,Nord-Kivu,Kyondo,Museya,nord kivu|kyondo|museya,Museya
+nord kivu,kyondo,ngitse,4,4,4,1,2026-12-09,0,0,2,0,0,0.0,True,17.0,uIwU78FAx2B,Nord-Kivu,Kyondo,Ngitse,nord kivu|kyondo|ngitse,Ngitse
+nord kivu,kyondo,vayana,1,1,1,1,2026-08-07,0,0,0,0,0,0.0,False,141.0,Pg7PRLElfww,Nord-Kivu,Kyondo,Vayana,nord kivu|kyondo|vayana,Vayana
+nord kivu,kyondo,vuhasa,4,4,4,4,2026-10-03,0,0,0,0,0,0.0,False,84.0,HPrTddZAZtk,Nord-Kivu,Kyondo,Vuhasa,nord kivu|kyondo|vuhasa,Vuhasa
+nord kivu,kyondo,vuhesi,1,1,1,1,2026-09-09,0,0,0,0,0,0.0,False,108.0,nvWFfgxwjrl,Nord-Kivu,Kyondo,Vuhesi,nord kivu|kyondo|vuhesi,Vuhesi
+nord kivu,kyondo,vulambayiri,1,1,1,0,2026-11-21,0,0,0,0,0,0.0,True,35.0,BiDmzFaMwKr,Nord-Kivu,Kyondo,Vulambayiri,nord kivu|kyondo|vulambayiri,Vulambayiri
+nord kivu,kyondo,vusorongi,4,4,4,2,2026-12-06,0,0,1,0,0,0.0,True,20.0,vOqGJjpSc4X,Nord-Kivu,Kyondo,Vusorongi,nord kivu|kyondo|vusorongi,Vusorongi
+nord kivu,kyondo,vyakuno,2,2,2,2,2026-07-07,0,0,0,0,0,0.0,False,172.0,la8DncVixEB,Nord-Kivu,Kyondo,Vyakuno,nord kivu|kyondo|vyakuno,Vyakuno
+nord kivu,lubero,kagheri,1,1,1,0,2026-11-15,0,0,0,0,0,0.0,True,41.0,FJWlIMF5CnH,Nord-Kivu,Lubero,Kagheri,nord kivu|lubero|kagheri,Kagheri
+nord kivu,lubero,kakonze,4,4,4,4,2026-10-03,0,0,0,0,0,0.0,False,84.0,TbZ0Ml8aTe6,Nord-Kivu,Lubero,Kakonze,nord kivu|lubero|kakonze,Kakonze
+nord kivu,lubero,kasalala,3,3,3,1,2026-12-11,0,0,2,0,0,0.0,True,15.0,UFY9DxyaTCm,Nord-Kivu,Lubero,Kasalala,nord kivu|lubero|kasalala,Kasalala
+nord kivu,lubero,kasima,3,3,3,3,2026-11-04,0,0,0,0,0,0.0,False,52.0,d8ur1SnvPkL,Nord-Kivu,Lubero,Kasima,nord kivu|lubero|kasima,Kasima
+nord kivu,lubero,kasugho,2,2,2,1,2026-12-02,0,0,0,0,0,0.0,True,24.0,Rf8CeNUFgpx,Nord-Kivu,Lubero,Kasugho,nord kivu|lubero|kasugho,Kasugho
+nord kivu,lubero,kavetya,2,2,2,2,2026-11-05,0,0,0,0,0,0.0,False,51.0,BXHFW2mLk4T,Nord-Kivu,Lubero,Kavetya,nord kivu|lubero|kavetya,Kavetya
+nord kivu,lubero,kaviseghe,2,2,2,2,2026-10-30,0,0,0,0,0,0.0,False,57.0,uEn8dTUHVtn,Nord-Kivu,Lubero,Kaviseghe,nord kivu|lubero|kaviseghe,Kaviseghe
+nord kivu,lubero,kipese,12,12,12,8,2026-12-09,0,0,1,0,0,0.0,True,17.0,B46tqnADe3M,Nord-Kivu,Lubero,Kipese,nord kivu|lubero|kipese,Kipese
+nord kivu,lubero,lubero cite,24,23,23,19,2026-12-20,0,0,1,1,0,4.3478260869565215,True,6.0,ZRf4mzdY8Ju,Nord-Kivu,Lubero,Lubero Cité,nord kivu|lubero|lubero cite,Lubero Cité
+nord kivu,lubero,mubana,1,1,1,0,2026-11-26,0,0,0,0,0,0.0,True,30.0,JkfO7XNFrU5,Nord-Kivu,Lubero,Mubana,nord kivu|lubero|mubana,Mubana
+nord kivu,lubero,vunyakondomi,9,9,9,9,2026-09-24,0,0,0,0,0,0.0,False,93.0,hBs1ORqpho8,Nord-Kivu,Lubero,Vunyakondomi,nord kivu|lubero|vunyakondomi,Vunyakondomi
+nord kivu,mabalako,aloya,25,25,22,8,2026-12-19,0,0,8,0,3,0.0,True,7.0,k9eoNKGX2D3,Nord-Kivu,Mabalako,Aloya,nord kivu|mabalako|aloya,Aloya
+nord kivu,mabalako,bingo,40,35,28,12,2026-12-23,0,2,17,5,7,14.285714285714286,True,3.0,kR1UsAKF1sH,Nord-Kivu,Mabalako,Bingo,nord kivu|mabalako|bingo,Bingo
+nord kivu,mabalako,buhumbani,12,12,12,8,2026-12-07,0,0,1,0,0,0.0,True,19.0,bFwbsUuYPZb,Nord-Kivu,Mabalako,Buhumbani,nord kivu|mabalako|buhumbani,Buhumbani
+nord kivu,mabalako,linzo,13,13,11,9,2026-12-18,0,0,4,0,2,0.0,True,8.0,NgrdHl6hvxz,Nord-Kivu,Mabalako,Linzo,nord kivu|mabalako|linzo,Linzo
+nord kivu,mabalako,lubena,4,4,4,4,2026-11-01,0,0,0,0,0,0.0,False,55.0,MNiChI0r3wg,Nord-Kivu,Mabalako,Lubena,nord kivu|mabalako|lubena,Lubena
+nord kivu,mabalako,mabalako,58,57,56,46,2026-12-20,0,0,4,1,1,1.7543859649122806,True,6.0,tjCuHVKFSrq,Nord-Kivu,Mabalako,Mabalako,nord kivu|mabalako|mabalako,Mabalako
+nord kivu,mabalako,malese,8,8,8,8,2026-11-04,0,0,0,0,0,0.0,False,52.0,bXvu3Do30mb,Nord-Kivu,Mabalako,Malese,nord kivu|mabalako|malese,Malese
+nord kivu,mabalako,mangina,47,40,34,21,2026-12-25,0,0,13,7,6,17.5,True,1.0,Ss273Ewbyyb,Nord-Kivu,Mabalako,Mangina,nord kivu|mabalako|mangina,Mangina
+nord kivu,mabalako,mangodomu,8,8,8,4,2026-12-07,0,0,1,0,0,0.0,True,19.0,A74gvL9kKDk,Nord-Kivu,Mabalako,Mangodomu,nord kivu|mabalako|mangodomu,Mangodomu
+nord kivu,mabalako,masimbembe,6,6,6,4,2026-12-03,0,0,0,0,0,0.0,True,23.0,hBbDIYBkNWU,Nord-Kivu,Mabalako,Masimbembe,nord kivu|mabalako|masimbembe,Masimbembe
+nord kivu,mabalako,metale,2,2,2,2,2026-10-14,0,0,0,0,0,0.0,False,73.0,YHK7LYlz3z5,Nord-Kivu,Mabalako,Metale,nord kivu|mabalako|metale,Metale
+nord kivu,mabalako,mununze,3,3,3,1,2026-12-02,0,0,0,0,0,0.0,True,24.0,BPtYEcXmZa8,Nord-Kivu,Mabalako,Mununze,nord kivu|mabalako|mununze,Mununze
+nord kivu,mabalako,ngazi,1,1,1,1,2026-10-29,0,0,0,0,0,0.0,False,58.0,sanchm96YUk,Nord-Kivu,Mabalako,Ngazi,nord kivu|mabalako|ngazi,Ngazi
+nord kivu,mabalako,ngoyo,1,1,1,0,2026-11-30,0,0,0,0,0,0.0,True,26.0,kKcDCLSEwvk,Nord-Kivu,Mabalako,Ngoyo,nord kivu|mabalako|ngoyo,Ngoyo
+nord kivu,mabalako,visiki,2,2,2,2,2026-11-11,0,0,0,0,0,0.0,False,45.0,Mxuy8PsWlTz,Nord-Kivu,Mabalako,Visiki,nord kivu|mabalako|visiki,Visiki
+nord kivu,manguredjipa,bandulu,1,1,1,0,2026-12-03,0,0,0,0,0,0.0,True,23.0,R6uJHM8TBj0,Nord-Kivu,Manguredjipa,Bandulu,nord kivu|manguredjipa|bandulu,Bandulu
+nord kivu,manguredjipa,kambau,1,1,1,1,2026-09-17,0,0,0,0,0,0.0,False,100.0,ltQI0tOJU4Q,Nord-Kivu,Manguredjipa,Kambau,nord kivu|manguredjipa|kambau,Kambau
+nord kivu,manguredjipa,malunguma,2,2,2,2,2026-09-13,0,0,0,0,0,0.0,False,104.0,kH7P5Svgj3a,Nord-Kivu,Manguredjipa,Malunguma,nord kivu|manguredjipa|malunguma,Malunguma
+nord kivu,manguredjipa,manguredjipa,1,1,1,1,2026-09-08,0,0,0,0,0,0.0,False,109.0,rAxkqOXJBUO,Nord-Kivu,Manguredjipa,Manguredjipa,nord kivu|manguredjipa|manguredjipa,Manguredjipa
+nord kivu,masereka,bukondi,1,1,1,1,2026-09-09,0,0,0,0,0,0.0,False,108.0,tNK9dBmG3mu,Nord-Kivu,Masereka,Bukondi,nord kivu|masereka|bukondi,Bukondi
+nord kivu,masereka,ikuvula,1,1,1,0,2026-12-10,0,0,1,0,0,0.0,True,16.0,scuYEgOg7F9,Nord-Kivu,Masereka,Ikuvula,nord kivu|masereka|ikuvula,Ikuvula
+nord kivu,masereka,kaniyi,1,1,0,0,2026-12-16,0,0,1,0,1,0.0,True,10.0,TafsjjL0dr5,Nord-Kivu,Masereka,Kaniyi,nord kivu|masereka|kaniyi,Kaniyi
+nord kivu,masereka,kitsimba,10,10,10,1,2026-12-11,0,0,6,0,0,0.0,True,15.0,NCIGqRXJJEv,Nord-Kivu,Masereka,Kitsimba,nord kivu|masereka|kitsimba,Kitsimba
+nord kivu,masereka,kitsuku,2,1,1,1,2026-12-24,0,0,1,1,0,100.0,True,2.0,CsXNxOUf6y7,Nord-Kivu,Masereka,Kitsuku,nord kivu|masereka|kitsuku,Kitsuku
+nord kivu,masereka,lukanga,12,12,10,3,2026-12-18,0,0,9,0,2,0.0,True,8.0,SBTpPRJ7Hq8,Nord-Kivu,Masereka,Lukanga,nord kivu|masereka|lukanga,Lukanga
+nord kivu,masereka,luotu,9,9,8,6,2026-12-16,0,0,3,0,1,0.0,True,10.0,MiQiUfofO1v,Nord-Kivu,Masereka,Luotu,nord kivu|masereka|luotu,Luotu
+nord kivu,masereka,magheria,3,3,3,2,2026-12-09,0,0,1,0,0,0.0,True,17.0,Yxm1jKEH5IT,Nord-Kivu,Masereka,Magheria,nord kivu|masereka|magheria,Magheria
+nord kivu,masereka,masereka,25,23,21,14,2026-12-25,0,0,10,2,2,8.695652173913043,True,1.0,rbyDgUAUMIh,Nord-Kivu,Masereka,Masereka,nord kivu|masereka|masereka,Masereka
+nord kivu,masereka,mihake,1,1,1,1,2026-09-09,0,0,0,0,0,0.0,False,108.0,zD7h39hUmDT,Nord-Kivu,Masereka,Mihake,nord kivu|masereka|mihake,Mihake
+nord kivu,masereka,miringate,2,2,2,0,2026-12-10,0,0,2,0,0,0.0,True,16.0,U41AgrTrUfJ,Nord-Kivu,Masereka,Miringate,nord kivu|masereka|miringate,Miringate
+nord kivu,masereka,nyabili,6,6,6,3,2026-12-09,0,0,3,0,0,0.0,True,17.0,VdHLrPouBLs,Nord-Kivu,Masereka,Nyabili,nord kivu|masereka|nyabili,Nyabili
+nord kivu,masereka,vusumba,1,1,1,1,2026-09-21,0,0,0,0,0,0.0,False,96.0,GetPmisO44O,Nord-Kivu,Masereka,Vusumba,nord kivu|masereka|vusumba,Vusumba
+nord kivu,musienene,bikindwe,5,5,5,5,2026-10-30,0,0,0,0,0,0.0,False,57.0,KWRkRuzNg55,Nord-Kivu,Musienene,Bikindwe,nord kivu|musienene|bikindwe,Bikindwe
+nord kivu,musienene,butumbe,1,1,1,0,2026-12-07,0,0,1,0,0,0.0,True,19.0,EjKqTb1ZRBS,Nord-Kivu,Musienene,Butumbe,nord kivu|musienene|butumbe,Butumbe
+nord kivu,musienene,bweteta,4,4,3,3,2026-12-15,0,0,1,0,1,0.0,True,11.0,IRdEEteZz6W,Nord-Kivu,Musienene,Bweteta,nord kivu|musienene|bweteta,Bweteta
+nord kivu,musienene,ivatama,47,46,44,35,2026-12-20,0,0,6,1,2,2.1739130434782608,True,6.0,uBeUawFg9aW,Nord-Kivu,Musienene,Ivatama,nord kivu|musienene|ivatama,Ivatama
+nord kivu,musienene,katolo,2,2,2,2,2026-08-18,0,0,0,0,0,0.0,False,130.0,rjU8qyOmMa3,Nord-Kivu,Musienene,Katolo,nord kivu|musienene|katolo,Katolo
+nord kivu,musienene,kimbulu,14,14,13,13,2026-12-16,0,0,1,0,1,0.0,True,10.0,M1awv2049aN,Nord-Kivu,Musienene,Kimbulu,nord kivu|musienene|kimbulu,Kimbulu
+nord kivu,musienene,kyambogho,54,52,52,48,2026-12-23,0,0,2,2,0,3.8461538461538463,True,3.0,k3slDof4MXV,Nord-Kivu,Musienene,Kyambogho,nord kivu|musienene|kyambogho,Kyambogho
+nord kivu,musienene,mabambi,2,1,1,1,2026-12-25,0,0,1,1,0,100.0,True,1.0,LgytafiBY8p,Nord-Kivu,Musienene,Mabambi,nord kivu|musienene|mabambi,Mabambi
+nord kivu,musienene,mongali,17,17,14,8,2026-12-19,0,0,5,0,3,0.0,True,7.0,w6oDhsWUoOW,Nord-Kivu,Musienene,Mongali,nord kivu|musienene|mongali,Mongali
+nord kivu,musienene,mukongo,2,2,2,1,2026-11-23,0,0,0,0,0,0.0,True,33.0,dGwWZrmk4zJ,Nord-Kivu,Musienene,Mukongo,nord kivu|musienene|mukongo,Mukongo
+nord kivu,musienene,munoli,14,13,13,2,2026-12-20,0,0,5,1,0,7.6923076923076925,True,6.0,iPrad6vTsEn,Nord-Kivu,Musienene,Munoli,nord kivu|musienene|munoli,Munoli
+nord kivu,musienene,nduko,97,92,87,73,2026-12-23,0,0,16,5,5,5.434782608695652,True,3.0,MjnyS5zlIsJ,Nord-Kivu,Musienene,Nduko,nord kivu|musienene|nduko,Nduko
+nord kivu,musienene,ngeleza,2,2,2,2,2026-10-05,0,0,0,0,0,0.0,False,82.0,rVcCzsacZyT,Nord-Kivu,Musienene,Ngeleza,nord kivu|musienene|ngeleza,Ngeleza
+nord kivu,musienene,vughalihya,2,2,2,2,2026-08-26,0,0,0,0,0,0.0,False,122.0,GvLMe0yrp3a,Nord-Kivu,Musienene,Vughalihya,nord kivu|musienene|vughalihya,Vughalihya
+nord kivu,musienene,vusamba,6,5,4,3,2026-12-25,0,0,2,1,1,20.0,True,1.0,Q0vSEIVwt9o,Nord-Kivu,Musienene,Vusamba,nord kivu|musienene|vusamba,Vusamba
+nord kivu,mutwanga,bulongo,70,61,46,18,2026-12-25,0,0,33,9,15,14.754098360655737,True,1.0,YeXaaVQIuDm,Nord-Kivu,Mutwanga,Bulongo,nord kivu|mutwanga|bulongo,Bulongo
+nord kivu,mutwanga,halungupa,3,3,2,1,2026-12-15,0,0,1,0,1,0.0,True,11.0,n1DorpTVXcJ,Nord-Kivu,Mutwanga,Halungupa,nord kivu|mutwanga|halungupa,Halungupa
+nord kivu,mutwanga,kabalwa,1,1,1,0,2026-12-12,0,0,1,0,0,0.0,True,14.0,kpaxIJF5skh,Nord-Kivu,Mutwanga,Kabalwa,nord kivu|mutwanga|kabalwa,Kabalwa
+nord kivu,mutwanga,kangahuka,4,4,4,1,2026-11-24,0,0,0,0,0,0.0,True,32.0,SC4RwiVV39Y,Nord-Kivu,Mutwanga,Kangahuka,nord kivu|mutwanga|kangahuka,Kangahuka
+nord kivu,mutwanga,kasindi,9,7,7,2,2026-12-22,0,0,2,2,0,28.571428571428573,True,4.0,fgg3plLG0GQ,Nord-Kivu,Mutwanga,Kasindi,nord kivu|mutwanga|kasindi,Kasindi
+nord kivu,mutwanga,kitokoli,4,4,4,3,2026-11-20,0,0,0,0,0,0.0,True,36.0,ZsJocN7lb0A,Nord-Kivu,Mutwanga,Kitokoli,nord kivu|mutwanga|kitokoli,Kitokoli
+nord kivu,mutwanga,la frontiere,48,45,45,23,2026-12-22,0,0,7,3,0,6.666666666666667,True,4.0,sd1z2PiCGUB,Nord-Kivu,Mutwanga,La Frontière,nord kivu|mutwanga|la frontiere,La Frontière
+nord kivu,mutwanga,lubiriha,70,66,60,35,2026-12-24,0,0,14,4,6,6.0606060606060606,True,2.0,xC3aCp8yjs6,Nord-Kivu,Mutwanga,Lubiriha,nord kivu|mutwanga|lubiriha,Lubiriha
+nord kivu,mutwanga,lume,12,8,5,1,2026-12-22,0,0,9,4,3,50.0,True,4.0,ib3tE8Znzhr,Nord-Kivu,Mutwanga,Lume,nord kivu|mutwanga|lume,Lume
+nord kivu,mutwanga,manzanga,3,3,3,1,2026-12-05,0,0,0,0,0,0.0,True,21.0,D9fZNKocpJ8,Nord-Kivu,Mutwanga,Manzanga,nord kivu|mutwanga|manzanga,Manzanga
+nord kivu,mutwanga,masambo,4,4,3,0,2026-12-14,0,0,3,0,1,0.0,True,12.0,axq6EIx7TyQ,Nord-Kivu,Mutwanga,Masambo,nord kivu|mutwanga|masambo,Masambo
+nord kivu,mutwanga,muramba,5,5,1,0,2026-12-16,0,1,4,0,4,0.0,True,10.0,QRx5tYp1jui,Nord-Kivu,Mutwanga,Muramba,nord kivu|mutwanga|muramba,Muramba
+nord kivu,mutwanga,mutwanga,49,43,35,21,2026-12-22,0,0,17,6,8,13.953488372093023,True,4.0,dWenJwnWGRY,Nord-Kivu,Mutwanga,Mutwanga,nord kivu|mutwanga|mutwanga,Mutwanga
+nord kivu,mutwanga,mwenda,3,2,2,2,2026-12-22,0,0,1,1,0,50.0,True,4.0,yuqMzohRoiE,Nord-Kivu,Mutwanga,Mwenda,nord kivu|mutwanga|mwenda,Mwenda
+nord kivu,mutwanga,nzenga,46,30,21,4,2026-12-25,1,0,27,16,9,53.333333333333336,True,1.0,eJIfwcH7OZm,Nord-Kivu,Mutwanga,Nzenga,nord kivu|mutwanga|nzenga,Nzenga
+nord kivu,mutwanga,rugetsi,1,1,1,0,2026-11-23,0,0,0,0,0,0.0,True,33.0,okLer42c5RN,Nord-Kivu,Mutwanga,Rugetsi,nord kivu|mutwanga|rugetsi,Rugetsi
+nord kivu,oicha,apetina,2,2,2,2,2026-09-21,0,0,0,0,0,0.0,False,96.0,ctLxhAyuS7I,Nord-Kivu,Oicha,Apetina,nord kivu|oicha|apetina,Apetina
+nord kivu,oicha,eringeti,50,45,36,23,2026-12-20,0,1,22,5,9,11.11111111111111,True,6.0,kS8IFe86oaV,Nord-Kivu,Oicha,Eringeti,nord kivu|oicha|eringeti,Eringeti
+nord kivu,oicha,kithevya,1,1,0,0,2026-12-18,0,0,1,0,1,0.0,True,8.0,APgHE3LuPJT,Nord-Kivu,Oicha,Kithevya,nord kivu|oicha|kithevya,Kithevya
+nord kivu,oicha,liva,5,5,5,4,2026-11-28,0,0,0,0,0,0.0,True,28.0,DBSgz7srPkp,Nord-Kivu,Oicha,Liva,nord kivu|oicha|liva,Liva
+nord kivu,oicha,mabasele,8,8,8,3,2026-12-03,0,0,0,0,0,0.0,True,23.0,Yz4KCXMiyi8,Nord-Kivu,Oicha,Mabasele,nord kivu|oicha|mabasele,Mabasele
+nord kivu,oicha,mambabeka,27,26,26,20,2026-12-20,0,0,1,1,0,3.8461538461538463,True,6.0,gCa9PgACANJ,Nord-Kivu,Oicha,Mambabeka,nord kivu|oicha|mambabeka,Mambabeka
+nord kivu,oicha,mambau,3,3,3,2,2026-11-30,0,0,0,0,0,0.0,True,26.0,u1CBxvzgVYq,Nord-Kivu,Oicha,Mambau,nord kivu|oicha|mambau,Mambau
+nord kivu,oicha,mamove,1,1,1,1,2026-09-22,0,0,0,0,0,0.0,False,95.0,tAY0fQ6Me7S,Nord-Kivu,Oicha,Mamove,nord kivu|oicha|mamove,Mamove
+nord kivu,oicha,mangboko,3,3,3,1,2026-11-27,0,0,0,0,0,0.0,True,29.0,trgDmDWqu59,Nord-Kivu,Oicha,Mangboko,nord kivu|oicha|mangboko,Mangboko
+nord kivu,oicha,masosi,43,42,34,11,2026-12-22,0,0,16,1,8,2.380952380952381,True,4.0,bjx2D0rsMcq,Nord-Kivu,Oicha,Masosi,nord kivu|oicha|masosi,Masosi
+nord kivu,oicha,mavivi,7,7,7,6,2026-12-10,0,0,1,0,0,0.0,True,16.0,KlRrI9B6l0B,Nord-Kivu,Oicha,Mavivi,nord kivu|oicha|mavivi,Mavivi
+nord kivu,oicha,mbau,16,15,15,11,2026-12-21,0,0,2,1,0,6.666666666666667,True,5.0,YchKQdBPUVQ,Nord-Kivu,Oicha,Mbau,nord kivu|oicha|mbau,Mbau
+nord kivu,oicha,mbimbi,18,16,11,8,2026-12-21,0,0,8,2,5,12.5,True,5.0,lrKdJrtZOZx,Nord-Kivu,Oicha,Mbimbi,nord kivu|oicha|mbimbi,Mbimbi
+nord kivu,oicha,pakanza,82,79,73,32,2026-12-21,0,0,13,3,6,3.7974683544303796,True,5.0,km7VteocLwD,Nord-Kivu,Oicha,Pakanza,nord kivu|oicha|pakanza,Pakanza
+nord kivu,oicha,pasala,5,5,4,3,2026-12-19,0,0,2,0,1,0.0,True,7.0,Nq2zCbrQMuK,Nord-Kivu,Oicha,Pasala,nord kivu|oicha|pasala,Pasala
+nord kivu,oicha,tenambo,65,62,53,33,2026-12-21,0,0,16,3,9,4.838709677419355,True,5.0,L8jsHIG3Bre,Nord-Kivu,Oicha,Tenambo,nord kivu|oicha|tenambo,Tenambo
+nord kivu,oicha,totolito,1,1,1,1,2026-09-15,0,0,0,0,0,0.0,False,102.0,KsLQSf9VvZq,Nord-Kivu,Oicha,Totolito,nord kivu|oicha|totolito,Totolito
+nord kivu,vuhovi,buhesi,3,2,2,2,2026-12-21,0,0,1,1,0,50.0,True,5.0,QOnVGi0Svzl,Nord-Kivu,Vuhovi,Buhesi,nord kivu|vuhovi|buhesi,Buhesi
+nord kivu,vuhovi,bukoroghoto,11,11,11,7,2026-12-09,0,0,3,0,0,0.0,True,17.0,mTOXo1vjraY,Nord-Kivu,Vuhovi,Bukoroghoto,nord kivu|vuhovi|bukoroghoto,Bukoroghoto
+nord kivu,vuhovi,bulambo,15,13,10,8,2026-12-24,0,0,7,2,3,15.384615384615385,True,2.0,yQoILElyv6k,Nord-Kivu,Vuhovi,Bulambo,nord kivu|vuhovi|bulambo,Bulambo
+nord kivu,vuhovi,bunyuka,23,23,23,19,2026-11-27,0,0,0,0,0,0.0,True,29.0,eMijEC784NM,Nord-Kivu,Vuhovi,Bunyuka,nord kivu|vuhovi|bunyuka,Bunyuka
+nord kivu,vuhovi,isonga,1,1,1,0,2026-12-07,0,0,1,0,0,0.0,True,19.0,OvtCgv9u5vZ,Nord-Kivu,Vuhovi,Isonga,nord kivu|vuhovi|isonga,Isonga
+nord kivu,vuhovi,kahondo,8,7,5,4,2026-12-23,0,0,4,1,2,14.285714285714286,True,3.0,pt7k2WKY8Gt,Nord-Kivu,Vuhovi,Kahondo,nord kivu|vuhovi|kahondo,Kahondo
+nord kivu,vuhovi,katanda,2,2,2,2,2026-10-06,0,0,0,0,0,0.0,False,81.0,m0LeHFbNOms,Nord-Kivu,Vuhovi,Katanda,nord kivu|vuhovi|katanda,Katanda
+nord kivu,vuhovi,kibwe,2,2,2,2,2026-10-16,0,0,0,0,0,0.0,False,71.0,L2iOLdnSJVd,Nord-Kivu,Vuhovi,Kibwe,nord kivu|vuhovi|kibwe,Kibwe
+nord kivu,vuhovi,musenda,1,1,1,1,2026-09-06,0,0,0,0,0,0.0,False,111.0,OQrMuddxbdY,Nord-Kivu,Vuhovi,Musenda,nord kivu|vuhovi|musenda,Musenda
+nord kivu,vuhovi,mutendero,11,11,11,10,2026-12-11,0,0,1,0,0,0.0,True,15.0,IcuDFc37gms,Nord-Kivu,Vuhovi,Mutendero,nord kivu|vuhovi|mutendero,Mutendero
+nord kivu,vuhovi,vuhovi,15,15,14,12,2026-12-16,0,0,1,0,1,0.0,True,10.0,We3Hv6Gre3U,Nord-Kivu,Vuhovi,Vuhovi,nord kivu|vuhovi|vuhovi,Vuhovi
+nord ubangi,wapinda,ngama,2,2,2,2,2026-10-06,0,0,0,0,0,0.0,False,81.0,Zsel2oigFTk,Nord-Ubangi,Wapinda,Ngama,nord ubangi|wapinda|ngama,Ngama
+nord ubangi,wapinda,wapinda 1,3,3,3,0,2026-11-28,0,0,0,0,0,0.0,True,28.0,tOpmWlHspzy,Nord-Ubangi,Wapinda,Wapinda 1,nord ubangi|wapinda|wapinda 1,Wapinda 1
+nord ubangi,wapinda,wapinda 2,2,2,2,1,2026-11-28,0,0,0,0,0,0.0,True,28.0,BUr3UXDf32J,Nord-Ubangi,Wapinda,Wapinda 2,nord ubangi|wapinda|wapinda 2,Wapinda 2
+nord ubangi,yakoma,cite 1,1,1,1,1,2026-11-07,0,0,0,0,0,0.0,False,49.0,j6EgZ7T7p4v,Nord-Ubangi,Yakoma,Cité 1,nord ubangi|yakoma|cite 1,Cité 1
+nord ubangi,yakoma,mission,3,3,3,2,2026-11-23,0,0,0,0,0,0.0,True,33.0,PV3qHuDj1gr,Nord-Ubangi,Yakoma,Mission,nord ubangi|yakoma|mission,Mission
+sud kivu,miti murhesa,kahungu,3,3,3,3,2026-05-27,0,0,0,0,0,0.0,False,213.0,qGf9tzHPXTT,Sud-Kivu,Miti Murhesa,Kahungu,sud kivu|miti murhesa|kahungu,Kahungu
+sud ubangi,bulu,gwaka mission,2,2,2,2,2026-10-09,0,0,0,0,0,0.0,False,78.0,RT2tBd7qMBK,Sud-Ubangi,Bulu,Gwaka Mission,sud ubangi|bulu|gwaka mission,Gwaka Mission
+tshopo,bafwasende,baego,1,1,1,1,2026-08-04,0,0,0,0,0,0.0,False,144.0,klL56J1eKfP,Tshopo,Bafwasende,Baego,tshopo|bafwasende|baego,Baego
+tshopo,bafwasende,bafwabalinga,3,3,3,3,2026-10-20,0,0,0,0,0,0.0,False,67.0,kjff9Me4y2R,Tshopo,Bafwasende,Bafwabalinga,tshopo|bafwasende|bafwabalinga,Bafwabalinga
+tshopo,bafwasende,bafwandambo,6,6,6,6,2026-09-18,0,0,0,0,0,0.0,False,99.0,gqFNkHLe6Eu,Tshopo,Bafwasende,Bafwandambo,tshopo|bafwasende|bafwandambo,Bafwandambo
+tshopo,bafwasende,bafwanduo,2,2,2,2,2026-11-12,0,0,0,0,0,0.0,False,44.0,JFb7gJcSTGe,Tshopo,Bafwasende,Bafwanduo,tshopo|bafwasende|bafwanduo,Bafwanduo
+tshopo,bafwasende,kenge,7,7,7,7,2026-10-20,0,0,0,0,0,0.0,False,67.0,uGuVPHN8YNK,Tshopo,Bafwasende,Kenge,tshopo|bafwasende|kenge,Kenge
+tshopo,bafwasende,lindi,1,1,1,1,2026-10-15,0,0,0,0,0,0.0,False,72.0,RsAov0eglFH,Tshopo,Bafwasende,Lindi,tshopo|bafwasende|lindi,Lindi
+tshopo,kabondo,gloria,11,8,8,6,2026-12-22,0,0,3,3,0,37.5,True,4.0,Wu7Vr6gtpku,Tshopo,Kabondo,Gloria,tshopo|kabondo|gloria,Gloria
+tshopo,kabondo,kibibi,1,1,1,1,2026-09-02,0,0,0,0,0,0.0,False,115.0,lUxqWvvzqWy,Tshopo,Kabondo,Kibibi,tshopo|kabondo|kibibi,Kibibi
+tshopo,kabondo,mokili,2,2,2,2,2026-10-12,0,0,0,0,0,0.0,False,75.0,sBYeao6URVE,Tshopo,Kabondo,Mokili,tshopo|kabondo|mokili,Mokili
+tshopo,kabondo,muungano,4,4,4,4,2026-10-29,0,0,0,0,0,0.0,False,58.0,e8jxizgv7KS,Tshopo,Kabondo,Muungano,tshopo|kabondo|muungano,Muungano
+tshopo,kabondo,st camille,4,4,4,2,2026-12-12,0,0,1,0,0,0.0,True,14.0,uUCPKua5xXg,Tshopo,Kabondo,St Camille,tshopo|kabondo|st camille,St Camille
+tshopo,kabondo,umoja,12,12,12,10,2026-11-28,0,0,0,0,0,0.0,True,28.0,ccz6fajPTqF,Tshopo,Kabondo,Umoja,tshopo|kabondo|umoja,Umoja
+tshopo,kabondo,ya biso,2,2,2,2,2026-09-18,0,0,0,0,0,0.0,False,99.0,f9PiveFJq4a,Tshopo,Kabondo,Ya Biso,tshopo|kabondo|ya biso,Ya Biso
+tshopo,lubunga,saint andre,1,1,1,1,2026-07-15,0,0,0,0,0,0.0,False,164.0,UQxprtXEIxV,Tshopo,Lubunga,Saint Andre,tshopo|lubunga|saint andre,Saint Andre
+tshopo,makiso kisangani,alabul,1,1,1,1,2026-09-28,0,0,0,0,0,0.0,False,89.0,iGikAlpwogo,Tshopo,Makiso Kisangani,Alabul,tshopo|makiso kisangani|alabul,Alabul
+tshopo,makiso kisangani,boyoma,8,8,8,7,2026-12-09,0,0,1,0,0,0.0,True,17.0,JxlVpLoUy3v,Tshopo,Makiso Kisangani,Boyoma,tshopo|makiso kisangani|boyoma,Boyoma
+tshopo,makiso kisangani,imani,5,5,5,5,2026-10-28,0,0,0,0,0,0.0,False,59.0,p7KtfzPRbKM,Tshopo,Makiso Kisangani,Imani,tshopo|makiso kisangani|imani,Imani
+tshopo,makiso kisangani,kilanga,9,9,9,5,2026-11-26,0,0,0,0,0,0.0,True,30.0,mNkHsWS1xSk,Tshopo,Makiso Kisangani,Kilanga,tshopo|makiso kisangani|kilanga,Kilanga
+tshopo,makiso kisangani,konga konga,3,3,3,2,2026-11-24,0,0,0,0,0,0.0,True,32.0,xLCfLbyqEBG,Tshopo,Makiso Kisangani,Konga Konga,tshopo|makiso kisangani|konga konga,Konga Konga
+tshopo,makiso kisangani,libota,2,2,2,2,2026-11-13,0,0,0,0,0,0.0,False,43.0,ZyxZPy7zSdx,Tshopo,Makiso Kisangani,Libota,tshopo|makiso kisangani|libota,Libota
+tshopo,makiso kisangani,mac millan,2,2,2,2,2026-11-13,0,0,0,0,0,0.0,False,43.0,x579NvRRn8x,Tshopo,Makiso Kisangani,Mac Millan,tshopo|makiso kisangani|mac millan,Mac Millan
+tshopo,makiso kisangani,makiso,4,4,4,4,2026-10-10,0,0,0,0,0,0.0,False,77.0,dLFnKodhQwK,Tshopo,Makiso Kisangani,Makiso,tshopo|makiso kisangani|makiso,Makiso
+tshopo,makiso kisangani,mokela,1,1,1,1,2026-08-27,0,0,0,0,0,0.0,False,121.0,eGs9MIhsBow,Tshopo,Makiso Kisangani,Mokela,tshopo|makiso kisangani|mokela,Mokela
+tshopo,makiso kisangani,motumbe,1,1,1,1,2026-10-08,0,0,0,0,0,0.0,False,79.0,XMdN46Pe64i,Tshopo,Makiso Kisangani,Motumbe,tshopo|makiso kisangani|motumbe,Motumbe
+tshopo,makiso kisangani,neema,7,7,7,6,2026-11-25,0,0,0,0,0,0.0,True,31.0,fgTFeI6LDga,Tshopo,Makiso Kisangani,Neema,tshopo|makiso kisangani|neema,Neema
+tshopo,makiso kisangani,rosaria,1,1,1,1,2026-09-21,0,0,0,0,0,0.0,False,96.0,WWjyjlfvg7I,Tshopo,Makiso Kisangani,Rosaria,tshopo|makiso kisangani|rosaria,Rosaria
+tshopo,makiso kisangani,st pierre,3,2,2,0,2026-12-24,0,0,3,1,0,50.0,True,2.0,tQFiXnqNclQ,Tshopo,Makiso Kisangani,St Pierre,tshopo|makiso kisangani|st pierre,St Pierre
+tshopo,makiso kisangani,yetu,1,1,1,0,2026-11-25,0,0,0,0,0,0.0,True,31.0,ZWMbmVYWLtp,Tshopo,Makiso Kisangani,Yetu,tshopo|makiso kisangani|yetu,Yetu
+tshopo,mangobo,bethsaida,2,2,2,2,2026-11-08,0,0,0,0,0,0.0,False,48.0,HkncW4zvanG,Tshopo,Mangobo,Bethsaida,tshopo|mangobo|bethsaida,Bethsaida
+tshopo,mangobo,bondeko,7,7,7,6,2026-11-26,0,0,0,0,0,0.0,True,30.0,WeQBk75aC25,Tshopo,Mangobo,Bondeko,tshopo|mangobo|bondeko,Bondeko
+tshopo,mangobo,famille,1,1,1,1,2026-09-12,0,0,0,0,0,0.0,False,105.0,XUUrwR1iNEl,Tshopo,Mangobo,Famille,tshopo|mangobo|famille,Famille
+tshopo,mangobo,matete,1,1,1,1,2026-07-22,0,0,0,0,0,0.0,False,157.0,kZI9m7ip9p1,Tshopo,Mangobo,Matete,tshopo|mangobo|matete,Matete
+tshopo,mangobo,salama,2,2,2,2,2026-09-29,0,0,0,0,0,0.0,False,88.0,ZLulwtaXYoX,Tshopo,Mangobo,Salama,tshopo|mangobo|salama,Salama
+tshopo,tshopo,kumbakisaka,2,2,2,2,2026-10-21,0,0,0,0,0,0.0,False,66.0,sOZh2U4o0sk,Tshopo,Tshopo,Kumbakisaka,tshopo|tshopo|kumbakisaka,Kumbakisaka
+tshopo,tshopo,kwetu,2,2,2,2,2026-10-08,0,0,0,0,0,0.0,False,79.0,qMF2zVfODss,Tshopo,Tshopo,Kwetu,tshopo|tshopo|kwetu,Kwetu
+tshopo,tshopo,makutano,1,1,1,1,2026-11-08,0,0,0,0,0,0.0,False,48.0,B54X9ZhfZLC,Tshopo,Tshopo,Makutano,tshopo|tshopo|makutano,Makutano
+tshopo,tshopo,malkia,1,1,1,1,2026-10-02,0,0,0,0,0,0.0,False,85.0,sWVlh531Mes,Tshopo,Tshopo,Malkia,tshopo|tshopo|malkia,Malkia
+tshopo,tshopo,massina,1,1,1,1,2026-10-26,0,0,0,0,0,0.0,False,61.0,XMRF8Y58yTV,Tshopo,Tshopo,Massina,tshopo|tshopo|massina,Massina
+tshopo,tshopo,tshopo 1,1,1,1,1,2026-11-14,0,0,0,0,0,0.0,False,42.0,lsbz7EEdNqA,Tshopo,Tshopo,Tshopo 1,tshopo|tshopo|tshopo 1,Tshopo 1
+tshopo,tshopo,tuungane,1,1,1,1,2026-08-12,0,0,0,0,0,0.0,False,136.0,juwc6GarXwc,Tshopo,Tshopo,Tuungane,tshopo|tshopo|tuungane,Tuungane
+tshopo,wanierukula,madula,1,1,1,1,2026-07-28,0,0,0,0,0,0.0,False,151.0,pFWBEwMuKDU,Tshopo,Wanierukula,Madula,tshopo|wanierukula|madula,Madula
