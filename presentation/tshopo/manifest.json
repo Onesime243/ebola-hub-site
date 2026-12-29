@@ -4,7 +4,7 @@
  "nom": "Province : Tshopo",
  "court": "Tshopo",
  "date": "2026-12-28",
- "genere_le": "2026-12-29 00:05",
+ "genere_le": "2026-12-29 07:58",
  "pptx": "Presentation_Reunion_Tshopo_20261228.pptx",
  "diapositives": 18,
  "slides": [
@@ -120,7 +120,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 163 alertes"
+   "titre": "Sources des alertes du jour, 209 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
@@ -144,7 +144,7 @@
   },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts, SitRep n° 225 du 25 décembre 2026"
+   "titre": "Situation du suivi des contacts, SitRep n° 227 du 27 décembre 2026"
   },
   "12_contacts_tendance": {
    "fichier": "12_contacts_tendance.png",

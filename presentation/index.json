@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "genere_le": "2026-12-29 00:05",
+ "genere_le": "2026-12-29 07:58",
  "niveaux": [
   {
    "code": "national",
@@ -778,7 +778,9 @@
     "08_alertes_sources",
     "07b_alertes_comparatif_3j",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance"
+    "08_alertes_tendance",
+    "09_alertes_unites",
+    "09b_alertes_sources_unites"
    ],
    "slides": [
     {
@@ -809,13 +811,15 @@
     },
     {
      "titre": "Alertes",
-     "date": "2026-12-22",
+     "date": "2026-12-28",
      "images": [
       "07_indicateurs_alertes",
       "07b_alertes_comparatif_3j",
       "08_alertes_sources",
       "08b_alertes_sources_3j",
-      "08_alertes_tendance"
+      "08_alertes_tendance",
+      "09_alertes_unites",
+      "09b_alertes_sources_unites"
      ]
     }
    ]
