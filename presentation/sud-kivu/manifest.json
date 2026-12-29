@@ -3,9 +3,9 @@
  "niveau": "province",
  "nom": "Province : Sud Kivu",
  "court": "Sud Kivu",
- "date": "2026-12-28",
- "genere_le": "2026-12-29 10:57",
- "pptx": "Presentation_Reunion_Sud_Kivu_20261228.pptx",
+ "date": "2026-10-08",
+ "genere_le": "2026-12-29 16:18",
+ "pptx": "Presentation_Reunion_Sud_Kivu_20261008.pptx",
  "diapositives": 9,
  "slides": [
   {
@@ -36,7 +36,7 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-10-22",
+   "date": "2026-10-06",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
@@ -49,7 +49,7 @@
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 28 décembre 2026, Province : Sud Kivu"
+   "titre": "Situation de la MVE au 8 octobre 2026, Province : Sud Kivu"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -65,7 +65,7 @@
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 28 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 8 octobre 2026"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -73,11 +73,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 22 octobre 2026"
+   "titre": "Situation des alertes au 6 octobre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 1 alertes"
+   "titre": "Sources des alertes du jour, 4 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
