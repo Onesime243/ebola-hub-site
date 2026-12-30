@@ -4,7 +4,7 @@
  "nom": "Province : Ituri",
  "court": "Ituri",
  "date": "2026-12-28",
- "genere_le": "2026-12-30 06:17",
+ "genere_le": "2026-12-30 14:57",
  "pptx": "Presentation_Reunion_Ituri_20261228.pptx",
  "diapositives": 39,
  "slides": [
@@ -21,32 +21,32 @@
     "02b_tendances",
     "02c_tendances_BUNIA",
     "02c_tendances_RWAMPARA",
-    "02c_tendances_NIZI",
     "02c_tendances_MANDIMA",
-    "02c_tendances_MONGBWALU",
+    "02c_tendances_NIZI",
     "02c_tendances_MANGALA",
-    "02c_tendances_LITA",
+    "02c_tendances_MONGBWALU",
     "02c_tendances_NIANIA",
     "02c_tendances_BAMBU",
-    "02c_tendances_MAMBASA",
+    "02c_tendances_LITA",
     "02c_tendances_KOMANDA",
-    "02c_tendances_NYANKUNDE",
+    "02c_tendances_MAMBASA",
     "02c_tendances_FATAKI",
     "02c_tendances_TCHOMIA",
+    "02c_tendances_NYANKUNDE",
     "02c_tendances_LOLWA",
-    "02c_tendances_KILO",
     "02c_tendances_DAMAS",
-    "02c_tendances_RIMBA",
     "02c_tendances_ARU",
+    "02c_tendances_RIMBA",
+    "02c_tendances_KILO",
     "02c_tendances_DRODRO",
-    "02c_tendances_LOGO",
-    "02c_tendances_ARIWARA",
-    "02c_tendances_AUNGBA",
-    "02c_tendances_ADJA",
     "02c_tendances_GETY",
+    "02c_tendances_LOGO",
     "02c_tendances_KAMBALA",
-    "02c_tendances_MAHAGI",
-    "02c_tendances_BOGA"
+    "02c_tendances_AUNGBA",
+    "02c_tendances_BOGA",
+    "02c_tendances_ADJA",
+    "02c_tendances_ARIWARA",
+    "02c_tendances_MAHAGI"
    ]
   },
   {
@@ -84,7 +84,7 @@
     "13_contacts_suivre_vus",
     "14_tableau_contacts"
    ],
-   "date": "2026-12-28"
+   "date": "2026-10-09"
   }
  ],
  "images": {
@@ -108,25 +108,21 @@
    "fichier": "02c_tendances_RWAMPARA.png",
    "titre": "Tendances, ZS Rwampara"
   },
-  "02c_tendances_NIZI": {
-   "fichier": "02c_tendances_NIZI.png",
-   "titre": "Tendances, ZS Nizi"
-  },
   "02c_tendances_MANDIMA": {
    "fichier": "02c_tendances_MANDIMA.png",
    "titre": "Tendances, ZS Mandima"
   },
-  "02c_tendances_MONGBWALU": {
-   "fichier": "02c_tendances_MONGBWALU.png",
-   "titre": "Tendances, ZS Mongbwalu"
+  "02c_tendances_NIZI": {
+   "fichier": "02c_tendances_NIZI.png",
+   "titre": "Tendances, ZS Nizi"
   },
   "02c_tendances_MANGALA": {
    "fichier": "02c_tendances_MANGALA.png",
    "titre": "Tendances, ZS Mangala"
   },
-  "02c_tendances_LITA": {
-   "fichier": "02c_tendances_LITA.png",
-   "titre": "Tendances, ZS Lita"
+  "02c_tendances_MONGBWALU": {
+   "fichier": "02c_tendances_MONGBWALU.png",
+   "titre": "Tendances, ZS Mongbwalu"
   },
   "02c_tendances_NIANIA": {
    "fichier": "02c_tendances_NIANIA.png",
@@ -136,17 +132,17 @@
    "fichier": "02c_tendances_BAMBU.png",
    "titre": "Tendances, ZS Bambu"
   },
-  "02c_tendances_MAMBASA": {
-   "fichier": "02c_tendances_MAMBASA.png",
-   "titre": "Tendances, ZS Mambasa"
+  "02c_tendances_LITA": {
+   "fichier": "02c_tendances_LITA.png",
+   "titre": "Tendances, ZS Lita"
   },
   "02c_tendances_KOMANDA": {
    "fichier": "02c_tendances_KOMANDA.png",
    "titre": "Tendances, ZS Komanda"
   },
-  "02c_tendances_NYANKUNDE": {
-   "fichier": "02c_tendances_NYANKUNDE.png",
-   "titre": "Tendances, ZS Nyankunde"
+  "02c_tendances_MAMBASA": {
+   "fichier": "02c_tendances_MAMBASA.png",
+   "titre": "Tendances, ZS Mambasa"
   },
   "02c_tendances_FATAKI": {
    "fichier": "02c_tendances_FATAKI.png",
@@ -156,61 +152,65 @@
    "fichier": "02c_tendances_TCHOMIA.png",
    "titre": "Tendances, ZS Tchomia"
   },
+  "02c_tendances_NYANKUNDE": {
+   "fichier": "02c_tendances_NYANKUNDE.png",
+   "titre": "Tendances, ZS Nyankunde"
+  },
   "02c_tendances_LOLWA": {
    "fichier": "02c_tendances_LOLWA.png",
    "titre": "Tendances, ZS Lolwa"
-  },
-  "02c_tendances_KILO": {
-   "fichier": "02c_tendances_KILO.png",
-   "titre": "Tendances, ZS Kilo"
   },
   "02c_tendances_DAMAS": {
    "fichier": "02c_tendances_DAMAS.png",
    "titre": "Tendances, ZS Damas"
   },
+  "02c_tendances_ARU": {
+   "fichier": "02c_tendances_ARU.png",
+   "titre": "Tendances, ZS Aru"
+  },
   "02c_tendances_RIMBA": {
    "fichier": "02c_tendances_RIMBA.png",
    "titre": "Tendances, ZS Rimba"
   },
-  "02c_tendances_ARU": {
-   "fichier": "02c_tendances_ARU.png",
-   "titre": "Tendances, ZS Aru"
+  "02c_tendances_KILO": {
+   "fichier": "02c_tendances_KILO.png",
+   "titre": "Tendances, ZS Kilo"
   },
   "02c_tendances_DRODRO": {
    "fichier": "02c_tendances_DRODRO.png",
    "titre": "Tendances, ZS Drodro"
   },
-  "02c_tendances_LOGO": {
-   "fichier": "02c_tendances_LOGO.png",
-   "titre": "Tendances, ZS Logo"
-  },
-  "02c_tendances_ARIWARA": {
-   "fichier": "02c_tendances_ARIWARA.png",
-   "titre": "Tendances, ZS Ariwara"
-  },
-  "02c_tendances_AUNGBA": {
-   "fichier": "02c_tendances_AUNGBA.png",
-   "titre": "Tendances, ZS Aungba"
-  },
-  "02c_tendances_ADJA": {
-   "fichier": "02c_tendances_ADJA.png",
-   "titre": "Tendances, ZS Adja"
-  },
   "02c_tendances_GETY": {
    "fichier": "02c_tendances_GETY.png",
    "titre": "Tendances, ZS Gety"
+  },
+  "02c_tendances_LOGO": {
+   "fichier": "02c_tendances_LOGO.png",
+   "titre": "Tendances, ZS Logo"
   },
   "02c_tendances_KAMBALA": {
    "fichier": "02c_tendances_KAMBALA.png",
    "titre": "Tendances, ZS Kambala"
   },
-  "02c_tendances_MAHAGI": {
-   "fichier": "02c_tendances_MAHAGI.png",
-   "titre": "Tendances, ZS Mahagi"
+  "02c_tendances_AUNGBA": {
+   "fichier": "02c_tendances_AUNGBA.png",
+   "titre": "Tendances, ZS Aungba"
   },
   "02c_tendances_BOGA": {
    "fichier": "02c_tendances_BOGA.png",
    "titre": "Tendances, ZS Boga"
+  },
+  "02c_tendances_ADJA": {
+   "fichier": "02c_tendances_ADJA.png",
+   "titre": "Tendances, ZS Adja"
+  },
+  "02c_tendances_ARIWARA": {
+   "fichier": "02c_tendances_ARIWARA.png",
+   "titre": "Tendances, ZS Ariwara"
+  },
+  "02c_tendances_MAHAGI": {
+   "fichier": "02c_tendances_MAHAGI.png",
+   "titre": "Tendances, ZS Mahagi"
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
@@ -218,7 +218,7 @@
   },
   "04_cas_du_jour": {
    "fichier": "04_cas_du_jour.png",
-   "titre": "Répartition des 21 nouveaux cas par zone de santé"
+   "titre": "Répartition des 1 nouveaux cas par zone de santé"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -230,7 +230,7 @@
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 1 346 alertes"
+   "titre": "Sources des alertes du jour, 7 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
@@ -254,7 +254,7 @@
   },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts, SitRep n° 227 du 27 décembre 2026"
+   "titre": "Situation du suivi des contacts, SitRep n° 228 du 28 décembre 2026"
   },
   "12_contacts_tendance": {
    "fichier": "12_contacts_tendance.png",

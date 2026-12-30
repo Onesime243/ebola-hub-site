@@ -4,9 +4,9 @@
  "nom": "Province : Tshopo",
  "court": "Tshopo",
  "date": "2026-12-28",
- "genere_le": "2026-12-30 06:17",
+ "genere_le": "2026-12-30 14:57",
  "pptx": "Presentation_Reunion_Tshopo_20261228.pptx",
- "diapositives": 18,
+ "diapositives": 16,
  "slides": [
   {
    "titre": "Situation cumulée",
@@ -20,12 +20,10 @@
    "images": [
     "02b_tendances",
     "02c_tendances_MAKISOKISANGANI",
-    "02c_tendances_KABONDO",
     "02c_tendances_BAFWASENDE",
+    "02c_tendances_KABONDO",
     "02c_tendances_MANGOBO",
-    "02c_tendances_TSHOPO",
-    "02c_tendances_LUBUNGA",
-    "02c_tendances_WANIERUKULA"
+    "02c_tendances_TSHOPO"
    ]
   },
   {
@@ -42,15 +40,13 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-12-28",
+   "date": "2026-11-27",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
     "08_alertes_sources",
     "08b_alertes_sources_3j",
-    "08_alertes_tendance",
-    "09_alertes_unites",
-    "09b_alertes_sources_unites"
+    "08_alertes_tendance"
    ]
   },
   {
@@ -62,7 +58,7 @@
     "13_contacts_suivre_vus",
     "14_tableau_contacts"
    ],
-   "date": "2026-12-28"
+   "date": "2026-10-09"
   }
  ],
  "images": {
@@ -82,13 +78,13 @@
    "fichier": "02c_tendances_MAKISOKISANGANI.png",
    "titre": "Tendances, ZS Makiso Kisangani"
   },
-  "02c_tendances_KABONDO": {
-   "fichier": "02c_tendances_KABONDO.png",
-   "titre": "Tendances, ZS Kabondo"
-  },
   "02c_tendances_BAFWASENDE": {
    "fichier": "02c_tendances_BAFWASENDE.png",
    "titre": "Tendances, ZS Bafwasende"
+  },
+  "02c_tendances_KABONDO": {
+   "fichier": "02c_tendances_KABONDO.png",
+   "titre": "Tendances, ZS Kabondo"
   },
   "02c_tendances_MANGOBO": {
    "fichier": "02c_tendances_MANGOBO.png",
@@ -97,14 +93,6 @@
   "02c_tendances_TSHOPO": {
    "fichier": "02c_tendances_TSHOPO.png",
    "titre": "Tendances, ZS Tshopo"
-  },
-  "02c_tendances_LUBUNGA": {
-   "fichier": "02c_tendances_LUBUNGA.png",
-   "titre": "Tendances, ZS Lubunga"
-  },
-  "02c_tendances_WANIERUKULA": {
-   "fichier": "02c_tendances_WANIERUKULA.png",
-   "titre": "Tendances, ZS Wanierukula"
   },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
@@ -116,11 +104,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 28 décembre 2026"
+   "titre": "Situation des alertes au 27 novembre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 234 alertes"
+   "titre": "Sources des alertes du jour, 1 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
@@ -134,17 +122,9 @@
    "fichier": "08_alertes_tendance.png",
    "titre": "Alertes notifiées par jour (14 jours)"
   },
-  "09_alertes_unites": {
-   "fichier": "09_alertes_unites.png",
-   "titre": "Alertes du jour par zone de santé"
-  },
-  "09b_alertes_sources_unites": {
-   "fichier": "09b_alertes_sources_unites.png",
-   "titre": "Sources des alertes du jour par zone de santé"
-  },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts, SitRep n° 227 du 27 décembre 2026"
+   "titre": "Situation du suivi des contacts, SitRep n° 228 du 28 décembre 2026"
   },
   "12_contacts_tendance": {
    "fichier": "12_contacts_tendance.png",
