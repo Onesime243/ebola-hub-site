@@ -3,10 +3,10 @@
  "niveau": "province",
  "nom": "Province : Bas Uele",
  "court": "Bas Uele",
- "date": "2026-12-28",
- "genere_le": "2026-12-30 14:57",
- "pptx": "Presentation_Reunion_Bas_Uele_20261228.pptx",
- "diapositives": 10,
+ "date": "2026-10-08",
+ "genere_le": "2026-12-30 15:35",
+ "pptx": "Presentation_Reunion_Bas_Uele_20261008.pptx",
+ "diapositives": 12,
  "slides": [
   {
    "titre": "Situation cumulée",
@@ -20,13 +20,16 @@
    "images": [
     "02b_tendances",
     "02c_tendances_VIADANA",
-    "02c_tendances_GANGA"
+    "02c_tendances_GANGA",
+    "02c_tendances_BUTA",
+    "02c_tendances_ANGO"
    ]
   },
   {
    "titre": "Situation du jour",
    "images": [
-    "03_indicateurs_jour"
+    "03_indicateurs_jour",
+    "04_cas_du_jour"
    ]
   },
   {
@@ -37,7 +40,7 @@
   },
   {
    "titre": "Alertes",
-   "date": "2026-12-28",
+   "date": "2026-10-08",
    "images": [
     "07_indicateurs_alertes",
     "07b_alertes_comparatif_3j",
@@ -52,7 +55,7 @@
  "images": {
   "01_indicateurs_cumul": {
    "fichier": "01_indicateurs_cumul.png",
-   "titre": "Situation de la MVE au 28 décembre 2026, Province : Bas Uele"
+   "titre": "Situation de la MVE au 8 octobre 2026, Province : Bas Uele"
   },
   "02_courbe_hebdomadaire": {
    "fichier": "02_courbe_hebdomadaire.png",
@@ -70,9 +73,21 @@
    "fichier": "02c_tendances_GANGA.png",
    "titre": "Tendances, ZS Ganga"
   },
+  "02c_tendances_BUTA": {
+   "fichier": "02c_tendances_BUTA.png",
+   "titre": "Tendances, ZS Buta"
+  },
+  "02c_tendances_ANGO": {
+   "fichier": "02c_tendances_ANGO.png",
+   "titre": "Tendances, ZS Ango"
+  },
   "03_indicateurs_jour": {
    "fichier": "03_indicateurs_jour.png",
-   "titre": "Situation épidémiologique du jour, 28 décembre 2026"
+   "titre": "Situation épidémiologique du jour, 8 octobre 2026"
+  },
+  "04_cas_du_jour": {
+   "fichier": "04_cas_du_jour.png",
+   "titre": "Répartition des 1 nouveaux cas par zone de santé"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
@@ -80,11 +95,11 @@
   },
   "07_indicateurs_alertes": {
    "fichier": "07_indicateurs_alertes.png",
-   "titre": "Situation des alertes au 28 décembre 2026"
+   "titre": "Situation des alertes au 8 octobre 2026"
   },
   "08_alertes_sources": {
    "fichier": "08_alertes_sources.png",
-   "titre": "Sources des alertes du jour, 1 alertes"
+   "titre": "Sources des alertes du jour, 40 alertes"
   },
   "07b_alertes_comparatif_3j": {
    "fichier": "07b_alertes_comparatif_3j.png",
