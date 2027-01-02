@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "genere_le": "2027-01-02 07:46",
+ "date": "2027-01-02",
+ "genere_le": "2027-01-02 13:10",
  "niveaux": [
   {
    "code": "national",
@@ -480,7 +480,7 @@
    "court": "Tshopo",
    "date": "2026-12-31",
    "pptx": "Presentation_Reunion_Tshopo_20261231.pptx",
-   "diapositives": 18,
+   "diapositives": 17,
    "images": [
     "01_indicateurs_cumul",
     "02_courbe_hebdomadaire",
@@ -503,8 +503,6 @@
     "09b_alertes_sources_unites",
     "10_indicateurs_contacts",
     "12_contacts_tendance",
-    "12_contacts_taux",
-    "13_contacts_suivre_vus",
     "14_tableau_contacts"
    ],
    "slides": [
@@ -558,8 +556,6 @@
      "images": [
       "10_indicateurs_contacts",
       "12_contacts_tendance",
-      "12_contacts_taux",
-      "13_contacts_suivre_vus",
       "14_tableau_contacts"
      ],
      "date": "2026-12-31"

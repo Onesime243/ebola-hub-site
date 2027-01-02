@@ -4,7 +4,7 @@
  "nom": "Niveau national : RDC",
  "court": "RDC",
  "date": "2026-12-31",
- "genere_le": "2027-01-02 07:46",
+ "genere_le": "2027-01-02 13:09",
  "pptx": "Presentation_Reunion_National_20261231.pptx",
  "diapositives": 22,
  "slides": [
@@ -134,7 +134,7 @@
   },
   "04_cas_du_jour": {
    "fichier": "04_cas_du_jour.png",
-   "titre": "Répartition des 59 nouveaux cas par province"
+   "titre": "Répartition des 61 nouveaux cas par province"
   },
   "05_jours_sans_cas": {
    "fichier": "05_jours_sans_cas.png",
