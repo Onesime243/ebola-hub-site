@@ -4,7 +4,7 @@
  "nom": "Province : Tshopo",
  "court": "Tshopo",
  "date": "2026-12-31",
- "genere_le": "2027-01-02 13:10",
+ "genere_le": "2027-01-02 14:16",
  "pptx": "Presentation_Reunion_Tshopo_20261231.pptx",
  "diapositives": 17,
  "slides": [
@@ -142,7 +142,7 @@
   },
   "10_indicateurs_contacts": {
    "fichier": "10_indicateurs_contacts.png",
-   "titre": "Situation du suivi des contacts, SitRep n° 228 du 28 décembre 2026"
+   "titre": "Situation du suivi des contacts, SitRep n° 231 du 31 décembre 2026"
   },
   "12_contacts_tendance": {
    "fichier": "12_contacts_tendance.png",
